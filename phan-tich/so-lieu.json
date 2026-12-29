@@ -1,0 +1,6144 @@
+{
+  "01-lam-sach": {
+    "dau_vao": 6587,
+    "sau_tung_buoc": {
+      "01": {
+        "ten_buoc": "Giữ các tin tại TP.HCM",
+        "so_tin": 4569,
+        "bi_bo": 2018,
+        "bi_sua": 0
+      },
+      "02": {
+        "ten_buoc": "Bỏ tin mang cờ giá không hợp lệ",
+        "so_tin": 4521,
+        "bi_bo": 48,
+        "bi_sua": 0
+      },
+      "03": {
+        "ten_buoc": "Thống nhất cách ghi giá trị phân loại",
+        "so_tin": 4521,
+        "bi_bo": 0,
+        "bi_sua": 1053
+      },
+      "04": {
+        "ten_buoc": "Kiểm tra kích thước",
+        "so_tin": 4521,
+        "bi_bo": 0,
+        "bi_sua": 82
+      },
+      "05": {
+        "ten_buoc": "Bỏ tin gần trùng",
+        "so_tin": 4458,
+        "bi_bo": 63,
+        "bi_sua": 0
+      },
+      "06": {
+        "ten_buoc": "Bỏ tin ngoài phạm vi giá và diện tích đất",
+        "so_tin": 4425,
+        "bi_bo": 33,
+        "bi_sua": 0
+      },
+      "07": {
+        "ten_buoc": "Để trống tọa độ ngoài khung TP.HCM",
+        "so_tin": 4425,
+        "bi_bo": 0,
+        "bi_sua": 2
+      }
+    },
+    "sua_kich_thuoc": {
+      "Điền diện tích đất còn trống bằng ngang × dài": 12,
+      "Thay diện tích đất ghi nhầm bằng chiều dài": 20,
+      "Để trống ngang và dài mâu thuẫn với diện tích đất": 29,
+      "Để trống chiều ngang không hợp lý": 1,
+      "Để trống chiều dài không hợp lý": 1,
+      "Để trống số tầng ngoài khoảng": 11,
+      "Để trống diện tích sử dụng không hợp lý": 8
+    },
+    "cuoi_cung": 4425
+  },
+  "02-tham-do-don-bien": {
+    "so_tin": 4425,
+    "so_do": {
+      "price_vnd": {
+        "Số tin có giá trị": 4425,
+        "Tỉ lệ khuyết (%)": 0.0,
+        "mean": 8022567142.864633,
+        "median": 6000000000.0,
+        "std": 8168910021.451115,
+        "min": 500000000,
+        "max": 95000000000,
+        "skew": 4.699815169334358,
+        "Độ lệch": "lệch cao",
+        "kurt": 32.6164723321053,
+        "Độ cao": "nhọn",
+        "Min của hộp": -3197500000.0,
+        "Max của hộp": 15998500000.0,
+        "Ngoại lệ thấp": 0,
+        "Ngoại lệ cao": 361
+      },
+      "land_area_m2": {
+        "Số tin có giá trị": 4416,
+        "Tỉ lệ khuyết (%)": 0.2033898305084746,
+        "mean": 71.86475975996377,
+        "median": 57.0,
+        "std": 70.90333843042337,
+        "min": 10.0,
+        "max": 1000.0,
+        "skew": 6.005125595378077,
+        "Độ lệch": "lệch cao",
+        "kurt": 53.89259542354478,
+        "Độ cao": "nhọn",
+        "Min của hộp": -20.0,
+        "Max của hộp": 140.0,
+        "Ngoại lệ thấp": 0,
+        "Ngoại lệ cao": 288
+      },
+      "living_area_m2": {
+        "Số tin có giá trị": 2159,
+        "Tỉ lệ khuyết (%)": 51.209039548022595,
+        "mean": 154.6764226493747,
+        "median": 116.0,
+        "std": 146.38434449893927,
+        "min": 10.0,
+        "max": 1800.0,
+        "skew": 4.02072937311317,
+        "Độ lệch": "lệch cao",
+        "kurt": 27.358356116249347,
+        "Độ cao": "nhọn",
+        "Min của hộp": -121.25,
+        "Max của hộp": 384.75,
+        "Ngoại lệ thấp": 0,
+        "Ngoại lệ cao": 109
+      },
+      "width_m": {
+        "Số tin có giá trị": 3387,
+        "Tỉ lệ khuyết (%)": 23.457627118644066,
+        "mean": 4.778696132270445,
+        "median": 4.0,
+        "std": 2.3184336340892133,
+        "min": 2.0,
+        "max": 43.0,
+        "skew": 5.294953128435694,
+        "Độ lệch": "lệch cao",
+        "kurt": 49.27754623332132,
+        "Độ cao": "nhọn",
+        "Min của hộp": 2.5,
+        "Max của hộp": 6.5,
+        "Ngoại lệ thấp": 14,
+        "Ngoại lệ cao": 350
+      },
+      "length_m": {
+        "Số tin có giá trị": 3266,
+        "Tỉ lệ khuyết (%)": 26.19209039548023,
+        "mean": 14.85182976117575,
+        "median": 14.0,
+        "std": 6.720759998228689,
+        "min": 2.0,
+        "max": 72.0,
+        "skew": 1.8407941300208446,
+        "Độ lệch": "lệch cao",
+        "kurt": 8.799302684279244,
+        "Độ cao": "nhọn",
+        "Min của hộp": -2.0,
+        "Max của hộp": 30.0,
+        "Ngoại lệ thấp": 0,
+        "Ngoại lệ cao": 67
+      },
+      "floors": {
+        "Số tin có giá trị": 3235,
+        "Tỉ lệ khuyết (%)": 26.892655367231637,
+        "mean": 2.955177743431221,
+        "median": 3.0,
+        "std": 1.3424818455022978,
+        "min": 1.0,
+        "max": 12.0,
+        "skew": 0.7952909142761853,
+        "Độ lệch": "lệch cao",
+        "kurt": 1.6728265605524792,
+        "Độ cao": "nhọn",
+        "Min của hộp": -1.0,
+        "Max của hộp": 7.0,
+        "Ngoại lệ thấp": 0,
+        "Ngoại lệ cao": 11
+      },
+      "bedrooms": {
+        "Số tin có giá trị": 4388,
+        "Tỉ lệ khuyết (%)": 0.8361581920903955,
+        "mean": 3.5660893345487694,
+        "median": 3.0,
+        "std": 1.934052584905839,
+        "min": 1.0,
+        "max": 11.0,
+        "skew": 1.860279849368345,
+        "Độ lệch": "lệch cao",
+        "kurt": 4.55194455359784,
+        "Độ cao": "nhọn",
+        "Min của hộp": -1.0,
+        "Max của hộp": 7.0,
+        "Ngoại lệ thấp": 0,
+        "Ngoại lệ cao": 204
+      },
+      "toilets": {
+        "Số tin có giá trị": 3016,
+        "Tỉ lệ khuyết (%)": 31.84180790960452,
+        "mean": 3.3017241379310347,
+        "median": 3.0,
+        "std": 1.6565294731307476,
+        "min": 1.0,
+        "max": 7.0,
+        "skew": 0.668385771310577,
+        "Độ lệch": "lệch cao",
+        "kurt": -0.43595422025498465,
+        "Độ cao": "gần phân phối chuẩn",
+        "Min của hộp": -1.0,
+        "Max của hộp": 7.0,
+        "Ngoại lệ thấp": 0,
+        "Ngoại lệ cao": 0
+      },
+      "n_images": {
+        "Số tin có giá trị": 4425,
+        "Tỉ lệ khuyết (%)": 0.0,
+        "mean": 6.383502824858757,
+        "median": 5.0,
+        "std": 2.9565951237253016,
+        "min": 0,
+        "max": 15,
+        "skew": 0.6391203123809314,
+        "Độ lệch": "lệch cao",
+        "kurt": -0.7333728991666049,
+        "Độ cao": "dẹt",
+        "Min của hộp": -2.0,
+        "Max của hộp": 14.0,
+        "Ngoại lệ thấp": 0,
+        "Ngoại lệ cao": 3
+      },
+      "days_listed": {
+        "Số tin có giá trị": 3673,
+        "Tỉ lệ khuyết (%)": 16.994350282485875,
+        "mean": 15.016253743533895,
+        "median": 13.5,
+        "std": 11.21761909313216,
+        "min": 0.3,
+        "max": 148.5,
+        "skew": 2.965737843927254,
+        "Độ lệch": "lệch cao",
+        "kurt": 23.83589800254162,
+        "Độ cao": "nhọn",
+        "Min của hộp": -14.75,
+        "Max của hộp": 43.25,
+        "Ngoại lệ thấp": 0,
+        "Ngoại lệ cao": 54
+      },
+      "dist_center_km": {
+        "Số tin có giá trị": 4421,
+        "Tỉ lệ khuyết (%)": 0.0903954802259887,
+        "mean": 8.327097941642162,
+        "median": 8.03,
+        "std": 5.2030805760750285,
+        "min": 0.13,
+        "max": 49.74,
+        "skew": 2.6193503136254765,
+        "Độ lệch": "lệch cao",
+        "kurt": 14.411614784981703,
+        "Độ cao": "nhọn",
+        "Min của hộp": -4.150000000000001,
+        "Max của hộp": 19.29,
+        "Ngoại lệ thấp": 0,
+        "Ngoại lệ cao": 111
+      },
+      "n_features": {
+        "Số tin có giá trị": 4425,
+        "Tỉ lệ khuyết (%)": 0.0,
+        "mean": 0.7462146892655367,
+        "median": 1.0,
+        "std": 0.7550312102163811,
+        "min": 0,
+        "max": 5,
+        "skew": 0.7594426640293553,
+        "Độ lệch": "lệch cao",
+        "kurt": 0.3197937249055167,
+        "Độ cao": "gần phân phối chuẩn",
+        "Min của hộp": -1.5,
+        "Max của hộp": 2.5,
+        "Ngoại lệ thấp": 0,
+        "Ngoại lệ cao": 60
+      },
+      "price_per_m2_million": {
+        "Số tin có giá trị": 4416,
+        "Tỉ lệ khuyết (%)": 0.2033898305084746,
+        "mean": 124.79721281460597,
+        "median": 112.710017,
+        "std": 72.22372492921454,
+        "min": 2.3575637,
+        "max": 804.1667,
+        "skew": 2.235364728361633,
+        "Độ lệch": "lệch cao",
+        "kurt": 10.828259598893098,
+        "Độ cao": "nhọn",
+        "Min của hộp": -27.55769374999997,
+        "Max của hộp": 262.5961562499999,
+        "Ngoại lệ thấp": 0,
+        "Ngoại lệ cao": 164
+      }
+    },
+    "gia_va_log_gia": {
+      "skew giá": 4.699815169334358,
+      "skew log giá": 0.051758391615132834,
+      "kurt giá": 32.6164723321053,
+      "kurt log giá": 1.2795798411400758
+    },
+    "ti_le_khuyet": {
+      "project_name": 98.10169491525424,
+      "direction": 75.09604519774011,
+      "furnishing": 55.23163841807909,
+      "living_area_m2": 51.2090395480226,
+      "is_main_street": 43.954802259887,
+      "features": 42.53107344632768,
+      "original_price_vnd": 42.01129943502825,
+      "toilets": 31.84180790960452,
+      "legal_status": 27.661016949152543,
+      "floors": 26.89265536723164,
+      "length_m": 26.192090395480225,
+      "width_m": 23.45762711864407,
+      "posted_at": 16.994350282485875,
+      "days_listed": 16.994350282485875,
+      "bedrooms": 0.8361581920903954,
+      "street": 0.8135593220338984,
+      "land_area_m2": 0.2033898305084746,
+      "price_per_m2_million": 0.2033898305084746,
+      "lat": 0.0903954802259887,
+      "lon": 0.0903954802259887,
+      "dist_center_km": 0.0903954802259887,
+      "ward": 0.06779661016949153,
+      "ward_new": 0.022598870056497175
+    },
+    "ma_hinh": [
+      "02-pp-price_vnd",
+      "02-box-price_vnd",
+      "02-pp-land_area_m2",
+      "02-box-land_area_m2",
+      "02-pp-living_area_m2",
+      "02-box-living_area_m2",
+      "02-pp-width_m",
+      "02-box-width_m",
+      "02-pp-length_m",
+      "02-box-length_m",
+      "02-pp-floors",
+      "02-box-floors",
+      "02-pp-bedrooms",
+      "02-box-bedrooms",
+      "02-pp-toilets",
+      "02-box-toilets",
+      "02-pp-n_images",
+      "02-box-n_images",
+      "02-pp-days_listed",
+      "02-box-days_listed",
+      "02-pp-dist_center_km",
+      "02-box-dist_center_km",
+      "02-pp-n_features",
+      "02-box-n_features",
+      "02-pp-price_per_m2_million",
+      "02-box-price_per_m2_million",
+      "02-pp-log_gia",
+      "02-box-log_gia",
+      "02-cot-house_type",
+      "02-cot-legal_status",
+      "02-cot-furnishing",
+      "02-cot-direction",
+      "02-cot-district",
+      "02-cot-co-0-1",
+      "02-khuyet",
+      "02-ban-do"
+    ]
+  },
+  "03-tham-do-bien-so": {
+    "so_tin": 4425,
+    "so_tin_heatmap": {
+      "land_area_m2": {
+        "land_area_m2": 4416,
+        "living_area_m2": 2159,
+        "width_m": 3383,
+        "length_m": 3266,
+        "floors": 3228,
+        "bedrooms": 4382,
+        "toilets": 3011,
+        "n_images": 4416,
+        "days_listed": 3664,
+        "dist_center_km": 4412,
+        "n_features": 4416,
+        "price_vnd": 4416,
+        "log_gia": 4416
+      },
+      "living_area_m2": {
+        "land_area_m2": 2159,
+        "living_area_m2": 2159,
+        "width_m": 2046,
+        "length_m": 2019,
+        "floors": 1978,
+        "bedrooms": 2158,
+        "toilets": 1893,
+        "n_images": 2159,
+        "days_listed": 1796,
+        "dist_center_km": 2156,
+        "n_features": 2159,
+        "price_vnd": 2159,
+        "log_gia": 2159
+      },
+      "width_m": {
+        "land_area_m2": 3383,
+        "living_area_m2": 2046,
+        "width_m": 3387,
+        "length_m": 3256,
+        "floors": 2933,
+        "bedrooms": 3359,
+        "toilets": 2665,
+        "n_images": 3387,
+        "days_listed": 2813,
+        "dist_center_km": 3383,
+        "n_features": 3387,
+        "price_vnd": 3387,
+        "log_gia": 3387
+      },
+      "length_m": {
+        "land_area_m2": 3266,
+        "living_area_m2": 2019,
+        "width_m": 3256,
+        "length_m": 3266,
+        "floors": 2840,
+        "bedrooms": 3239,
+        "toilets": 2600,
+        "n_images": 3266,
+        "days_listed": 2703,
+        "dist_center_km": 3262,
+        "n_features": 3266,
+        "price_vnd": 3266,
+        "log_gia": 3266
+      },
+      "floors": {
+        "land_area_m2": 3228,
+        "living_area_m2": 1978,
+        "width_m": 2933,
+        "length_m": 2840,
+        "floors": 3235,
+        "bedrooms": 3208,
+        "toilets": 2579,
+        "n_images": 3235,
+        "days_listed": 2711,
+        "dist_center_km": 3232,
+        "n_features": 3235,
+        "price_vnd": 3235,
+        "log_gia": 3235
+      },
+      "bedrooms": {
+        "land_area_m2": 4382,
+        "living_area_m2": 2158,
+        "width_m": 3359,
+        "length_m": 3239,
+        "floors": 3208,
+        "bedrooms": 4388,
+        "toilets": 3016,
+        "n_images": 4388,
+        "days_listed": 3636,
+        "dist_center_km": 4384,
+        "n_features": 4388,
+        "price_vnd": 4388,
+        "log_gia": 4388
+      },
+      "toilets": {
+        "land_area_m2": 3011,
+        "living_area_m2": 1893,
+        "width_m": 2665,
+        "length_m": 2600,
+        "floors": 2579,
+        "bedrooms": 3016,
+        "toilets": 3016,
+        "n_images": 3016,
+        "days_listed": 2506,
+        "dist_center_km": 3012,
+        "n_features": 3016,
+        "price_vnd": 3016,
+        "log_gia": 3016
+      },
+      "n_images": {
+        "land_area_m2": 4416,
+        "living_area_m2": 2159,
+        "width_m": 3387,
+        "length_m": 3266,
+        "floors": 3235,
+        "bedrooms": 4388,
+        "toilets": 3016,
+        "n_images": 4425,
+        "days_listed": 3673,
+        "dist_center_km": 4421,
+        "n_features": 4425,
+        "price_vnd": 4425,
+        "log_gia": 4425
+      },
+      "days_listed": {
+        "land_area_m2": 3664,
+        "living_area_m2": 1796,
+        "width_m": 2813,
+        "length_m": 2703,
+        "floors": 2711,
+        "bedrooms": 3636,
+        "toilets": 2506,
+        "n_images": 3673,
+        "days_listed": 3673,
+        "dist_center_km": 3671,
+        "n_features": 3673,
+        "price_vnd": 3673,
+        "log_gia": 3673
+      },
+      "dist_center_km": {
+        "land_area_m2": 4412,
+        "living_area_m2": 2156,
+        "width_m": 3383,
+        "length_m": 3262,
+        "floors": 3232,
+        "bedrooms": 4384,
+        "toilets": 3012,
+        "n_images": 4421,
+        "days_listed": 3671,
+        "dist_center_km": 4421,
+        "n_features": 4421,
+        "price_vnd": 4421,
+        "log_gia": 4421
+      },
+      "n_features": {
+        "land_area_m2": 4416,
+        "living_area_m2": 2159,
+        "width_m": 3387,
+        "length_m": 3266,
+        "floors": 3235,
+        "bedrooms": 4388,
+        "toilets": 3016,
+        "n_images": 4425,
+        "days_listed": 3673,
+        "dist_center_km": 4421,
+        "n_features": 4425,
+        "price_vnd": 4425,
+        "log_gia": 4425
+      },
+      "price_vnd": {
+        "land_area_m2": 4416,
+        "living_area_m2": 2159,
+        "width_m": 3387,
+        "length_m": 3266,
+        "floors": 3235,
+        "bedrooms": 4388,
+        "toilets": 3016,
+        "n_images": 4425,
+        "days_listed": 3673,
+        "dist_center_km": 4421,
+        "n_features": 4425,
+        "price_vnd": 4425,
+        "log_gia": 4425
+      },
+      "log_gia": {
+        "land_area_m2": 4416,
+        "living_area_m2": 2159,
+        "width_m": 3387,
+        "length_m": 3266,
+        "floors": 3235,
+        "bedrooms": 4388,
+        "toilets": 3016,
+        "n_images": 4425,
+        "days_listed": 3673,
+        "dist_center_km": 4421,
+        "n_features": 4425,
+        "price_vnd": 4425,
+        "log_gia": 4425
+      }
+    },
+    "tuong_quan": {
+      "land_area_m2": {
+        "price_vnd": {
+          "n": 4416,
+          "r": 0.5463877986236372,
+          "muc": "Vừa",
+          "p_value": null,
+          "p_value_khoa_hoc": {
+            "he_so": 2.9559852452812097,
+            "so_mu": -342
+          },
+          "vuot_nguong": true
+        },
+        "log_gia": {
+          "n": 4416,
+          "r": 0.4352738576791448,
+          "muc": "Yếu",
+          "p_value": 1.2635530554576035e-203
+        }
+      },
+      "living_area_m2": {
+        "price_vnd": {
+          "n": 2159,
+          "r": 0.7089765056881919,
+          "muc": "Vừa",
+          "p_value": null,
+          "p_value_khoa_hoc": {
+            "he_so": 1.723504713411555,
+            "so_mu": -329
+          },
+          "vuot_nguong": true
+        },
+        "log_gia": {
+          "n": 2159,
+          "r": 0.6201530316678432,
+          "muc": "Vừa",
+          "p_value": 1.138350350081528e-229
+        }
+      },
+      "width_m": {
+        "price_vnd": {
+          "n": 3387,
+          "r": 0.490775239533922,
+          "muc": "Yếu",
+          "p_value": 7.7676930411046985e-205,
+          "vuot_nguong": true
+        },
+        "log_gia": {
+          "n": 3387,
+          "r": 0.3639129485108148,
+          "muc": "Yếu",
+          "p_value": 1.4238809212393181e-106
+        }
+      },
+      "length_m": {
+        "price_vnd": {
+          "n": 3266,
+          "r": 0.39843966864894864,
+          "muc": "Yếu",
+          "p_value": 1.0427506200698618e-124,
+          "vuot_nguong": true
+        },
+        "log_gia": {
+          "n": 3266,
+          "r": 0.43135548316094124,
+          "muc": "Yếu",
+          "p_value": 3.8888676256591305e-148
+        }
+      },
+      "floors": {
+        "price_vnd": {
+          "n": 3235,
+          "r": 0.3767331215842095,
+          "muc": "Yếu",
+          "p_value": 1.292704804964404e-109,
+          "vuot_nguong": true
+        },
+        "log_gia": {
+          "n": 3235,
+          "r": 0.49098797189378707,
+          "muc": "Yếu",
+          "p_value": 6.345166631086802e-196
+        }
+      },
+      "bedrooms": {
+        "price_vnd": {
+          "n": 4388,
+          "r": 0.5062493001098172,
+          "muc": "Vừa",
+          "p_value": 2.3252998044572667e-284,
+          "vuot_nguong": true
+        },
+        "log_gia": {
+          "n": 4388,
+          "r": 0.5733049298504497,
+          "muc": "Vừa",
+          "p_value": null,
+          "p_value_khoa_hoc": {
+            "he_so": 6.0386925508832965,
+            "so_mu": -382
+          }
+        }
+      },
+      "toilets": {
+        "price_vnd": {
+          "n": 3016,
+          "r": 0.5244267822797285,
+          "muc": "Vừa",
+          "p_value": 8.922268286804542e-213,
+          "vuot_nguong": true
+        },
+        "log_gia": {
+          "n": 3016,
+          "r": 0.6358004476923848,
+          "muc": "Vừa",
+          "p_value": null,
+          "p_value_khoa_hoc": {
+            "he_so": 2.448404751455472,
+            "so_mu": -341
+          }
+        }
+      },
+      "n_images": {
+        "price_vnd": {
+          "n": 4425,
+          "r": -0.029341726619994932,
+          "muc": "Không rõ ràng",
+          "p_value": 0.05097381296190733,
+          "vuot_nguong": false
+        },
+        "log_gia": {
+          "n": 4425,
+          "r": -0.008430057634315053,
+          "muc": "Không rõ ràng",
+          "p_value": 0.5750534499136566
+        }
+      },
+      "days_listed": {
+        "price_vnd": {
+          "n": 3673,
+          "r": 0.009704797898504178,
+          "muc": "Không rõ ràng",
+          "p_value": 0.5565486393930813,
+          "vuot_nguong": false
+        },
+        "log_gia": {
+          "n": 3673,
+          "r": -0.007273551879601185,
+          "muc": "Không rõ ràng",
+          "p_value": 0.6594508779577675
+        }
+      },
+      "dist_center_km": {
+        "price_vnd": {
+          "n": 4421,
+          "r": -0.17002550581176545,
+          "muc": "Không rõ ràng",
+          "p_value": 4.973210964552519e-30,
+          "vuot_nguong": false
+        },
+        "log_gia": {
+          "n": 4421,
+          "r": -0.28525011752943763,
+          "muc": "Không rõ ràng",
+          "p_value": 1.5297162553019921e-83
+        }
+      },
+      "n_features": {
+        "price_vnd": {
+          "n": 4425,
+          "r": -0.1187405592903097,
+          "muc": "Không rõ ràng",
+          "p_value": 2.2903064058054686e-15,
+          "vuot_nguong": false
+        },
+        "log_gia": {
+          "n": 4425,
+          "r": -0.10946745590522304,
+          "muc": "Không rõ ràng",
+          "p_value": 2.8406265285087184e-13
+        }
+      }
+    },
+    "ma_hinh": [
+      "03-heatmap",
+      "03-reg-land_area_m2",
+      "03-reg-living_area_m2",
+      "03-reg-width_m",
+      "03-reg-length_m",
+      "03-reg-floors",
+      "03-reg-bedrooms",
+      "03-reg-toilets",
+      "03-reg-n_images",
+      "03-reg-days_listed",
+      "03-reg-dist_center_km",
+      "03-reg-n_features"
+    ]
+  },
+  "04-tham-do-bien-phan-loai": {
+    "so_tin": 4425,
+    "anova": {
+      "district": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 22,
+            "n": 4425,
+            "nhom_nho_nhat": 18,
+            "F": 15.363985271763935,
+            "p_value": 1.1216936568916854e-53,
+            "dat_nguong_p": true,
+            "eta2": 0.06827507781458853
+          },
+          "log_gia": {
+            "so_nhom": 22,
+            "n": 4425,
+            "nhom_nho_nhat": 18,
+            "F": 36.33329494747408,
+            "p_value": 1.0832009503004498e-135,
+            "dat_nguong_p": true,
+            "eta2": 0.14769634397123985
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 22,
+            "n": 4425,
+            "nhom_nho_nhat": 18,
+            "F": 15.363985271763935,
+            "p_value": 1.1216936568916854e-53,
+            "dat_nguong_p": true,
+            "eta2": 0.06827507781458853
+          },
+          "log_gia": {
+            "so_nhom": 22,
+            "n": 4425,
+            "nhom_nho_nhat": 18,
+            "F": 36.33329494747408,
+            "p_value": 1.0832009503004498e-135,
+            "dat_nguong_p": true,
+            "eta2": 0.14769634397123985
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 22,
+            "n": 4425,
+            "nhom_nho_nhat": 18,
+            "F": 15.363985271763935,
+            "p_value": 1.1216936568916854e-53,
+            "dat_nguong_p": true,
+            "eta2": 0.06827507781458853
+          },
+          "log_gia": {
+            "so_nhom": 22,
+            "n": 4425,
+            "nhom_nho_nhat": 18,
+            "F": 36.33329494747408,
+            "p_value": 1.0832009503004498e-135,
+            "dat_nguong_p": true,
+            "eta2": 0.14769634397123985
+          }
+        }
+      },
+      "house_type": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 4,
+            "n": 4425,
+            "nhom_nho_nhat": 95,
+            "F": 449.3392809393862,
+            "p_value": 8.256199553101494e-255,
+            "dat_nguong_p": true,
+            "eta2": 0.23366505002169569
+          },
+          "log_gia": {
+            "so_nhom": 4,
+            "n": 4425,
+            "nhom_nho_nhat": 95,
+            "F": 371.49690197385036,
+            "p_value": 3.577708649530134e-215,
+            "dat_nguong_p": true,
+            "eta2": 0.20133548498768844
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 4,
+            "n": 4425,
+            "nhom_nho_nhat": 95,
+            "F": 449.3392809393862,
+            "p_value": 8.256199553101494e-255,
+            "dat_nguong_p": true,
+            "eta2": 0.23366505002169569
+          },
+          "log_gia": {
+            "so_nhom": 4,
+            "n": 4425,
+            "nhom_nho_nhat": 95,
+            "F": 371.49690197385036,
+            "p_value": 3.577708649530134e-215,
+            "dat_nguong_p": true,
+            "eta2": 0.20133548498768844
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 4,
+            "n": 4425,
+            "nhom_nho_nhat": 95,
+            "F": 449.3392809393862,
+            "p_value": 8.256199553101494e-255,
+            "dat_nguong_p": true,
+            "eta2": 0.23366505002169569
+          },
+          "log_gia": {
+            "so_nhom": 4,
+            "n": 4425,
+            "nhom_nho_nhat": 95,
+            "F": 371.49690197385036,
+            "p_value": 3.577708649530134e-215,
+            "dat_nguong_p": true,
+            "eta2": 0.20133548498768844
+          }
+        }
+      },
+      "legal_status": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 5,
+            "n": 3201,
+            "nhom_nho_nhat": 4,
+            "F": 25.519095099623428,
+            "p_value": 7.654921928439416e-21,
+            "dat_nguong_p": true,
+            "eta2": 0.030950277866566626
+          },
+          "log_gia": {
+            "so_nhom": 5,
+            "n": 3201,
+            "nhom_nho_nhat": 4,
+            "F": 178.4457386613533,
+            "p_value": 3.699669681371743e-138,
+            "dat_nguong_p": true,
+            "eta2": 0.18256331947975166
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 6,
+            "n": 4425,
+            "nhom_nho_nhat": 4,
+            "F": 19.18807499315923,
+            "p_value": 6.129766572783809e-19,
+            "dat_nguong_p": true,
+            "eta2": 0.021249533105190344
+          },
+          "log_gia": {
+            "so_nhom": 6,
+            "n": 4425,
+            "nhom_nho_nhat": 4,
+            "F": 141.8907337202141,
+            "p_value": 5.429555341138197e-140,
+            "dat_nguong_p": true,
+            "eta2": 0.13833676083391383
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 4,
+            "n": 3197,
+            "nhom_nho_nhat": 18,
+            "F": 33.247735721555344,
+            "p_value": 3.728533655525181e-21,
+            "dat_nguong_p": true,
+            "eta2": 0.03029182687178132
+          },
+          "log_gia": {
+            "so_nhom": 4,
+            "n": 3197,
+            "nhom_nho_nhat": 18,
+            "F": 233.78579055472647,
+            "p_value": 4.0301872851789e-137,
+            "dat_nguong_p": true,
+            "eta2": 0.1800957910969717
+          }
+        }
+      },
+      "furnishing": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 4,
+            "n": 1981,
+            "nhom_nho_nhat": 70,
+            "F": 9.657772732374763,
+            "p_value": 2.502601990627923e-06,
+            "dat_nguong_p": true,
+            "eta2": 0.01444352122448177
+          },
+          "log_gia": {
+            "so_nhom": 4,
+            "n": 1981,
+            "nhom_nho_nhat": 70,
+            "F": 33.89400663480986,
+            "p_value": 2.3341973854517245e-21,
+            "dat_nguong_p": true,
+            "eta2": 0.048916582204864716
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 5,
+            "n": 4425,
+            "nhom_nho_nhat": 70,
+            "F": 8.284526324396186,
+            "p_value": 1.1821763823984864e-06,
+            "dat_nguong_p": true,
+            "eta2": 0.00744151753527758
+          },
+          "log_gia": {
+            "so_nhom": 5,
+            "n": 4425,
+            "nhom_nho_nhat": 70,
+            "F": 28.66023321911624,
+            "p_value": 1.5076168242572834e-23,
+            "dat_nguong_p": true,
+            "eta2": 0.0252811489538917
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 4,
+            "n": 1981,
+            "nhom_nho_nhat": 70,
+            "F": 9.657772732374763,
+            "p_value": 2.502601990627923e-06,
+            "dat_nguong_p": true,
+            "eta2": 0.01444352122448177
+          },
+          "log_gia": {
+            "so_nhom": 4,
+            "n": 1981,
+            "nhom_nho_nhat": 70,
+            "F": 33.89400663480986,
+            "p_value": 2.3341973854517245e-21,
+            "dat_nguong_p": true,
+            "eta2": 0.048916582204864716
+          }
+        }
+      },
+      "direction": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 8,
+            "n": 1102,
+            "nhom_nho_nhat": 106,
+            "F": 2.25776975821676,
+            "p_value": 0.027729898277050795,
+            "dat_nguong_p": true,
+            "eta2": 0.014240697256224982
+          },
+          "log_gia": {
+            "so_nhom": 8,
+            "n": 1102,
+            "nhom_nho_nhat": 106,
+            "F": 1.8276681139244315,
+            "p_value": 0.07847934393014636,
+            "dat_nguong_p": false,
+            "eta2": 0.011559224691714607
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 9,
+            "n": 4425,
+            "nhom_nho_nhat": 106,
+            "F": 1.3149508988324785,
+            "p_value": 0.23077050566697757,
+            "dat_nguong_p": false,
+            "eta2": 0.002376496237263075
+          },
+          "log_gia": {
+            "so_nhom": 9,
+            "n": 4425,
+            "nhom_nho_nhat": 106,
+            "F": 1.5922884598412328,
+            "p_value": 0.12153477552734573,
+            "dat_nguong_p": false,
+            "eta2": 0.002876283671275765
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 8,
+            "n": 1102,
+            "nhom_nho_nhat": 106,
+            "F": 2.25776975821676,
+            "p_value": 0.027729898277050795,
+            "dat_nguong_p": true,
+            "eta2": 0.014240697256224982
+          },
+          "log_gia": {
+            "so_nhom": 8,
+            "n": 1102,
+            "nhom_nho_nhat": 106,
+            "F": 1.8276681139244315,
+            "p_value": 0.07847934393014636,
+            "dat_nguong_p": false,
+            "eta2": 0.011559224691714607
+          }
+        }
+      },
+      "is_main_street": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 2480,
+            "nhom_nho_nhat": 79,
+            "F": 0.009536793270523505,
+            "p_value": 0.9222129510135973,
+            "dat_nguong_p": false,
+            "eta2": 3.848570043384453e-06
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 2480,
+            "nhom_nho_nhat": 79,
+            "F": 0.0016497317327700178,
+            "p_value": 0.9676045912550657,
+            "dat_nguong_p": false,
+            "eta2": 6.657508613656561e-07
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 3,
+            "n": 4425,
+            "nhom_nho_nhat": 79,
+            "F": 0.21440936447711886,
+            "p_value": 0.8070263422193832,
+            "dat_nguong_p": false,
+            "eta2": 9.696452934147731e-05
+          },
+          "log_gia": {
+            "so_nhom": 3,
+            "n": 4425,
+            "nhom_nho_nhat": 79,
+            "F": 0.06826171488432366,
+            "p_value": 0.9340169798938159,
+            "dat_nguong_p": false,
+            "eta2": 3.087273064622301e-05
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 2480,
+            "nhom_nho_nhat": 79,
+            "F": 0.009536793270523505,
+            "p_value": 0.9222129510135973,
+            "dat_nguong_p": false,
+            "eta2": 3.848570043384453e-06
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 2480,
+            "nhom_nho_nhat": 79,
+            "F": 0.0016497317327700178,
+            "p_value": 0.9676045912550657,
+            "dat_nguong_p": false,
+            "eta2": 6.657508613656561e-07
+          }
+        }
+      },
+      "is_broker": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 627,
+            "F": 0.3503343706599592,
+            "p_value": 0.5539541640352247,
+            "dat_nguong_p": false,
+            "eta2": 7.92011358308576e-05
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 627,
+            "F": 4.367807174178831,
+            "p_value": 0.036681070803412937,
+            "dat_nguong_p": true,
+            "eta2": 0.0009865471685234853
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 627,
+            "F": 0.3503343706599592,
+            "p_value": 0.5539541640352247,
+            "dat_nguong_p": false,
+            "eta2": 7.92011358308576e-05
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 627,
+            "F": 4.367807174178831,
+            "p_value": 0.036681070803412937,
+            "dat_nguong_p": true,
+            "eta2": 0.0009865471685234853
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 627,
+            "F": 0.3503343706599592,
+            "p_value": 0.5539541640352247,
+            "dat_nguong_p": false,
+            "eta2": 7.92011358308576e-05
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 627,
+            "F": 4.367807174178831,
+            "p_value": 0.036681070803412937,
+            "dat_nguong_p": true,
+            "eta2": 0.0009865471685234853
+          }
+        }
+      },
+      "has_video": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 759,
+            "F": 3.4116483024453954,
+            "p_value": 0.06480449927114817,
+            "dat_nguong_p": false,
+            "eta2": 0.0007707480852472869
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 759,
+            "F": 1.3592835644739096,
+            "p_value": 0.24372454946359262,
+            "dat_nguong_p": false,
+            "eta2": 0.0003072272112988736
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 759,
+            "F": 3.4116483024453954,
+            "p_value": 0.06480449927114817,
+            "dat_nguong_p": false,
+            "eta2": 0.0007707480852472869
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 759,
+            "F": 1.3592835644739096,
+            "p_value": 0.24372454946359262,
+            "dat_nguong_p": false,
+            "eta2": 0.0003072272112988736
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 759,
+            "F": 3.4116483024453954,
+            "p_value": 0.06480449927114817,
+            "dat_nguong_p": false,
+            "eta2": 0.0007707480852472869
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 759,
+            "F": 1.3592835644739096,
+            "p_value": 0.24372454946359262,
+            "dat_nguong_p": false,
+            "eta2": 0.0003072272112988736
+          }
+        }
+      },
+      "price_reduced": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 776,
+            "F": 1.9326754615379522,
+            "p_value": 0.16453598614744833,
+            "dat_nguong_p": false,
+            "eta2": 0.00043676946143284895
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 776,
+            "F": 8.432735736614163,
+            "p_value": 0.0037035014884701837,
+            "dat_nguong_p": true,
+            "eta2": 0.0019029366436299363
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 776,
+            "F": 1.9326754615379522,
+            "p_value": 0.16453598614744833,
+            "dat_nguong_p": false,
+            "eta2": 0.00043676946143284895
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 776,
+            "F": 8.432735736614163,
+            "p_value": 0.0037035014884701837,
+            "dat_nguong_p": true,
+            "eta2": 0.0019029366436299363
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 776,
+            "F": 1.9326754615379522,
+            "p_value": 0.16453598614744833,
+            "dat_nguong_p": false,
+            "eta2": 0.00043676946143284895
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 776,
+            "F": 8.432735736614163,
+            "p_value": 0.0037035014884701837,
+            "dat_nguong_p": true,
+            "eta2": 0.0019029366436299363
+          }
+        }
+      },
+      "feat_hem_xe_hoi": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 2048,
+            "F": 71.63275760362825,
+            "p_value": 3.481339640536091e-17,
+            "dat_nguong_p": true,
+            "eta2": 0.015937399442133775
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 2048,
+            "F": 29.214736767260643,
+            "p_value": 6.819328191499913e-08,
+            "dat_nguong_p": true,
+            "eta2": 0.0065618435979736284
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 2048,
+            "F": 71.63275760362825,
+            "p_value": 3.481339640536091e-17,
+            "dat_nguong_p": true,
+            "eta2": 0.015937399442133775
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 2048,
+            "F": 29.214736767260643,
+            "p_value": 6.819328191499913e-08,
+            "dat_nguong_p": true,
+            "eta2": 0.0065618435979736284
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 2048,
+            "F": 71.63275760362825,
+            "p_value": 3.481339640536091e-17,
+            "dat_nguong_p": true,
+            "eta2": 0.015937399442133775
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 2048,
+            "F": 29.214736767260643,
+            "p_value": 6.819328191499913e-08,
+            "dat_nguong_p": true,
+            "eta2": 0.0065618435979736284
+          }
+        }
+      },
+      "feat_nha_no_hau": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 894,
+            "F": 0.897492168642624,
+            "p_value": 0.34350679842901666,
+            "dat_nguong_p": false,
+            "eta2": 0.0002028736357999705
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 894,
+            "F": 0.007292941762002473,
+            "p_value": 0.9319482741707564,
+            "dat_nguong_p": false,
+            "eta2": 1.64886496425801e-06
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 894,
+            "F": 0.897492168642624,
+            "p_value": 0.34350679842901666,
+            "dat_nguong_p": false,
+            "eta2": 0.0002028736357999705
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 894,
+            "F": 0.007292941762002473,
+            "p_value": 0.9319482741707564,
+            "dat_nguong_p": false,
+            "eta2": 1.64886496425801e-06
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 894,
+            "F": 0.897492168642624,
+            "p_value": 0.34350679842901666,
+            "dat_nguong_p": false,
+            "eta2": 0.0002028736357999705
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 894,
+            "F": 0.007292941762002473,
+            "p_value": 0.9319482741707564,
+            "dat_nguong_p": false,
+            "eta2": 1.64886496425801e-06
+          }
+        }
+      },
+      "feat_nha_top_hau": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 37,
+            "F": 0.7210799549487426,
+            "p_value": 0.39583584991225573,
+            "dat_nguong_p": false,
+            "eta2": 0.00016300303340012704
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 37,
+            "F": 2.308320895263848,
+            "p_value": 0.12875446695951095,
+            "dat_nguong_p": false,
+            "eta2": 0.0005216180948035997
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 37,
+            "F": 0.7210799549487426,
+            "p_value": 0.39583584991225573,
+            "dat_nguong_p": false,
+            "eta2": 0.00016300303340012704
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 37,
+            "F": 2.308320895263848,
+            "p_value": 0.12875446695951095,
+            "dat_nguong_p": false,
+            "eta2": 0.0005216180948035997
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 37,
+            "F": 0.7210799549487426,
+            "p_value": 0.39583584991225573,
+            "dat_nguong_p": false,
+            "eta2": 0.00016300303340012704
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 37,
+            "F": 2.308320895263848,
+            "p_value": 0.12875446695951095,
+            "dat_nguong_p": false,
+            "eta2": 0.0005216180948035997
+          }
+        }
+      },
+      "feat_nha_dinh_quy_hoach_lo_gioi": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 47,
+            "F": 1.366988984801254,
+            "p_value": 0.24239289753971943,
+            "dat_nguong_p": false,
+            "eta2": 0.00030896826330288613
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 47,
+            "F": 1.429723157995688,
+            "p_value": 0.23187372470105075,
+            "dat_nguong_p": false,
+            "eta2": 0.00032314292405014955
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 47,
+            "F": 1.366988984801254,
+            "p_value": 0.24239289753971943,
+            "dat_nguong_p": false,
+            "eta2": 0.00030896826330288613
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 47,
+            "F": 1.429723157995688,
+            "p_value": 0.23187372470105075,
+            "dat_nguong_p": false,
+            "eta2": 0.00032314292405014955
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 47,
+            "F": 1.366988984801254,
+            "p_value": 0.24239289753971943,
+            "dat_nguong_p": false,
+            "eta2": 0.00030896826330288613
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 47,
+            "F": 1.429723157995688,
+            "p_value": 0.23187372470105075,
+            "dat_nguong_p": false,
+            "eta2": 0.00032314292405014955
+          }
+        }
+      },
+      "feat_nha_chua_hoan_cong": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 50,
+            "F": 13.050167513636435,
+            "p_value": 0.00030662563882925917,
+            "dat_nguong_p": true,
+            "eta2": 0.0029418439875198562
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 50,
+            "F": 85.46128086976212,
+            "p_value": 3.5857141074936714e-20,
+            "dat_nguong_p": true,
+            "eta2": 0.018955753536664396
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 50,
+            "F": 13.050167513636435,
+            "p_value": 0.00030662563882925917,
+            "dat_nguong_p": true,
+            "eta2": 0.0029418439875198562
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 50,
+            "F": 85.46128086976212,
+            "p_value": 3.5857141074936714e-20,
+            "dat_nguong_p": true,
+            "eta2": 0.018955753536664396
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 50,
+            "F": 13.050167513636435,
+            "p_value": 0.00030662563882925917,
+            "dat_nguong_p": true,
+            "eta2": 0.0029418439875198562
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 50,
+            "F": 85.46128086976212,
+            "p_value": 3.5857141074936714e-20,
+            "dat_nguong_p": true,
+            "eta2": 0.018955753536664396
+          }
+        }
+      },
+      "feat_nha_nat": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 66,
+            "F": 0.5951684786385479,
+            "p_value": 0.44046864351395065,
+            "dat_nguong_p": false,
+            "eta2": 0.00013454406562326515
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 66,
+            "F": 0.046572931348077766,
+            "p_value": 0.829147655020459,
+            "dat_nguong_p": false,
+            "eta2": 1.0529604556529867e-05
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 66,
+            "F": 0.5951684786385479,
+            "p_value": 0.44046864351395065,
+            "dat_nguong_p": false,
+            "eta2": 0.00013454406562326515
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 66,
+            "F": 0.046572931348077766,
+            "p_value": 0.829147655020459,
+            "dat_nguong_p": false,
+            "eta2": 1.0529604556529867e-05
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 66,
+            "F": 0.5951684786385479,
+            "p_value": 0.44046864351395065,
+            "dat_nguong_p": false,
+            "eta2": 0.00013454406562326515
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 66,
+            "F": 0.046572931348077766,
+            "p_value": 0.829147655020459,
+            "dat_nguong_p": false,
+            "eta2": 1.0529604556529867e-05
+          }
+        }
+      },
+      "feat_dat_chua_chuyen_tho": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 22,
+            "F": 1.4358881620735071,
+            "p_value": 0.23087008886281682,
+            "dat_nguong_p": false,
+            "eta2": 0.0003245358726782187
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 22,
+            "F": 3.1134058311434454,
+            "p_value": 0.07771944046177495,
+            "dat_nguong_p": false,
+            "eta2": 0.000703417546202433
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 22,
+            "F": 1.4358881620735071,
+            "p_value": 0.23087008886281682,
+            "dat_nguong_p": false,
+            "eta2": 0.0003245358726782187
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 22,
+            "F": 3.1134058311434454,
+            "p_value": 0.07771944046177495,
+            "dat_nguong_p": false,
+            "eta2": 0.000703417546202433
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 22,
+            "F": 1.4358881620735071,
+            "p_value": 0.23087008886281682,
+            "dat_nguong_p": false,
+            "eta2": 0.0003245358726782187
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 22,
+            "F": 3.1134058311434454,
+            "p_value": 0.07771944046177495,
+            "dat_nguong_p": false,
+            "eta2": 0.000703417546202433
+          }
+        }
+      },
+      "feat_hien_trang_khac": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 138,
+            "F": 13.550511801087993,
+            "p_value": 0.0002349968093629737,
+            "dat_nguong_p": true,
+            "eta2": 0.003054289986115125
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 138,
+            "F": 65.52950578068295,
+            "p_value": 7.333819901974713e-16,
+            "dat_nguong_p": true,
+            "eta2": 0.014599326059077431
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 138,
+            "F": 13.550511801087993,
+            "p_value": 0.0002349968093629737,
+            "dat_nguong_p": true,
+            "eta2": 0.003054289986115125
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 138,
+            "F": 65.52950578068295,
+            "p_value": 7.333819901974713e-16,
+            "dat_nguong_p": true,
+            "eta2": 0.014599326059077431
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 138,
+            "F": 13.550511801087993,
+            "p_value": 0.0002349968093629737,
+            "dat_nguong_p": true,
+            "eta2": 0.003054289986115125
+          },
+          "log_gia": {
+            "so_nhom": 2,
+            "n": 4425,
+            "nhom_nho_nhat": 138,
+            "F": 65.52950578068295,
+            "p_value": 7.333819901974713e-16,
+            "dat_nguong_p": true,
+            "eta2": 0.014599326059077431
+          }
+        }
+      },
+      "floors": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 11,
+            "n": 3235,
+            "nhom_nho_nhat": 2,
+            "F": 73.71236479046733,
+            "p_value": 2.4270867403028155e-136,
+            "dat_nguong_p": true,
+            "eta2": 0.1860895325230737
+          },
+          "log_gia": {
+            "so_nhom": 11,
+            "n": 3235,
+            "nhom_nho_nhat": 2,
+            "F": 109.90891598555939,
+            "p_value": 5.1122885416880975e-197,
+            "dat_nguong_p": true,
+            "eta2": 0.25423698638043135
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 12,
+            "n": 4425,
+            "nhom_nho_nhat": 2,
+            "F": 66.70756255608747,
+            "p_value": 1.3496971243643118e-138,
+            "dat_nguong_p": true,
+            "eta2": 0.1425712258117151
+          },
+          "log_gia": {
+            "so_nhom": 12,
+            "n": 4425,
+            "nhom_nho_nhat": 2,
+            "F": 92.1612494104767,
+            "p_value": 7.84371189878889e-189,
+            "dat_nguong_p": true,
+            "eta2": 0.18680965734505914
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 7,
+            "n": 3224,
+            "nhom_nho_nhat": 18,
+            "F": 84.7322039618532,
+            "p_value": 7.77620681958578e-99,
+            "dat_nguong_p": true,
+            "eta2": 0.13646699643064417
+          },
+          "log_gia": {
+            "so_nhom": 7,
+            "n": 3224,
+            "nhom_nho_nhat": 18,
+            "F": 170.8190114402209,
+            "p_value": 4.812115323772967e-189,
+            "dat_nguong_p": true,
+            "eta2": 0.24161594319368332
+          }
+        }
+      },
+      "bedrooms": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 11,
+            "n": 4388,
+            "nhom_nho_nhat": 15,
+            "F": 156.50301825680415,
+            "p_value": 1.3346787346959553e-281,
+            "dat_nguong_p": true,
+            "eta2": 0.2633830752255895
+          },
+          "log_gia": {
+            "so_nhom": 11,
+            "n": 4388,
+            "nhom_nho_nhat": 15,
+            "F": 258.36530601289684,
+            "p_value": null,
+            "dat_nguong_p": true,
+            "eta2": 0.3711796921654218,
+            "p_value_khoa_hoc": {
+              "he_so": 2.1747738159691794,
+              "so_mu": -431
+            }
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 12,
+            "n": 4425,
+            "nhom_nho_nhat": 15,
+            "F": 143.25691632229174,
+            "p_value": 1.3317578546971143e-282,
+            "dat_nguong_p": true,
+            "eta2": 0.26312770793719187
+          },
+          "log_gia": {
+            "so_nhom": 12,
+            "n": 4425,
+            "nhom_nho_nhat": 15,
+            "F": 236.21020272869174,
+            "p_value": null,
+            "dat_nguong_p": true,
+            "eta2": 0.37058857811126555,
+            "p_value_khoa_hoc": {
+              "he_so": 5.508108745171864,
+              "so_mu": -433
+            }
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 11,
+            "n": 4388,
+            "nhom_nho_nhat": 15,
+            "F": 156.50301825680415,
+            "p_value": 1.3346787346959553e-281,
+            "dat_nguong_p": true,
+            "eta2": 0.2633830752255895
+          },
+          "log_gia": {
+            "so_nhom": 11,
+            "n": 4388,
+            "nhom_nho_nhat": 15,
+            "F": 258.36530601289684,
+            "p_value": null,
+            "dat_nguong_p": true,
+            "eta2": 0.3711796921654218,
+            "p_value_khoa_hoc": {
+              "he_so": 2.1747738159691794,
+              "so_mu": -431
+            }
+          }
+        }
+      },
+      "toilets": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 7,
+            "n": 3016,
+            "nhom_nho_nhat": 183,
+            "F": 230.29739503448596,
+            "p_value": 1.3590961278179078e-242,
+            "dat_nguong_p": true,
+            "eta2": 0.31470103145643635
+          },
+          "log_gia": {
+            "so_nhom": 7,
+            "n": 3016,
+            "nhom_nho_nhat": 183,
+            "F": 360.1360687256703,
+            "p_value": null,
+            "dat_nguong_p": true,
+            "eta2": 0.4179677265116098,
+            "p_value_khoa_hoc": {
+              "he_so": 4.576893464243907,
+              "so_mu": -349
+            }
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 8,
+            "n": 4425,
+            "nhom_nho_nhat": 183,
+            "F": 136.90972917863232,
+            "p_value": 4.23577599162024e-183,
+            "dat_nguong_p": true,
+            "eta2": 0.1782888326275968
+          },
+          "log_gia": {
+            "so_nhom": 8,
+            "n": 4425,
+            "nhom_nho_nhat": 183,
+            "F": 258.52322479285186,
+            "p_value": 1.5e-323,
+            "dat_nguong_p": true,
+            "eta2": 0.290631225343279
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 7,
+            "n": 3016,
+            "nhom_nho_nhat": 183,
+            "F": 230.29739503448596,
+            "p_value": 1.3590961278179078e-242,
+            "dat_nguong_p": true,
+            "eta2": 0.31470103145643635
+          },
+          "log_gia": {
+            "so_nhom": 7,
+            "n": 3016,
+            "nhom_nho_nhat": 183,
+            "F": 360.1360687256703,
+            "p_value": null,
+            "dat_nguong_p": true,
+            "eta2": 0.4179677265116098,
+            "p_value_khoa_hoc": {
+              "he_so": 4.576893464243907,
+              "so_mu": -349
+            }
+          }
+        }
+      },
+      "n_features": {
+        "bo_o_trong": {
+          "price_vnd": {
+            "so_nhom": 6,
+            "n": 4425,
+            "nhom_nho_nhat": 1,
+            "F": 18.11119066653052,
+            "p_value": 7.878487986011336e-18,
+            "dat_nguong_p": true,
+            "eta2": 0.020080902481258718
+          },
+          "log_gia": {
+            "so_nhom": 6,
+            "n": 4425,
+            "nhom_nho_nhat": 1,
+            "F": 16.208353762820717,
+            "p_value": 7.141761807216775e-16,
+            "dat_nguong_p": true,
+            "eta2": 0.018009114798830286
+          }
+        },
+        "nhom_o_trong": {
+          "price_vnd": {
+            "so_nhom": 6,
+            "n": 4425,
+            "nhom_nho_nhat": 1,
+            "F": 18.11119066653052,
+            "p_value": 7.878487986011336e-18,
+            "dat_nguong_p": true,
+            "eta2": 0.020080902481258718
+          },
+          "log_gia": {
+            "so_nhom": 6,
+            "n": 4425,
+            "nhom_nho_nhat": 1,
+            "F": 16.208353762820717,
+            "p_value": 7.141761807216775e-16,
+            "dat_nguong_p": true,
+            "eta2": 0.018009114798830286
+          }
+        },
+        "bo_nhom_nho": {
+          "price_vnd": {
+            "so_nhom": 4,
+            "n": 4415,
+            "nhom_nho_nhat": 50,
+            "F": 29.835486809268215,
+            "p_value": 4.333477743331261e-19,
+            "dat_nguong_p": true,
+            "eta2": 0.019888086199813276
+          },
+          "log_gia": {
+            "so_nhom": 4,
+            "n": 4415,
+            "nhom_nho_nhat": 50,
+            "F": 26.498273672827217,
+            "p_value": 5.562745547065739e-17,
+            "dat_nguong_p": true,
+            "eta2": 0.01770290896370582
+          }
+        }
+      }
+    },
+    "pivot": {
+      "house_type": {
+        "legal_status": {
+          "n": {
+            "Nhà biệt thự": {
+              "Giấy tờ viết tay": null,
+              "Không có sổ": null,
+              "Sổ chung / công chứng vi bằng": null,
+              "Đang chờ sổ": 3.0,
+              "Đã có sổ": 62.0
+            },
+            "Nhà mặt phố, mặt tiền": {
+              "Giấy tờ viết tay": 2.0,
+              "Không có sổ": null,
+              "Sổ chung / công chứng vi bằng": 14.0,
+              "Đang chờ sổ": 5.0,
+              "Đã có sổ": 738.0
+            },
+            "Nhà ngõ, hẻm": {
+              "Giấy tờ viết tay": 15.0,
+              "Không có sổ": 4.0,
+              "Sổ chung / công chứng vi bằng": 109.0,
+              "Đang chờ sổ": 10.0,
+              "Đã có sổ": 2087.0
+            },
+            "Nhà phố liền kề": {
+              "Giấy tờ viết tay": 1.0,
+              "Không có sổ": null,
+              "Sổ chung / công chứng vi bằng": 12.0,
+              "Đang chờ sổ": 3.0,
+              "Đã có sổ": 136.0
+            }
+          },
+          "trung_binh": {
+            "Nhà biệt thự": {
+              "Giấy tờ viết tay": null,
+              "Không có sổ": null,
+              "Sổ chung / công chứng vi bằng": null,
+              "Đang chờ sổ": 10.7,
+              "Đã có sổ": 26.648693548387097
+            },
+            "Nhà mặt phố, mặt tiền": {
+              "Giấy tờ viết tay": 2.875,
+              "Không có sổ": null,
+              "Sổ chung / công chứng vi bằng": 3.779785714285714,
+              "Đang chờ sổ": 3.168,
+              "Đã có sổ": 12.589424119241192
+            },
+            "Nhà ngõ, hẻm": {
+              "Giấy tờ viết tay": 1.68,
+              "Không có sổ": 2.1125,
+              "Sổ chung / công chứng vi bằng": 1.520605504587156,
+              "Đang chờ sổ": 2.79,
+              "Đã có sổ": 6.132084789788691
+            },
+            "Nhà phố liền kề": {
+              "Giấy tờ viết tay": 12.86,
+              "Không có sổ": null,
+              "Sổ chung / công chứng vi bằng": 1.6858333333333333,
+              "Đang chờ sổ": 19.633333333333333,
+              "Đã có sổ": 9.32689705882353
+            }
+          },
+          "trung_vi": {
+            "Nhà biệt thự": {
+              "Giấy tờ viết tay": null,
+              "Không có sổ": null,
+              "Sổ chung / công chứng vi bằng": null,
+              "Đang chờ sổ": 7.5,
+              "Đã có sổ": 18.7
+            },
+            "Nhà mặt phố, mặt tiền": {
+              "Giấy tờ viết tay": 2.875,
+              "Không có sổ": null,
+              "Sổ chung / công chứng vi bằng": 2.025,
+              "Đang chờ sổ": 2.49,
+              "Đã có sổ": 9.5
+            },
+            "Nhà ngõ, hẻm": {
+              "Giấy tờ viết tay": 1.65,
+              "Không có sổ": 1.875,
+              "Sổ chung / công chứng vi bằng": 1.4,
+              "Đang chờ sổ": 2.79,
+              "Đã có sổ": 5.45
+            },
+            "Nhà phố liền kề": {
+              "Giấy tờ viết tay": 12.86,
+              "Không có sổ": null,
+              "Sổ chung / công chứng vi bằng": 1.625,
+              "Đang chờ sổ": 26.0,
+              "Đã có sổ": 7.435
+            }
+          }
+        }
+      },
+      "district": {
+        "house_type": {
+          "n": {
+            "Huyện Bình Chánh": {
+              "Nhà biệt thự": 7.0,
+              "Nhà mặt phố, mặt tiền": 24.0,
+              "Nhà ngõ, hẻm": 55.0,
+              "Nhà phố liền kề": 10.0
+            },
+            "Huyện Cần Giờ": {
+              "Nhà biệt thự": 4.0,
+              "Nhà mặt phố, mặt tiền": 5.0,
+              "Nhà ngõ, hẻm": 5.0,
+              "Nhà phố liền kề": 4.0
+            },
+            "Huyện Củ Chi": {
+              "Nhà biệt thự": 2.0,
+              "Nhà mặt phố, mặt tiền": 39.0,
+              "Nhà ngõ, hẻm": 40.0,
+              "Nhà phố liền kề": 1.0
+            },
+            "Huyện Hóc Môn": {
+              "Nhà biệt thự": 7.0,
+              "Nhà mặt phố, mặt tiền": 67.0,
+              "Nhà ngõ, hẻm": 107.0,
+              "Nhà phố liền kề": 8.0
+            },
+            "Huyện Nhà Bè": {
+              "Nhà biệt thự": 5.0,
+              "Nhà mặt phố, mặt tiền": 31.0,
+              "Nhà ngõ, hẻm": 96.0,
+              "Nhà phố liền kề": 15.0
+            },
+            "Quận 1": {
+              "Nhà biệt thự": 1.0,
+              "Nhà mặt phố, mặt tiền": 24.0,
+              "Nhà ngõ, hẻm": 67.0,
+              "Nhà phố liền kề": 4.0
+            },
+            "Quận 10": {
+              "Nhà biệt thự": 1.0,
+              "Nhà mặt phố, mặt tiền": 18.0,
+              "Nhà ngõ, hẻm": 79.0,
+              "Nhà phố liền kề": 2.0
+            },
+            "Quận 11": {
+              "Nhà biệt thự": null,
+              "Nhà mặt phố, mặt tiền": 19.0,
+              "Nhà ngõ, hẻm": 75.0,
+              "Nhà phố liền kề": 1.0
+            },
+            "Quận 12": {
+              "Nhà biệt thự": 5.0,
+              "Nhà mặt phố, mặt tiền": 70.0,
+              "Nhà ngõ, hẻm": 300.0,
+              "Nhà phố liền kề": 19.0
+            },
+            "Quận 3": {
+              "Nhà biệt thự": 2.0,
+              "Nhà mặt phố, mặt tiền": 19.0,
+              "Nhà ngõ, hẻm": 75.0,
+              "Nhà phố liền kề": 2.0
+            },
+            "Quận 4": {
+              "Nhà biệt thự": 1.0,
+              "Nhà mặt phố, mặt tiền": 28.0,
+              "Nhà ngõ, hẻm": 67.0,
+              "Nhà phố liền kề": 3.0
+            },
+            "Quận 5": {
+              "Nhà biệt thự": null,
+              "Nhà mặt phố, mặt tiền": 11.0,
+              "Nhà ngõ, hẻm": 38.0,
+              "Nhà phố liền kề": null
+            },
+            "Quận 6": {
+              "Nhà biệt thự": 1.0,
+              "Nhà mặt phố, mặt tiền": 56.0,
+              "Nhà ngõ, hẻm": 88.0,
+              "Nhà phố liền kề": 3.0
+            },
+            "Quận 7": {
+              "Nhà biệt thự": 10.0,
+              "Nhà mặt phố, mặt tiền": 72.0,
+              "Nhà ngõ, hẻm": 146.0,
+              "Nhà phố liền kề": 15.0
+            },
+            "Quận 8": {
+              "Nhà biệt thự": 2.0,
+              "Nhà mặt phố, mặt tiền": 88.0,
+              "Nhà ngõ, hẻm": 238.0,
+              "Nhà phố liền kề": 2.0
+            },
+            "Quận Bình Thạnh": {
+              "Nhà biệt thự": 3.0,
+              "Nhà mặt phố, mặt tiền": 35.0,
+              "Nhà ngõ, hẻm": 247.0,
+              "Nhà phố liền kề": 5.0
+            },
+            "Quận Bình Tân": {
+              "Nhà biệt thự": 8.0,
+              "Nhà mặt phố, mặt tiền": 113.0,
+              "Nhà ngõ, hẻm": 352.0,
+              "Nhà phố liền kề": 19.0
+            },
+            "Quận Gò Vấp": {
+              "Nhà biệt thự": 4.0,
+              "Nhà mặt phố, mặt tiền": 45.0,
+              "Nhà ngõ, hẻm": 318.0,
+              "Nhà phố liền kề": 29.0
+            },
+            "Quận Phú Nhuận": {
+              "Nhà biệt thự": 2.0,
+              "Nhà mặt phố, mặt tiền": 35.0,
+              "Nhà ngõ, hẻm": 104.0,
+              "Nhà phố liền kề": 2.0
+            },
+            "Quận Tân Bình": {
+              "Nhà biệt thự": 4.0,
+              "Nhà mặt phố, mặt tiền": 52.0,
+              "Nhà ngõ, hẻm": 185.0,
+              "Nhà phố liền kề": null
+            },
+            "Quận Tân Phú": {
+              "Nhà biệt thự": 5.0,
+              "Nhà mặt phố, mặt tiền": 94.0,
+              "Nhà ngõ, hẻm": 236.0,
+              "Nhà phố liền kề": 8.0
+            },
+            "Thành phố Thủ Đức": {
+              "Nhà biệt thự": 21.0,
+              "Nhà mặt phố, mặt tiền": 98.0,
+              "Nhà ngõ, hẻm": 184.0,
+              "Nhà phố liền kề": 33.0
+            }
+          },
+          "trung_binh": {
+            "Huyện Bình Chánh": {
+              "Nhà biệt thự": 15.871428571428572,
+              "Nhà mặt phố, mặt tiền": 11.7075,
+              "Nhà ngõ, hẻm": 2.9296363636363636,
+              "Nhà phố liền kề": 8.374
+            },
+            "Huyện Cần Giờ": {
+              "Nhà biệt thự": 16.53625,
+              "Nhà mặt phố, mặt tiền": 13.38,
+              "Nhà ngõ, hẻm": 3.66,
+              "Nhà phố liền kề": 18.0425
+            },
+            "Huyện Củ Chi": {
+              "Nhà biệt thự": 6.45,
+              "Nhà mặt phố, mặt tiền": 2.6671794871794874,
+              "Nhà ngõ, hẻm": 1.619875,
+              "Nhà phố liền kề": 0.75
+            },
+            "Huyện Hóc Môn": {
+              "Nhà biệt thự": 10.514285714285714,
+              "Nhà mặt phố, mặt tiền": 6.785716417910448,
+              "Nhà ngõ, hẻm": 3.692757009336449,
+              "Nhà phố liền kề": 3.87627962175
+            },
+            "Huyện Nhà Bè": {
+              "Nhà biệt thự": 11.94,
+              "Nhà mặt phố, mặt tiền": 8.522870967741936,
+              "Nhà ngõ, hẻm": 3.98715625,
+              "Nhà phố liền kề": 4.790666666666667
+            },
+            "Quận 1": {
+              "Nhà biệt thự": 53.5,
+              "Nhà mặt phố, mặt tiền": 26.631666666666668,
+              "Nhà ngõ, hẻm": 7.580940298507462,
+              "Nhà phố liền kề": 10.575
+            },
+            "Quận 10": {
+              "Nhà biệt thự": 22.5,
+              "Nhà mặt phố, mặt tiền": 21.06111111111111,
+              "Nhà ngõ, hẻm": 8.971746835443037,
+              "Nhà phố liền kề": 6.45
+            },
+            "Quận 11": {
+              "Nhà biệt thự": null,
+              "Nhà mặt phố, mặt tiền": 13.068421052631578,
+              "Nhà ngõ, hẻm": 6.2454784,
+              "Nhà phố liền kề": 6.0
+            },
+            "Quận 12": {
+              "Nhà biệt thự": 15.32,
+              "Nhà mặt phố, mặt tiền": 7.559828571428572,
+              "Nhà ngõ, hẻm": 4.626266666663333,
+              "Nhà phố liền kề": 5.53842105263158
+            },
+            "Quận 3": {
+              "Nhà biệt thự": 35.75,
+              "Nhà mặt phố, mặt tiền": 23.826315789473682,
+              "Nhà ngõ, hẻm": 8.740226666653333,
+              "Nhà phố liền kề": 6.4
+            },
+            "Quận 4": {
+              "Nhà biệt thự": 50.0,
+              "Nhà mặt phố, mặt tiền": 11.872357142857144,
+              "Nhà ngõ, hẻm": 5.709970149253731,
+              "Nhà phố liền kề": 12.996666666666666
+            },
+            "Quận 5": {
+              "Nhà biệt thự": null,
+              "Nhà mặt phố, mặt tiền": 20.754545454545458,
+              "Nhà ngõ, hẻm": 7.04657894736842,
+              "Nhà phố liền kề": null
+            },
+            "Quận 6": {
+              "Nhà biệt thự": 17.0,
+              "Nhà mặt phố, mặt tiền": 13.221607142857144,
+              "Nhà ngõ, hẻm": 5.982272727272727,
+              "Nhà phố liền kề": 8.366666666666667
+            },
+            "Quận 7": {
+              "Nhà biệt thự": 50.3,
+              "Nhà mặt phố, mặt tiền": 18.26134722222222,
+              "Nhà ngõ, hẻm": 5.473856164383562,
+              "Nhà phố liền kề": 11.636533333333334
+            },
+            "Quận 8": {
+              "Nhà biệt thự": 9.65,
+              "Nhà mặt phố, mặt tiền": 11.17784090909091,
+              "Nhà ngõ, hẻm": 5.427061574323529,
+              "Nhà phố liền kề": 5.395
+            },
+            "Quận Bình Thạnh": {
+              "Nhà biệt thự": 28.0,
+              "Nhà mặt phố, mặt tiền": 20.329714285714285,
+              "Nhà ngõ, hẻm": 7.2064480927408905,
+              "Nhà phố liền kề": 10.88
+            },
+            "Quận Bình Tân": {
+              "Nhà biệt thự": 24.649875,
+              "Nhà mặt phố, mặt tiền": 10.681840707964602,
+              "Nhà ngõ, hẻm": 5.71760227275,
+              "Nhà phố liền kề": 7.152105263157895
+            },
+            "Quận Gò Vấp": {
+              "Nhà biệt thự": 46.7,
+              "Nhà mặt phố, mặt tiền": 9.856422222222221,
+              "Nhà ngõ, hẻm": 6.0878751572264145,
+              "Nhà phố liền kề": 11.736689655172412
+            },
+            "Quận Phú Nhuận": {
+              "Nhà biệt thự": 32.695,
+              "Nhà mặt phố, mặt tiền": 15.14,
+              "Nhà ngõ, hẻm": 7.236346153836538,
+              "Nhà phố liền kề": 16.75
+            },
+            "Quận Tân Bình": {
+              "Nhà biệt thự": 34.675,
+              "Nhà mặt phố, mặt tiền": 15.255557692307692,
+              "Nhà ngõ, hẻm": 7.219107324324325,
+              "Nhà phố liền kề": null
+            },
+            "Quận Tân Phú": {
+              "Nhà biệt thự": 13.3,
+              "Nhà mặt phố, mặt tiền": 10.817531914893618,
+              "Nhà ngõ, hẻm": 6.18519915934322,
+              "Nhà phố liền kề": 13.86
+            },
+            "Thành phố Thủ Đức": {
+              "Nhà biệt thự": 34.75333333333334,
+              "Nhà mặt phố, mặt tiền": 11.208367346938775,
+              "Nhà ngõ, hẻm": 5.629211956521739,
+              "Nhà phố liền kề": 11.56512121209091
+            }
+          },
+          "trung_vi": {
+            "Huyện Bình Chánh": {
+              "Nhà biệt thự": 15.5,
+              "Nhà mặt phố, mặt tiền": 10.5,
+              "Nhà ngõ, hẻm": 2.0,
+              "Nhà phố liền kề": 8.25
+            },
+            "Huyện Cần Giờ": {
+              "Nhà biệt thự": 18.0525,
+              "Nhà mặt phố, mặt tiền": 6.8,
+              "Nhà ngõ, hẻm": 3.1,
+              "Nhà phố liền kề": 15.9
+            },
+            "Huyện Củ Chi": {
+              "Nhà biệt thự": 6.45,
+              "Nhà mặt phố, mặt tiền": 1.2,
+              "Nhà ngõ, hẻm": 0.91,
+              "Nhà phố liền kề": 0.75
+            },
+            "Huyện Hóc Môn": {
+              "Nhà biệt thự": 10.5,
+              "Nhà mặt phố, mặt tiền": 5.7,
+              "Nhà ngõ, hẻm": 3.75,
+              "Nhà phố liền kề": 3.65
+            },
+            "Huyện Nhà Bè": {
+              "Nhà biệt thự": 9.5,
+              "Nhà mặt phố, mặt tiền": 8.6,
+              "Nhà ngõ, hẻm": 3.775,
+              "Nhà phố liền kề": 3.85
+            },
+            "Quận 1": {
+              "Nhà biệt thự": 53.5,
+              "Nhà mặt phố, mặt tiền": 24.5,
+              "Nhà ngõ, hẻm": 7.5,
+              "Nhà phố liền kề": 7.6
+            },
+            "Quận 10": {
+              "Nhà biệt thự": 22.5,
+              "Nhà mặt phố, mặt tiền": 11.65,
+              "Nhà ngõ, hẻm": 7.4,
+              "Nhà phố liền kề": 6.45
+            },
+            "Quận 11": {
+              "Nhà biệt thự": null,
+              "Nhà mặt phố, mặt tiền": 11.8,
+              "Nhà ngõ, hẻm": 6.5,
+              "Nhà phố liền kề": 6.0
+            },
+            "Quận 12": {
+              "Nhà biệt thự": 16.0,
+              "Nhà mặt phố, mặt tiền": 7.1,
+              "Nhà ngõ, hẻm": 4.5,
+              "Nhà phố liền kề": 5.6
+            },
+            "Quận 3": {
+              "Nhà biệt thự": 35.75,
+              "Nhà mặt phố, mặt tiền": 14.9,
+              "Nhà ngõ, hẻm": 8.0,
+              "Nhà phố liền kề": 6.4
+            },
+            "Quận 4": {
+              "Nhà biệt thự": 50.0,
+              "Nhà mặt phố, mặt tiền": 8.7495,
+              "Nhà ngõ, hẻm": 4.5,
+              "Nhà phố liền kề": 8.5
+            },
+            "Quận 5": {
+              "Nhà biệt thự": null,
+              "Nhà mặt phố, mặt tiền": 17.0,
+              "Nhà ngõ, hẻm": 6.05,
+              "Nhà phố liền kề": null
+            },
+            "Quận 6": {
+              "Nhà biệt thự": 17.0,
+              "Nhà mặt phố, mặt tiền": 10.95,
+              "Nhà ngõ, hẻm": 5.4,
+              "Nhà phố liền kề": 7.2
+            },
+            "Quận 7": {
+              "Nhà biệt thự": 36.0,
+              "Nhà mặt phố, mặt tiền": 16.5,
+              "Nhà ngõ, hẻm": 5.2,
+              "Nhà phố liền kề": 12.5
+            },
+            "Quận 8": {
+              "Nhà biệt thự": 9.65,
+              "Nhà mặt phố, mặt tiền": 9.275,
+              "Nhà ngõ, hẻm": 5.09,
+              "Nhà phố liền kề": 5.395
+            },
+            "Quận Bình Thạnh": {
+              "Nhà biệt thự": 28.0,
+              "Nhà mặt phố, mặt tiền": 13.0,
+              "Nhà ngõ, hẻm": 6.05,
+              "Nhà phố liền kề": 11.9
+            },
+            "Quận Bình Tân": {
+              "Nhà biệt thự": 15.2,
+              "Nhà mặt phố, mặt tiền": 9.18,
+              "Nhà ngõ, hẻm": 5.0,
+              "Nhà phố liền kề": 6.55
+            },
+            "Quận Gò Vấp": {
+              "Nhà biệt thự": 56.5,
+              "Nhà mặt phố, mặt tiền": 9.4,
+              "Nhà ngõ, hẻm": 5.1,
+              "Nhà phố liền kề": 7.189
+            },
+            "Quận Phú Nhuận": {
+              "Nhà biệt thự": 32.695,
+              "Nhà mặt phố, mặt tiền": 9.5,
+              "Nhà ngõ, hẻm": 6.925,
+              "Nhà phố liền kề": 16.75
+            },
+            "Quận Tân Bình": {
+              "Nhà biệt thự": 16.4,
+              "Nhà mặt phố, mặt tiền": 12.0,
+              "Nhà ngõ, hẻm": 6.2,
+              "Nhà phố liền kề": null
+            },
+            "Quận Tân Phú": {
+              "Nhà biệt thự": 12.0,
+              "Nhà mặt phố, mặt tiền": 9.1,
+              "Nhà ngõ, hẻm": 5.725,
+              "Nhà phố liền kề": 10.4
+            },
+            "Thành phố Thủ Đức": {
+              "Nhà biệt thự": 32.0,
+              "Nhà mặt phố, mặt tiền": 8.5,
+              "Nhà ngõ, hẻm": 5.0,
+              "Nhà phố liền kề": 9.98
+            }
+          }
+        }
+      }
+    },
+    "bien_dat_tieu_chi": {
+      "price_vnd": [
+        "land_area_m2",
+        "living_area_m2",
+        "width_m",
+        "length_m",
+        "district",
+        "house_type",
+        "legal_status",
+        "furnishing",
+        "direction",
+        "feat_hem_xe_hoi",
+        "feat_nha_chua_hoan_cong",
+        "feat_hien_trang_khac",
+        "floors",
+        "bedrooms",
+        "toilets",
+        "n_features"
+      ],
+      "log_gia": [
+        "land_area_m2",
+        "living_area_m2",
+        "width_m",
+        "length_m",
+        "district",
+        "house_type",
+        "legal_status",
+        "furnishing",
+        "is_broker",
+        "price_reduced",
+        "feat_hem_xe_hoi",
+        "feat_nha_chua_hoan_cong",
+        "feat_hien_trang_khac",
+        "floors",
+        "bedrooms",
+        "toilets",
+        "n_features"
+      ]
+    },
+    "chi_dat_khi_quy_uoc": {
+      "price_vnd": [
+        "feat_hem_xe_hoi",
+        "feat_nha_chua_hoan_cong",
+        "feat_hien_trang_khac",
+        "n_features"
+      ],
+      "log_gia": [
+        "is_broker",
+        "price_reduced",
+        "feat_hem_xe_hoi",
+        "feat_nha_chua_hoan_cong",
+        "feat_hien_trang_khac",
+        "n_features"
+      ]
+    },
+    "ma_hinh": [
+      "04-box-district",
+      "04-box-house_type",
+      "04-box-legal_status",
+      "04-box-furnishing",
+      "04-box-direction",
+      "04-box-is_main_street",
+      "04-box-floors",
+      "04-box-bedrooms",
+      "04-box-toilets",
+      "04-box-n_features",
+      "04-box-co",
+      "04-pivot-house_type-legal_status",
+      "04-pivot-district-house_type",
+      "04-eta2"
+    ]
+  },
+  "05-chon-bien": {
+    "so_tin": {
+      "xay_dung": 3097,
+      "kiem_tra": 1328
+    },
+    "kiem_tra_cheo": {
+      "so_phan": 5,
+      "so_lan_lap": 3
+    },
+    "ung_vien": [
+      "land_area_m2",
+      "width_m",
+      "length_m",
+      "floors",
+      "bedrooms",
+      "toilets",
+      "n_features",
+      "district",
+      "house_type",
+      "legal_status",
+      "feat_hem_xe_hoi",
+      "feat_nha_chua_hoan_cong",
+      "feat_hien_trang_khac"
+    ],
+    "bi_loai": {
+      "living_area_m2": 0.507910881498224,
+      "furnishing": 0.5476267355505328
+    },
+    "dang_bien": [
+      {
+        "dang": "Giá · diện tích",
+        "bac": 1,
+        "rmse": 5.232868271290986,
+        "mae": 2.8277816478001103,
+        "r2": 0.5686745377255729,
+        "sai_so_phan_tram": 27.95476731977136,
+        "so_du_doan_am": 18.733333333333334
+      },
+      {
+        "dang": "Giá · diện tích",
+        "bac": 2,
+        "rmse": 4.799345256738643,
+        "mae": 2.587585991408116,
+        "r2": 0.6344353842228815,
+        "sai_so_phan_tram": 25.582384708527186,
+        "so_du_doan_am": 18.266666666666666
+      },
+      {
+        "dang": "Giá · log diện tích",
+        "bac": 1,
+        "rmse": 5.14121760098164,
+        "mae": 2.9435508913663697,
+        "r2": 0.584495876718918,
+        "sai_so_phan_tram": 30.967949203179412,
+        "so_du_doan_am": 39.266666666666666
+      },
+      {
+        "dang": "Giá · log diện tích",
+        "bac": 2,
+        "rmse": 4.771588331881173,
+        "mae": 2.643861926718306,
+        "r2": 0.6394428401168079,
+        "sai_so_phan_tram": 26.982303542312145,
+        "so_du_doan_am": 20.666666666666668
+      },
+      {
+        "dang": "Log giá · diện tích",
+        "bac": 1,
+        "rmse": 6.061625344947147,
+        "mae": 2.526617759739338,
+        "r2": 0.4020391629826851,
+        "sai_so_phan_tram": 20.81014848525879,
+        "so_du_doan_am": 0.0
+      },
+      {
+        "dang": "Log giá · diện tích",
+        "bac": 2,
+        "rmse": 4.632748866728014,
+        "mae": 2.1495986306285184,
+        "r2": 0.6591719753861156,
+        "sai_so_phan_tram": 18.97424158286601,
+        "so_du_doan_am": 0.0
+      },
+      {
+        "dang": "Log giá · log diện tích",
+        "bac": 1,
+        "rmse": 4.120397046703829,
+        "mae": 2.0015348469833554,
+        "r2": 0.7330530058651643,
+        "sai_so_phan_tram": 18.292288661524193,
+        "so_du_doan_am": 0.0
+      },
+      {
+        "dang": "Log giá · log diện tích",
+        "bac": 2,
+        "rmse": 4.201123373934151,
+        "mae": 2.0077142181547045,
+        "r2": 0.7198425743069282,
+        "sai_so_phan_tram": 18.18468471996393,
+        "so_du_doan_am": 0.0
+      }
+    ],
+    "dang_duoc_chon": "Log giá · log diện tích",
+    "them_dan_bien": [
+      {
+        "bien": "land_area_m2",
+        "ten": "Diện tích đất",
+        "rmse": 6.797349130968653,
+        "mae": 3.3993311619594504,
+        "r2": 0.2702181920167874,
+        "giam": null,
+        "sai_so_chuan": null
+      },
+      {
+        "bien": "district",
+        "ten": "Quận, huyện",
+        "rmse": 5.113532762938053,
+        "mae": 2.5640382092088863,
+        "r2": 0.5871884706103818,
+        "giam": 0.24771662240492398,
+        "sai_so_chuan": 0.14285133046930704
+      },
+      {
+        "bien": "house_type",
+        "ten": "Loại hình nhà",
+        "rmse": 4.565631884393786,
+        "mae": 2.2968658786472265,
+        "r2": 0.6716514658828032,
+        "giam": 0.10714723146302141,
+        "sai_so_chuan": 0.05831397964915018
+      },
+      {
+        "bien": "floors",
+        "ten": "Số tầng",
+        "rmse": 4.071139083006873,
+        "mae": 2.074594132572417,
+        "r2": 0.7389759671246355,
+        "giam": 0.10830763712623992,
+        "sai_so_chuan": 0.16582960883972334
+      },
+      {
+        "bien": "bedrooms",
+        "ten": "Số phòng ngủ",
+        "rmse": 4.006645084663382,
+        "mae": 2.03461776773551,
+        "r2": 0.7465371866656161,
+        "giam": 0.015841757559375003,
+        "sai_so_chuan": 0.04426608119768538
+      },
+      {
+        "bien": "n_features",
+        "ten": "Số đặc điểm được ghi",
+        "rmse": 3.9963471534491153,
+        "mae": 2.0337296823992634,
+        "r2": 0.7478578334591032,
+        "giam": 0.002570212982848208,
+        "sai_so_chuan": 0.005033266438388249
+      },
+      {
+        "bien": "length_m",
+        "ten": "Chiều dài",
+        "rmse": 3.997579358945851,
+        "mae": 2.0336855239462266,
+        "r2": 0.7477532706217437,
+        "giam": -0.0003083329474198315,
+        "sai_so_chuan": 0.01153577997468869
+      },
+      {
+        "bien": "feat_nha_chua_hoan_cong",
+        "ten": "Chưa hoàn công",
+        "rmse": 4.000552289293623,
+        "mae": 2.034725281446956,
+        "r2": 0.7473808423049886,
+        "giam": -0.0007436826341218339,
+        "sai_so_chuan": 0.0019716723825737637
+      },
+      {
+        "bien": "width_m",
+        "ten": "Chiều ngang",
+        "rmse": 4.005355215735201,
+        "mae": 2.0360122261255778,
+        "r2": 0.7468975173343504,
+        "giam": -0.0012005658454787849,
+        "sai_so_chuan": 0.009588207683208243
+      },
+      {
+        "bien": "feat_hien_trang_khac",
+        "ten": "Hiện trạng khác",
+        "rmse": 4.012766860759878,
+        "mae": 2.034242157641383,
+        "r2": 0.745928416051391,
+        "giam": -0.0018504338880007687,
+        "sai_so_chuan": 0.008727409830024535
+      },
+      {
+        "bien": "legal_status",
+        "ten": "Giấy tờ pháp lý",
+        "rmse": 4.025819284920496,
+        "mae": 1.991516707529591,
+        "r2": 0.7448767304347794,
+        "giam": -0.003252724270691232,
+        "sai_so_chuan": 0.0516531288944247
+      },
+      {
+        "bien": "feat_hem_xe_hoi",
+        "ten": "Hẻm xe hơi",
+        "rmse": 4.044726960975983,
+        "mae": 1.993882284799014,
+        "r2": 0.7425313300797516,
+        "giam": -0.0046966032793149814,
+        "sai_so_chuan": 0.007299531203761379
+      },
+      {
+        "bien": "toilets",
+        "ten": "Số phòng vệ sinh",
+        "rmse": 4.120397046703829,
+        "mae": 2.0015348469833554,
+        "r2": 0.7330530058651643,
+        "giam": -0.01870832974831682,
+        "sai_so_chuan": 0.06781588121797771
+      }
+    ],
+    "nguong_giam": 0.01,
+    "bien_duoc_chon": [
+      "land_area_m2",
+      "district",
+      "house_type",
+      "floors",
+      "bedrooms"
+    ],
+    "thu_tren_bo_da_chon": [
+      {
+        "nhom": "Mô hình gốc",
+        "cach_lam": "Bậc 1, trung vị, quận",
+        "so_cot": 27,
+        "rmse": 4.006645084663382,
+        "mae": 2.03461776773551,
+        "r2": 0.7465371866656161,
+        "sai_so_phan_tram": 19.35460535834829,
+        "so_du_doan_am": 0.0,
+        "chenh_rmse": 0.0,
+        "sai_so_chuan": 0.0
+      },
+      {
+        "nhom": "Bậc đa thức",
+        "cach_lam": "Bậc 2",
+        "so_cot": 33,
+        "rmse": 4.010243353470271,
+        "mae": 2.0337562564170186,
+        "r2": 0.7464263774169123,
+        "sai_so_phan_tram": 19.660940200200553,
+        "so_du_doan_am": 0.0,
+        "chenh_rmse": 0.0035982688068882792,
+        "sai_so_chuan": 0.032578561210029826
+      },
+      {
+        "nhom": "Bậc đa thức",
+        "cach_lam": "Bậc 3",
+        "so_cot": 43,
+        "rmse": 4.305794994380022,
+        "mae": 2.069205458269789,
+        "r2": 0.7066653393567447,
+        "sai_so_phan_tram": 19.68572610819293,
+        "so_du_doan_am": 0.0,
+        "chenh_rmse": 0.2991499097166396,
+        "sai_so_chuan": 0.3815123587406127
+      },
+      {
+        "nhom": "Điền ô trống",
+        "cach_lam": "Trung bình",
+        "so_cot": 27,
+        "rmse": 4.012013141214176,
+        "mae": 2.0373227639168143,
+        "r2": 0.7458582145808677,
+        "sai_so_phan_tram": 19.383097027789518,
+        "so_du_doan_am": 0.0,
+        "chenh_rmse": 0.005368056550792696,
+        "sai_so_chuan": 0.0026009194393363435
+      },
+      {
+        "nhom": "Điền ô trống",
+        "cach_lam": "KNN",
+        "so_cot": 27,
+        "rmse": 4.002650302806068,
+        "mae": 2.0167896891915853,
+        "r2": 0.7469107713485628,
+        "sai_so_phan_tram": 19.20241343142771,
+        "so_du_doan_am": 0.0,
+        "chenh_rmse": -0.003994781857314856,
+        "sai_so_chuan": 0.019068158168847507
+      },
+      {
+        "nhom": "Vị trí",
+        "cach_lam": "Bỏ quận",
+        "so_cot": 6,
+        "rmse": 5.409542496566888,
+        "mae": 2.756396191305065,
+        "r2": 0.5393374189206626,
+        "sai_so_phan_tram": 24.34912684523997,
+        "so_du_doan_am": 0.0,
+        "chenh_rmse": 1.4028974119035065,
+        "sai_so_chuan": 0.17224032022265034
+      },
+      {
+        "nhom": "Vị trí",
+        "cach_lam": "Quận và khoảng cách tới trung tâm",
+        "so_cot": 28,
+        "rmse": 4.000336990222968,
+        "mae": 2.010602626929675,
+        "r2": 0.7469569336378216,
+        "sai_so_phan_tram": 19.008452194150813,
+        "so_du_doan_am": 0.0,
+        "chenh_rmse": -0.006308094440414506,
+        "sai_so_chuan": 0.09657545522370321
+      },
+      {
+        "nhom": "Vị trí",
+        "cach_lam": "Quận và phường",
+        "so_cot": 99,
+        "rmse": 3.9155857776687975,
+        "mae": 1.975604610144779,
+        "r2": 0.7586658250805752,
+        "sai_so_phan_tram": 18.73689186583522,
+        "so_du_doan_am": 0.0,
+        "chenh_rmse": -0.09105930699458546,
+        "sai_so_chuan": 0.04153144336740549
+      },
+      {
+        "nhom": "Vị trí",
+        "cach_lam": "Phường thay quận",
+        "so_cot": 78,
+        "rmse": 4.68084303938582,
+        "mae": 2.2972097582743447,
+        "r2": 0.6552554285418793,
+        "sai_so_phan_tram": 20.748341436908643,
+        "so_du_doan_am": 0.0,
+        "chenh_rmse": 0.6741979547224382,
+        "sai_so_chuan": 0.12790825924020993
+      }
+    ],
+    "ma_hinh": [
+      "05-dang-bien",
+      "05-them-bien"
+    ]
+  },
+  "06-mo-hinh": {
+    "so_tin_xay_dung": 3097,
+    "bien_dau_vao": [
+      "land_area_m2",
+      "district",
+      "house_type",
+      "floors",
+      "bedrooms"
+    ],
+    "quan_bi_gom": [],
+    "don_bien": {
+      "bien": "land_area_m2",
+      "gia": {
+        "cong_thuc": "gia_ty = b0 + b1 * dien_tich",
+        "b0": 3.690490776089578,
+        "b1": 0.06061253789448509
+      },
+      "log_gia": {
+        "cong_thuc": "gia_ty = a * dien_tich ** b",
+        "a": 0.3949714013511016,
+        "b": 0.6756153833440608,
+        "he_so_chan_log10_dong": 8.59656565085418
+      }
+    },
+    "da_bien_log_gia": {
+      "he_so_chan": 9.65698877129022,
+      "he_so_bien_so_chuan_hoa": {
+        "land_area_m2": 0.2026815908476225,
+        "floors": 0.04293802888210074,
+        "bedrooms": 0.04335088435567567
+      },
+      "trung_binh": {
+        "land_area_m2": 1.7546461569954814,
+        "floors": 2.9690022602518567,
+        "bedrooms": 3.5854052308685826
+      },
+      "do_lech_chuan": {
+        "land_area_m2": 0.2747830864084165,
+        "floors": 1.1465189578425286,
+        "bedrooms": 1.9413136899768921
+      },
+      "nhom_bi_bo_khi_ma_hoa": {
+        "house_type": "Nhà biệt thự",
+        "district": "Huyện Bình Chánh"
+      },
+      "he_so_one_hot": {
+        "house_type_Nhà mặt phố, mặt tiền": -0.08394742501612355,
+        "house_type_Nhà ngõ, hẻm": -0.22196712887686676,
+        "house_type_Nhà phố liền kề": -0.12270177105975895,
+        "district_Huyện Cần Giờ": 0.10162200137053302,
+        "district_Huyện Củ Chi": -0.5529467942954208,
+        "district_Huyện Hóc Môn": -0.005244443921364692,
+        "district_Huyện Nhà Bè": 0.1557436302283086,
+        "district_Quận 1": 0.6070382569523817,
+        "district_Quận 10": 0.5260345594150088,
+        "district_Quận 11": 0.46019606250838774,
+        "district_Quận 12": 0.16531442143729072,
+        "district_Quận 3": 0.5524322429734395,
+        "district_Quận 4": 0.42156200988039194,
+        "district_Quận 5": 0.5650136945519538,
+        "district_Quận 6": 0.38005147885687635,
+        "district_Quận 7": 0.34929395814362185,
+        "district_Quận 8": 0.3678987465645417,
+        "district_Quận Bình Thạnh": 0.4306831185880653,
+        "district_Quận Bình Tân": 0.24958019031221912,
+        "district_Quận Gò Vấp": 0.3637931693868697,
+        "district_Quận Phú Nhuận": 0.4766447677833606,
+        "district_Quận Tân Bình": 0.4072107492255022,
+        "district_Quận Tân Phú": 0.3292236705248399,
+        "district_Thành phố Thủ Đức": 0.2703405371370018
+      }
+    },
+    "doc_he_so": {
+      "so_mu_dien_tich": 0.7376057729636684,
+      "bien_so": [
+        {
+          "thay_doi": "Diện tích đất tăng 10%",
+          "gia_gap": 1.0728314183312453,
+          "phan_tram": 7.283141833124529
+        },
+        {
+          "thay_doi": "Diện tích đất gấp đôi",
+          "gia_gap": 1.6674063943247373,
+          "phan_tram": 66.74063943247373
+        },
+        {
+          "thay_doi": "Thêm một tầng",
+          "gia_gap": 1.0900609444288993,
+          "phan_tram": 9.006094442889934
+        },
+        {
+          "thay_doi": "Thêm một phòng ngủ",
+          "gia_gap": 1.0527631993482072,
+          "phan_tram": 5.276319934820717
+        }
+      ],
+      "quan_moc": "Quận Bình Tân",
+      "quan": [
+        {
+          "ten": "Quận 1",
+          "so_tin": 69,
+          "gap_nhom_moc": 2.27749832709518
+        },
+        {
+          "ten": "Quận 5",
+          "so_tin": 30,
+          "gap_nhom_moc": 2.067442807078716
+        },
+        {
+          "ten": "Quận 3",
+          "so_tin": 65,
+          "gap_nhom_moc": 2.008408508929906
+        },
+        {
+          "ten": "Quận 10",
+          "so_tin": 75,
+          "gap_nhom_moc": 1.8899676436992443
+        },
+        {
+          "ten": "Quận Phú Nhuận",
+          "so_tin": 104,
+          "gap_nhom_moc": 1.6868038262432445
+        },
+        {
+          "ten": "Quận 11",
+          "so_tin": 62,
+          "gap_nhom_moc": 1.624111614741387
+        },
+        {
+          "ten": "Quận Bình Thạnh",
+          "so_tin": 205,
+          "gap_nhom_moc": 1.517409952695196
+        },
+        {
+          "ten": "Quận 4",
+          "so_tin": 69,
+          "gap_nhom_moc": 1.4858734393640414
+        },
+        {
+          "ten": "Quận Tân Bình",
+          "so_tin": 167,
+          "gap_nhom_moc": 1.4375751565701036
+        },
+        {
+          "ten": "Quận 6",
+          "so_tin": 93,
+          "gap_nhom_moc": 1.350427547370235
+        },
+        {
+          "ten": "Quận 8",
+          "so_tin": 248,
+          "gap_nhom_moc": 1.3131627545069504
+        },
+        {
+          "ten": "Quận Gò Vấp",
+          "so_tin": 294,
+          "gap_nhom_moc": 1.3008073407373173
+        },
+        {
+          "ten": "Quận 7",
+          "so_tin": 161,
+          "gap_nhom_moc": 1.2580959602472712
+        },
+        {
+          "ten": "Quận Tân Phú",
+          "so_tin": 251,
+          "gap_nhom_moc": 1.2012778801220283
+        },
+        {
+          "ten": "Thành phố Thủ Đức",
+          "so_tin": 222,
+          "gap_nhom_moc": 1.0489634279972915
+        },
+        {
+          "ten": "Quận Bình Tân",
+          "so_tin": 353,
+          "gap_nhom_moc": 1.0
+        },
+        {
+          "ten": "Quận 12",
+          "so_tin": 270,
+          "gap_nhom_moc": 0.8236339334863543
+        },
+        {
+          "ten": "Huyện Nhà Bè",
+          "so_tin": 102,
+          "gap_nhom_moc": 0.8056815897815871
+        },
+        {
+          "ten": "Huyện Cần Giờ",
+          "so_tin": 11,
+          "gap_nhom_moc": 0.7112819879775518
+        },
+        {
+          "ten": "Huyện Bình Chánh",
+          "so_tin": 64,
+          "gap_nhom_moc": 0.562885173855423
+        },
+        {
+          "ten": "Huyện Hóc Môn",
+          "so_tin": 127,
+          "gap_nhom_moc": 0.5561287737335852
+        },
+        {
+          "ten": "Huyện Củ Chi",
+          "so_tin": 55,
+          "gap_nhom_moc": 0.1575698114715737
+        }
+      ],
+      "loai_nha_moc": "Nhà ngõ, hẻm",
+      "loai_nha": [
+        {
+          "ten": "Nhà biệt thự",
+          "so_tin": 62,
+          "gap_nhom_moc": 1.667121025789028
+        },
+        {
+          "ten": "Nhà mặt phố, mặt tiền",
+          "so_tin": 722,
+          "gap_nhom_moc": 1.3741043164583269
+        },
+        {
+          "ten": "Nhà phố liền kề",
+          "so_tin": 126,
+          "gap_nhom_moc": 1.256797643754974
+        },
+        {
+          "ten": "Nhà ngõ, hẻm",
+          "so_tin": 2187,
+          "gap_nhom_moc": 1.0
+        }
+      ]
+    },
+    "thuoc_do_tren_tap_xay_dung": {
+      "don_bien": [
+        {
+          "dang": "Giá · diện tích",
+          "so_cot": 1,
+          "hang": 1,
+          "mse": 46.78575946276637,
+          "rmse": 6.840011656625036,
+          "mae": 3.6414935227959737,
+          "r2": 0.27194804244647164,
+          "sai_so_phan_tram": 35.263312846981634,
+          "so_du_doan_am": 0
+        },
+        {
+          "dang": "Log giá · log diện tích",
+          "so_cot": 1,
+          "hang": 1,
+          "mse": 46.82259080950862,
+          "rmse": 6.842703472276774,
+          "mae": 3.3972525395133206,
+          "r2": 0.271374895095591,
+          "sai_so_phan_tram": 27.680585976667793,
+          "so_du_doan_am": 0
+        }
+      ],
+      "nam_bien": [
+        {
+          "bac": 1,
+          "dang": "Giá · diện tích",
+          "so_cot": 27,
+          "hang": 27,
+          "mse": 26.215337876893468,
+          "rmse": 5.120091588721189,
+          "mae": 2.7465840993298825,
+          "r2": 0.5920526186095407,
+          "sai_so_phan_tram": 27.55766096788529,
+          "so_du_doan_am": 93
+        },
+        {
+          "bac": 1,
+          "dang": "Log giá · log diện tích",
+          "so_cot": 27,
+          "hang": 27,
+          "mse": 16.087069778278423,
+          "rmse": 4.010868955510566,
+          "mae": 2.0122010619731583,
+          "r2": 0.7496626585126447,
+          "sai_so_phan_tram": 19.184228484937435,
+          "so_du_doan_am": 0
+        },
+        {
+          "bac": 2,
+          "dang": "Giá · diện tích",
+          "so_cot": 33,
+          "hang": 33,
+          "mse": 21.087580360227722,
+          "rmse": 4.592121553294046,
+          "mae": 2.527122667004076,
+          "r2": 0.6718477088407759,
+          "sai_so_phan_tram": 26.004254549242233,
+          "so_du_doan_am": 97
+        },
+        {
+          "bac": 2,
+          "dang": "Log giá · log diện tích",
+          "so_cot": 33,
+          "hang": 33,
+          "mse": 16.012776371748824,
+          "rmse": 4.001596727776154,
+          "mae": 2.0032395765640003,
+          "r2": 0.7508187679929288,
+          "sai_so_phan_tram": 19.404152699760708,
+          "so_du_doan_am": 0
+        },
+        {
+          "bac": 3,
+          "dang": "Giá · diện tích",
+          "so_cot": 43,
+          "hang": 43,
+          "mse": 20.39706672669309,
+          "rmse": 4.516311185767992,
+          "mae": 2.5082572073969533,
+          "r2": 0.6825930682917084,
+          "sai_so_phan_tram": 26.129936726786706,
+          "so_du_doan_am": 92
+        },
+        {
+          "bac": 3,
+          "dang": "Log giá · log diện tích",
+          "so_cot": 43,
+          "hang": 43,
+          "mse": 16.379206399420006,
+          "rmse": 4.04712322513412,
+          "mae": 2.004712383912177,
+          "r2": 0.7451166034450878,
+          "sai_so_phan_tram": 19.51346943405895,
+          "so_du_doan_am": 0
+        }
+      ]
+    },
+    "can_nha_vi_du": {
+      "nha": {
+        "land_area_m2": 56.0,
+        "district": "Quận Bình Tân",
+        "house_type": "Nhà ngõ, hẻm",
+        "floors": 3.0,
+        "bedrooms": 3.0
+      },
+      "gia_du_doan_ty": {
+        "mo_hinh_gia": 4.189002033223277,
+        "mo_hinh_log_gia": 4.655074785642558
+      },
+      "khoang_dien_tich_ve": [
+        12.0,
+        359.1999999999998
+      ]
+    },
+    "ma_hinh": [
+      "06-he-so-bien-so",
+      "06-he-so-quan",
+      "06-he-so-loai-nha",
+      "06-gia-theo-dien-tich",
+      "06-reg-don-bien-gia",
+      "06-reg-don-bien-log-gia",
+      "06-residual-don-bien-gia",
+      "06-residual-da-bien-gia",
+      "06-residual-da-bien-log-gia",
+      "06-residual-bac-2-log-gia",
+      "06-residual-bac-3-log-gia",
+      "06-residual-da-bien-log-gia-thang-log",
+      "06-phan-phoi-da-bien-gia",
+      "06-phan-phoi-da-bien-log-gia",
+      "06-phan-phoi-bac-2-log-gia",
+      "06-phan-phoi-bac-3-log-gia"
+    ]
+  },
+  "09-tien-ich": {
+    "ngay_thu": [
+      "2026-12-24"
+    ],
+    "so_diem_osm": 6119,
+    "so_diem_tung_nhom": {
+      "school": 2072,
+      "university": 162,
+      "hospital": 245,
+      "market": 759,
+      "mall": 63,
+      "convenience": 1660,
+      "park": 1144,
+      "metro": 14
+    },
+    "so_tin_tap_xay_dung": 3097,
+    "so_tin": 3094,
+    "so_toa_do_khac_nhau": 1388,
+    "so_tin_chung_toa_do": 2278,
+    "so_tin_gan_metro": {
+      "1_km": 75,
+      "2_km": 245
+    },
+    "phan_phoi": {
+      "dist_school_km": {
+        "min": 0.009,
+        "median": 0.258,
+        "mean": 0.3677378797672915,
+        "max": 7.385,
+        "ti_le_bang_0_pct": null
+      },
+      "dist_university_km": {
+        "min": 0.013,
+        "median": 1.303,
+        "mean": 1.8742792501616032,
+        "max": 41.113,
+        "ti_le_bang_0_pct": null
+      },
+      "dist_hospital_km": {
+        "min": 0.048,
+        "median": 1.0314999999999999,
+        "mean": 1.2981308985132516,
+        "max": 8.87,
+        "ti_le_bang_0_pct": null
+      },
+      "dist_market_km": {
+        "min": 0.009,
+        "median": 0.421,
+        "mean": 0.5879583063994828,
+        "max": 8.231,
+        "ti_le_bang_0_pct": null
+      },
+      "dist_mall_km": {
+        "min": 0.089,
+        "median": 1.936,
+        "mean": 2.608290562378798,
+        "max": 22.096,
+        "ti_le_bang_0_pct": null
+      },
+      "dist_convenience_km": {
+        "min": 0.005,
+        "median": 0.327,
+        "mean": 0.5680116354234002,
+        "max": 14.921,
+        "ti_le_bang_0_pct": null
+      },
+      "dist_park_km": {
+        "min": 0.011,
+        "median": 0.473,
+        "mean": 0.7018106011635423,
+        "max": 9.783,
+        "ti_le_bang_0_pct": null
+      },
+      "dist_metro_km": {
+        "min": 0.247,
+        "median": 6.966,
+        "mean": 7.391569812540401,
+        "max": 49.621,
+        "ti_le_bang_0_pct": null
+      },
+      "n_school_1km": {
+        "min": 0.0,
+        "median": 10.0,
+        "mean": 12.662249515190691,
+        "max": 48.0,
+        "ti_le_bang_0_pct": 4.298642533936651
+      },
+      "n_university_1km": {
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.9680025856496445,
+        "max": 8.0,
+        "ti_le_bang_0_pct": 60.08403361344538
+      },
+      "n_hospital_1km": {
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 1.5226244343891402,
+        "max": 20.0,
+        "ti_le_bang_0_pct": 51.519069166127984
+      },
+      "n_market_1km": {
+        "min": 0.0,
+        "median": 4.0,
+        "mean": 5.417259211376859,
+        "max": 52.0,
+        "ti_le_bang_0_pct": 14.641241111829348
+      },
+      "n_mall_1km": {
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.39463477698771815,
+        "max": 11.0,
+        "ti_le_bang_0_pct": 77.98965740142211
+      },
+      "n_convenience_1km": {
+        "min": 0.0,
+        "median": 6.0,
+        "mean": 8.406270200387848,
+        "max": 73.0,
+        "ti_le_bang_0_pct": 13.510019392372334
+      },
+      "n_park_1km": {
+        "min": 0.0,
+        "median": 5.0,
+        "mean": 6.232708468002586,
+        "max": 43.0,
+        "ti_le_bang_0_pct": 16.7420814479638
+      },
+      "n_metro_1km": {
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.031027795733678087,
+        "max": 2.0,
+        "ti_le_bang_0_pct": 97.5759534583064
+      }
+    },
+    "tuong_quan": {
+      "dist_center_km": {
+        "Log giá trên m²": -0.6796429167251904,
+        "Log giá rao bán": -0.2800524068476736,
+        "Phần dư log giá": -0.060646210027000075
+      },
+      "dist_metro_km": {
+        "Log giá trên m²": -0.6497221707473096,
+        "Log giá rao bán": -0.2921051035641766,
+        "Phần dư log giá": -0.06374699655984267
+      },
+      "dist_mall_km": {
+        "Log giá trên m²": -0.5981901353289173,
+        "Log giá rao bán": -0.2863054302785209,
+        "Phần dư log giá": -0.08420041242846502
+      },
+      "dist_park_km": {
+        "Log giá trên m²": -0.5733025911988489,
+        "Log giá rao bán": -0.2826104083926759,
+        "Phần dư log giá": -0.04635666071209717
+      },
+      "n_school_1km": {
+        "Log giá trên m²": 0.5274293761757778,
+        "Log giá rao bán": 0.20183785813262067,
+        "Phần dư log giá": 0.052680581514465204
+      },
+      "dist_hospital_km": {
+        "Log giá trên m²": -0.5131098823148214,
+        "Log giá rao bán": -0.22376726483833317,
+        "Phần dư log giá": -0.052409653983691296
+      },
+      "dist_university_km": {
+        "Log giá trên m²": -0.4666475533527909,
+        "Log giá rao bán": -0.1810874637415649,
+        "Phần dư log giá": -0.04552943710065383
+      },
+      "dist_market_km": {
+        "Log giá trên m²": -0.45360928014089824,
+        "Log giá rao bán": -0.14128554012395045,
+        "Phần dư log giá": 0.017563801934085778
+      },
+      "n_convenience_1km": {
+        "Log giá trên m²": 0.4500491373842107,
+        "Log giá rao bán": 0.20006064179911007,
+        "Phần dư log giá": 0.056322318816260986
+      },
+      "n_market_1km": {
+        "Log giá trên m²": 0.44913056922821337,
+        "Log giá rao bán": 0.1725148604610214,
+        "Phần dư log giá": 0.0480877469705022
+      },
+      "n_hospital_1km": {
+        "Log giá trên m²": 0.4008494274559342,
+        "Log giá rao bán": 0.18969562280239505,
+        "Phần dư log giá": 0.058109659725983746
+      },
+      "dist_convenience_km": {
+        "Log giá trên m²": -0.3955844836348719,
+        "Log giá rao bán": -0.15360927789138754,
+        "Phần dư log giá": -0.02864438579587967
+      },
+      "dist_school_km": {
+        "Log giá trên m²": -0.3944977172081832,
+        "Log giá rao bán": -0.15565248104905482,
+        "Phần dư log giá": 0.002723894065673178
+      },
+      "n_university_1km": {
+        "Log giá trên m²": 0.38494972197145616,
+        "Log giá rao bán": 0.17774702494137146,
+        "Phần dư log giá": 0.04773232069953956
+      },
+      "n_park_1km": {
+        "Log giá trên m²": 0.3546891906116265,
+        "Log giá rao bán": 0.20163637747813012,
+        "Phần dư log giá": 0.0637447013584905
+      },
+      "n_mall_1km": {
+        "Log giá trên m²": 0.28098235019243634,
+        "Log giá rao bán": 0.1257877907480464,
+        "Phần dư log giá": 0.0687910539288231
+      },
+      "n_metro_1km": {
+        "Log giá trên m²": 0.12136990818745126,
+        "Log giá rao bán": 0.05688647926033056,
+        "Phần dư log giá": 0.06221233284089374
+      }
+    },
+    "so_sanh_mo_hinh": {
+      "5 biến": {
+        "so_cot": 27,
+        "rmse": 4.0406671081467245,
+        "mae": 2.040855480174923,
+        "r2": 0.7423075612100389,
+        "sai_so_phan_tram": 19.43780830129056,
+        "chenh_rmse": 0.0,
+        "sai_so_chuan": 0.0
+      },
+      "5 biến + 16 cột tiện ích": {
+        "so_cot": 43,
+        "rmse": 3.9717799785047294,
+        "mae": 2.0002931244187496,
+        "r2": 0.7507652049228783,
+        "sai_so_phan_tram": 19.20279496613971,
+        "chenh_rmse": -0.06888712964199514,
+        "sai_so_chuan": 0.03060527729296657
+      },
+      "5 biến + 8 cột khoảng cách": {
+        "so_cot": 35,
+        "rmse": 3.9951272514829124,
+        "mae": 2.0027405607850732,
+        "r2": 0.7479136212831292,
+        "sai_so_phan_tram": 19.1335013463402,
+        "chenh_rmse": -0.04553985666381217,
+        "sai_so_chuan": 0.03161608233037125
+      },
+      "5 biến + 8 cột đếm": {
+        "so_cot": 35,
+        "rmse": 3.9722524458025883,
+        "mae": 2.0151358980529626,
+        "r2": 0.7508552262623753,
+        "sai_so_phan_tram": 19.432173689240294,
+        "chenh_rmse": -0.06841466234413597,
+        "sai_so_chuan": 0.021673110411772556
+      },
+      "5 biến + khoảng cách trung tâm": {
+        "so_cot": 28,
+        "rmse": 3.9957791115753074,
+        "mae": 2.0093793286332,
+        "r2": 0.7475963540743406,
+        "sai_so_phan_tram": 19.028613003775195,
+        "chenh_rmse": -0.04488799657141695,
+        "sai_so_chuan": 0.038016377085923876
+      },
+      "Bỏ quận": {
+        "so_cot": 6,
+        "rmse": 5.447694702228133,
+        "mae": 2.757922255238239,
+        "r2": 0.5336162699985946,
+        "sai_so_phan_tram": 24.24280682192712,
+        "chenh_rmse": 1.4070275940814092,
+        "sai_so_chuan": 0.19194592208506456
+      },
+      "Bỏ quận + khoảng cách trung tâm": {
+        "so_cot": 7,
+        "rmse": 4.3366703269829925,
+        "mae": 2.136818692648115,
+        "r2": 0.7022913171726337,
+        "sai_so_phan_tram": 19.678810401695632,
+        "chenh_rmse": 0.2960032188362684,
+        "sai_so_chuan": 0.08159440386686495
+      },
+      "Bỏ quận + 16 cột tiện ích": {
+        "so_cot": 22,
+        "rmse": 4.158411688913424,
+        "mae": 2.0987263104755822,
+        "r2": 0.7269343566668212,
+        "sai_so_phan_tram": 20.25398352134899,
+        "chenh_rmse": 0.11774458076669957,
+        "sai_so_chuan": 0.09295839520896429
+      },
+      "Bỏ quận + khoảng cách trung tâm + 16 cột tiện ích": {
+        "so_cot": 23,
+        "rmse": 4.163467630497518,
+        "mae": 2.0858644638214567,
+        "r2": 0.7256486276707644,
+        "sai_so_phan_tram": 20.123678174718957,
+        "chenh_rmse": 0.12280052235079457,
+        "sai_so_chuan": 0.09858232338908145
+      }
+    },
+    "ti_le_bu_chenh_rmse_pct": {
+      "Bỏ quận + khoảng cách trung tâm": 78.96251501524272,
+      "Bỏ quận + 16 cột tiện ích": 91.63167934573661,
+      "Bỏ quận + khoảng cách trung tâm + 16 cột tiện ích": 91.27234441830794
+    },
+    "them_tung_cot": {
+      "n_hospital_1km": {
+        "rmse": 3.99121311626886,
+        "giam_rmse_pct": 1.2239066113156376,
+        "sai_so_chuan_diem_pct": 0.33399771609721624
+      },
+      "dist_mall_km": {
+        "rmse": 3.9985719949838794,
+        "giam_rmse_pct": 1.0417862208439308,
+        "sai_so_chuan_diem_pct": 0.4107179072789945
+      },
+      "dist_metro_km": {
+        "rmse": 4.000955980678758,
+        "giam_rmse_pct": 0.9827864163296677,
+        "sai_so_chuan_diem_pct": 0.5714068099976367
+      },
+      "n_school_1km": {
+        "rmse": 4.005660877791816,
+        "giam_rmse_pct": 0.8663477940147576,
+        "sai_so_chuan_diem_pct": 0.36476824617757125
+      },
+      "dist_hospital_km": {
+        "rmse": 4.01040004060007,
+        "giam_rmse_pct": 0.7490611509577528,
+        "sai_so_chuan_diem_pct": 0.22211512280927992
+      },
+      "n_convenience_1km": {
+        "rmse": 4.018293924496261,
+        "giam_rmse_pct": 0.5537002443322874,
+        "sai_so_chuan_diem_pct": 0.3777450132337139
+      },
+      "n_market_1km": {
+        "rmse": 4.018361784031858,
+        "giam_rmse_pct": 0.5520208301716938,
+        "sai_so_chuan_diem_pct": 0.368056633960903
+      },
+      "n_mall_1km": {
+        "rmse": 4.020774101778651,
+        "giam_rmse_pct": 0.4923198530254228,
+        "sai_so_chuan_diem_pct": 0.59212748822083
+      },
+      "n_park_1km": {
+        "rmse": 4.020979256837717,
+        "giam_rmse_pct": 0.48724259589000507,
+        "sai_so_chuan_diem_pct": 0.4022969537866174
+      },
+      "dist_park_km": {
+        "rmse": 4.023147130422062,
+        "giam_rmse_pct": 0.4335912178793309,
+        "sai_so_chuan_diem_pct": 0.3016532549112462
+      },
+      "n_university_1km": {
+        "rmse": 4.024030555494594,
+        "giam_rmse_pct": 0.41172787084064916,
+        "sai_so_chuan_diem_pct": 0.5146755164863168
+      },
+      "n_metro_1km": {
+        "rmse": 4.02676157248158,
+        "giam_rmse_pct": 0.3441396010353769,
+        "sai_so_chuan_diem_pct": 0.1773130652798482
+      },
+      "dist_convenience_km": {
+        "rmse": 4.028473757554061,
+        "giam_rmse_pct": 0.3017657794199016,
+        "sai_so_chuan_diem_pct": 0.14785218053545504
+      },
+      "dist_university_km": {
+        "rmse": 4.040443508359128,
+        "giam_rmse_pct": 0.005533734445607599,
+        "sai_so_chuan_diem_pct": 0.33586399752803126
+      },
+      "dist_school_km": {
+        "rmse": 4.04389756739071,
+        "giam_rmse_pct": -0.07994866088997674,
+        "sai_so_chuan_diem_pct": 0.06938709540625097
+      },
+      "dist_market_km": {
+        "rmse": 4.047287457809438,
+        "giam_rmse_pct": -0.16384298645555193,
+        "sai_so_chuan_diem_pct": 0.10007309423591404
+      }
+    },
+    "ma_hinh": [
+      "09-ban-do-tien-ich",
+      "09-ban-do-mat-do",
+      "09-tuong-quan",
+      "09-thay-quan",
+      "09-them-tung-cot"
+    ]
+  },
+  "10-do-rong-hem": {
+    "ngay_thu": {
+      "bo_sach": [
+        "2026-12-15"
+      ],
+      "do_rong": [
+        "2026-12-24"
+      ]
+    },
+    "do_phu": {
+      "Nhà ngõ, hẻm": {
+        "so_tin": 3102,
+        "con_hien_thi": 2163,
+        "co_ghi_do_rong": 727,
+        "khong_ghi": 1436,
+        "khong_con_hien_thi": 939,
+        "do_rong_hem": 604,
+        "do_rong_duong": 123
+      },
+      "Nhà mặt phố, mặt tiền": {
+        "so_tin": 1043,
+        "con_hien_thi": 722,
+        "co_ghi_do_rong": 187,
+        "khong_ghi": 535,
+        "khong_con_hien_thi": 321,
+        "do_rong_hem": 43,
+        "do_rong_duong": 144
+      },
+      "Nhà phố liền kề": {
+        "so_tin": 185,
+        "con_hien_thi": 144,
+        "co_ghi_do_rong": 45,
+        "khong_ghi": 99,
+        "khong_con_hien_thi": 41,
+        "do_rong_hem": 26,
+        "do_rong_duong": 19
+      },
+      "Nhà biệt thự": {
+        "so_tin": 95,
+        "con_hien_thi": 71,
+        "co_ghi_do_rong": 15,
+        "khong_ghi": 56,
+        "khong_con_hien_thi": 24,
+        "do_rong_hem": 3,
+        "do_rong_duong": 12
+      }
+    },
+    "tong_do_phu": {
+      "so_tin": 4425,
+      "con_hien_thi": 3100,
+      "co_ghi_do_rong": 974,
+      "khong_ghi": 2126,
+      "khong_con_hien_thi": 1325,
+      "do_rong_hem": 676,
+      "do_rong_duong": 298
+    },
+    "soat_tay": {
+      "so_doan": 40,
+      "so_doc_dung": 40
+    },
+    "so_tin_tap_xay_dung": 3097,
+    "so_khong_con_hien_thi_tap_xay_dung": 931,
+    "so_sanh_co_ghi_va_khong_ghi": {
+      "Có ghi độ rộng": {
+        "so_tin": 697,
+        "gia_ty": 6.38,
+        "dien_tich": 57.5,
+        "gia_m2": 113.851745,
+        "moi_gioi_pct": 88.23529411764706,
+        "nha_hem_pct": 76.47058823529412
+      },
+      "Không ghi": {
+        "so_tin": 1469,
+        "gia_ty": 6.0,
+        "dien_tich": 57.0,
+        "gia_m2": 113.741255,
+        "moi_gioi_pct": 81.96051735874744,
+        "nha_hem_pct": 67.32471068754255
+      }
+    },
+    "dem_nha_hem": {
+      "Có số đo hẻm": 449,
+      "Chỉ có số đo đường": 84,
+      "Còn hiển thị, không ghi": 989,
+      "Không còn hiển thị": 665
+    },
+    "nhom_do_rong": {
+      "Dưới 3 m": {
+        "so_tin": 26,
+        "so_tin_co_gia_m2": 26,
+        "gia_ty": 3.25,
+        "gia_m2": 126.57827499999999,
+        "dien_tich": 31.65
+      },
+      "3 đến dưới 5 m": {
+        "so_tin": 200,
+        "so_tin_co_gia_m2": 199,
+        "gia_ty": 5.195,
+        "gia_m2": 121.29694,
+        "dien_tich": 40.0
+      },
+      "5 đến dưới 8 m": {
+        "so_tin": 173,
+        "so_tin_co_gia_m2": 173,
+        "gia_ty": 6.0,
+        "gia_m2": 104.80769,
+        "dien_tich": 58.0
+      },
+      "Từ 8 m": {
+        "so_tin": 50,
+        "so_tin_co_gia_m2": 50,
+        "gia_ty": 7.79,
+        "gia_m2": 128.02564,
+        "dien_tich": 60.0
+      }
+    },
+    "anova": {
+      "so_tin": 448,
+      "F": 2.1202427595123003,
+      "p_value": 0.09692349696252937,
+      "eta2": 0.014123629968470497
+    },
+    "ti_so_gia": {
+      "Dưới 3 m": {
+        "so_tin": 26,
+        "trung_vi": 1.0336692587992347,
+        "ci95_duoi": 0.9629715263946073,
+        "ci95_tren": 1.1472541754375596
+      },
+      "3 đến dưới 5 m": {
+        "so_tin": 200,
+        "trung_vi": 1.01498311335784,
+        "ci95_duoi": 0.9611469685209773,
+        "ci95_tren": 1.051041298220378
+      },
+      "5 đến dưới 8 m": {
+        "so_tin": 173,
+        "trung_vi": 1.0803188691522594,
+        "ci95_duoi": 1.032678706950455,
+        "ci95_tren": 1.1262187072070031
+      },
+      "Từ 8 m": {
+        "so_tin": 50,
+        "trung_vi": 1.2378073397597689,
+        "ci95_duoi": 1.1463765734132312,
+        "ci95_tren": 1.3193052731326265
+      },
+      "Không ghi": {
+        "so_tin": 989,
+        "trung_vi": 1.0060014467584086,
+        "ci95_duoi": 0.9801745464736229,
+        "ci95_tren": 1.0332696550747413
+      }
+    },
+    "tuong_quan": {
+      "so_tin": 449,
+      "r": 0.24246155500477462,
+      "p_value": 1.9805301113027255e-07
+    },
+    "so_sanh_mo_hinh": {
+      "Tin còn hiển thị": {
+        "so_tin": 2166,
+        "trong_bang": {
+          "Có ghi độ rộng": 697,
+          "Không ghi": 1469
+        },
+        "ngoai_bang": {
+          "Còn hiển thị, không ghi": 0,
+          "Không còn hiển thị": 931
+        },
+        "bang": {
+          "5 biến": {
+            "rmse": 4.164232088162375,
+            "mae": 2.1528292517462178,
+            "r2": 0.7428879232299054,
+            "sai_so_phan_tram": 20.007623310331464,
+            "chenh_rmse": 0.0,
+            "sai_so_chuan": 0.0
+          },
+          "5 biến + log độ rộng + cờ có ghi": {
+            "rmse": 4.202257708920645,
+            "mae": 2.14441317646176,
+            "r2": 0.7386355471387418,
+            "sai_so_phan_tram": 19.610270709721263,
+            "chenh_rmse": 0.038025620758270345,
+            "sai_so_chuan": 0.05011813439863413
+          }
+        }
+      },
+      "Tin có độ rộng": {
+        "so_tin": 697,
+        "trong_bang": {
+          "Có ghi độ rộng": 697,
+          "Không ghi": 0
+        },
+        "ngoai_bang": {
+          "Còn hiển thị, không ghi": 1469,
+          "Không còn hiển thị": 931
+        },
+        "bang": {
+          "5 biến": {
+            "rmse": 3.1636548942217866,
+            "mae": 1.857663116087201,
+            "r2": 0.615334880141695,
+            "sai_so_phan_tram": 19.36265428627267,
+            "chenh_rmse": 0.0,
+            "sai_so_chuan": 0.0
+          },
+          "5 biến + log độ rộng": {
+            "rmse": 2.968255159971497,
+            "mae": 1.7329980093749318,
+            "r2": 0.6536154273955618,
+            "sai_so_phan_tram": 17.14746055746724,
+            "chenh_rmse": -0.1953997342502902,
+            "sai_so_chuan": 0.11514866392724427
+          }
+        }
+      }
+    },
+    "he_so_do_rong": {
+      "b": 0.06011176896476996,
+      "s": 0.2192703217116591,
+      "b_chia_s": 0.27414457412899246,
+      "gia_gap": 1.209276852785576,
+      "doi_pct": 20.927685278557597
+    },
+    "ma_hinh": [
+      "10-do-phu",
+      "10-phan-phoi",
+      "10-gia-m2",
+      "10-gia-theo-do-rong"
+    ]
+  },
+  "07-danh-gia": {
+    "so_tin": {
+      "xay_dung": 3097
+    },
+    "bien": [
+      "land_area_m2",
+      "district",
+      "house_type",
+      "floors",
+      "bedrooms"
+    ],
+    "chia_tap": {
+      "test_size": 0.3,
+      "random_state": 42
+    },
+    "chia_mot_luot": {
+      "test_size": 0.3,
+      "random_state": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "tung_luot": [
+        {
+          "random_state": 0,
+          "rmse_hoc": 4.043881705669708,
+          "rmse_giu_ra": 3.9103284162284644,
+          "r2_hoc": 0.7323008817640757,
+          "r2_giu_ra": 0.7865823029572574
+        },
+        {
+          "random_state": 1,
+          "rmse_hoc": 4.179749465362511,
+          "rmse_giu_ra": 3.68462445783018,
+          "r2_hoc": 0.7277477412085982,
+          "r2_giu_ra": 0.7893772352975642
+        },
+        {
+          "random_state": 2,
+          "rmse_hoc": 3.838866410949063,
+          "rmse_giu_ra": 4.27466532533034,
+          "r2_hoc": 0.7670204343939369,
+          "r2_giu_ra": 0.7256568586752477
+        },
+        {
+          "random_state": 3,
+          "rmse_hoc": 3.8089593585638806,
+          "rmse_giu_ra": 4.450871529777204,
+          "r2_hoc": 0.7693449119034453,
+          "r2_giu_ra": 0.7061895563464857
+        },
+        {
+          "random_state": 4,
+          "rmse_hoc": 4.200206995794676,
+          "rmse_giu_ra": 3.51168184305462,
+          "r2_hoc": 0.7461405779583701,
+          "r2_giu_ra": 0.7629008761823983
+        },
+        {
+          "random_state": 5,
+          "rmse_hoc": 4.146379713596337,
+          "rmse_giu_ra": 3.5964083854553595,
+          "r2_hoc": 0.7491545143015155,
+          "r2_giu_ra": 0.7617862992349499
+        },
+        {
+          "random_state": 6,
+          "rmse_hoc": 4.106042282348225,
+          "rmse_giu_ra": 3.8911993922171497,
+          "r2_hoc": 0.7442883793970105,
+          "r2_giu_ra": 0.7488054688867292
+        },
+        {
+          "random_state": 7,
+          "rmse_hoc": 3.757278054243292,
+          "rmse_giu_ra": 4.610615106780702,
+          "r2_hoc": 0.7714395679604084,
+          "r2_giu_ra": 0.6966520647425509
+        },
+        {
+          "random_state": 8,
+          "rmse_hoc": 4.110306164700835,
+          "rmse_giu_ra": 3.768373064256138,
+          "r2_hoc": 0.7399130652872212,
+          "r2_giu_ra": 0.7732806773174199
+        },
+        {
+          "random_state": 9,
+          "rmse_hoc": 4.262749811181188,
+          "rmse_giu_ra": 3.391210592537412,
+          "r2_hoc": 0.7469793646146539,
+          "r2_giu_ra": 0.7522903830029662
+        },
+        {
+          "random_state": 10,
+          "rmse_hoc": 4.1626237140924625,
+          "rmse_giu_ra": 3.6909105101528312,
+          "r2_hoc": 0.7395396919041279,
+          "r2_giu_ra": 0.768816702554126
+        },
+        {
+          "random_state": 11,
+          "rmse_hoc": 3.923390661711386,
+          "rmse_giu_ra": 4.205766314439594,
+          "r2_hoc": 0.7691422247610323,
+          "r2_giu_ra": 0.6979676380113322
+        },
+        {
+          "random_state": 12,
+          "rmse_hoc": 4.084153326426208,
+          "rmse_giu_ra": 3.761046847223709,
+          "r2_hoc": 0.7499895192122992,
+          "r2_giu_ra": 0.7579657132071544
+        },
+        {
+          "random_state": 13,
+          "rmse_hoc": 3.868007819415208,
+          "rmse_giu_ra": 4.405259339876147,
+          "r2_hoc": 0.7653887768493108,
+          "r2_giu_ra": 0.7032728860381111
+        },
+        {
+          "random_state": 14,
+          "rmse_hoc": 4.0217267938307835,
+          "rmse_giu_ra": 4.035363670189478,
+          "r2_hoc": 0.7412375717686572,
+          "r2_giu_ra": 0.7617467979763376
+        },
+        {
+          "random_state": 15,
+          "rmse_hoc": 4.134036522023089,
+          "rmse_giu_ra": 3.659127784746347,
+          "r2_hoc": 0.7469867166758575,
+          "r2_giu_ra": 0.7632279107438498
+        },
+        {
+          "random_state": 16,
+          "rmse_hoc": 3.731561675613232,
+          "rmse_giu_ra": 4.550602752647414,
+          "r2_hoc": 0.7643891792128896,
+          "r2_giu_ra": 0.7285094243641587
+        },
+        {
+          "random_state": 17,
+          "rmse_hoc": 4.039999361972524,
+          "rmse_giu_ra": 3.8771974105758007,
+          "r2_hoc": 0.7399859388866401,
+          "r2_giu_ra": 0.7779885588686323
+        },
+        {
+          "random_state": 18,
+          "rmse_hoc": 3.971403671607278,
+          "rmse_giu_ra": 4.157275743479246,
+          "r2_hoc": 0.7411872305794742,
+          "r2_giu_ra": 0.7599574725869549
+        },
+        {
+          "random_state": 19,
+          "rmse_hoc": 4.00850846365217,
+          "rmse_giu_ra": 3.8995631344647426,
+          "r2_hoc": 0.7505282155476789,
+          "r2_giu_ra": 0.7620502893231832
+        }
+      ],
+      "tom_tat": {
+        "nho_nhat": {
+          "rmse_hoc": 3.731561675613232,
+          "rmse_giu_ra": 3.391210592537412,
+          "r2_hoc": 0.7277477412085982,
+          "r2_giu_ra": 0.6966520647425509
+        },
+        "trung_vi": {
+          "rmse_hoc": 4.041940533821116,
+          "rmse_giu_ra": 3.895381263340946,
+          "r2_hoc": 0.7469830406452557,
+          "r2_giu_ra": 0.7608521352816462
+        },
+        "lon_nhat": {
+          "rmse_hoc": 4.262749811181188,
+          "rmse_giu_ra": 4.610615106780702,
+          "r2_hoc": 0.7714395679604084,
+          "r2_giu_ra": 0.7893772352975642
+        }
+      }
+    },
+    "kiem_tra_cheo": {
+      "n_splits": 5,
+      "n_repeats": 3,
+      "random_state": 0,
+      "ti_le_giu_ra_xap_xi": 0.2,
+      "tung_luot": [
+        {
+          "lan_lap": 1,
+          "phan": 1,
+          "rmse_hoc": 4.037041031181585,
+          "r2_hoc": 0.741657994032156,
+          "rmse_giu_ra": 3.854004766141003,
+          "r2_giu_ra": 0.7845921759578347
+        },
+        {
+          "lan_lap": 1,
+          "phan": 2,
+          "rmse_hoc": 4.004604388592981,
+          "r2_hoc": 0.7473691020399671,
+          "rmse_giu_ra": 4.120668153621389,
+          "r2_giu_ra": 0.7479694657431628
+        },
+        {
+          "lan_lap": 1,
+          "phan": 3,
+          "rmse_hoc": 3.685938063055201,
+          "r2_hoc": 0.7712365597662333,
+          "rmse_giu_ra": 5.192010885998689,
+          "r2_giu_ra": 0.6773953500640195
+        },
+        {
+          "lan_lap": 1,
+          "phan": 4,
+          "rmse_hoc": 4.133065449751223,
+          "r2_hoc": 0.7433101441110829,
+          "rmse_giu_ra": 3.4581495435171843,
+          "r2_giu_ra": 0.7827517648482104
+        },
+        {
+          "lan_lap": 1,
+          "phan": 5,
+          "rmse_hoc": 4.153994644729399,
+          "r2_hoc": 0.7491425659406072,
+          "rmse_giu_ra": 3.337142521419419,
+          "r2_giu_ra": 0.758323293662836
+        },
+        {
+          "lan_lap": 2,
+          "phan": 1,
+          "rmse_hoc": 4.140891827624373,
+          "r2_hoc": 0.751175410504507,
+          "rmse_giu_ra": 3.5410944928694166,
+          "r2_giu_ra": 0.7239452588916679
+        },
+        {
+          "lan_lap": 2,
+          "phan": 2,
+          "rmse_hoc": 3.8330056051291392,
+          "r2_hoc": 0.7493211020074814,
+          "rmse_giu_ra": 4.606686965639985,
+          "r2_giu_ra": 0.7549338567464041
+        },
+        {
+          "lan_lap": 2,
+          "phan": 3,
+          "rmse_hoc": 3.9277415984609476,
+          "r2_hoc": 0.7569094777207979,
+          "rmse_giu_ra": 4.311969169096286,
+          "r2_giu_ra": 0.724325145172689
+        },
+        {
+          "lan_lap": 2,
+          "phan": 4,
+          "rmse_hoc": 3.901408818821705,
+          "r2_hoc": 0.7541139448816313,
+          "rmse_giu_ra": 4.567904598192018,
+          "r2_giu_ra": 0.716431738329302
+        },
+        {
+          "lan_lap": 2,
+          "phan": 5,
+          "rmse_hoc": 4.194231031075103,
+          "r2_hoc": 0.7427332060689686,
+          "rmse_giu_ra": 3.0854823821698583,
+          "r2_giu_ra": 0.7998565164815422
+        },
+        {
+          "lan_lap": 3,
+          "phan": 1,
+          "rmse_hoc": 3.978728754573507,
+          "r2_hoc": 0.7476144756825598,
+          "rmse_giu_ra": 4.094372923249295,
+          "r2_giu_ra": 0.7618670959456166
+        },
+        {
+          "lan_lap": 3,
+          "phan": 2,
+          "rmse_hoc": 4.249677510102164,
+          "r2_hoc": 0.7450605593085785,
+          "rmse_giu_ra": 3.107048065800137,
+          "r2_giu_ra": 0.7415169279314828
+        },
+        {
+          "lan_lap": 3,
+          "phan": 3,
+          "rmse_hoc": 4.112274474378978,
+          "r2_hoc": 0.7365640871297329,
+          "rmse_giu_ra": 3.5738364299792056,
+          "r2_giu_ra": 0.8017729739998236
+        },
+        {
+          "lan_lap": 3,
+          "phan": 4,
+          "rmse_hoc": 3.971640551271711,
+          "r2_hoc": 0.7488584398090803,
+          "rmse_giu_ra": 4.136300891543365,
+          "r2_giu_ra": 0.7558516601533649
+        },
+        {
+          "lan_lap": 3,
+          "phan": 5,
+          "rmse_hoc": 3.6904732686402313,
+          "r2_hoc": 0.7756334178971878,
+          "rmse_giu_ra": 5.113004480713489,
+          "r2_giu_ra": 0.6665245760562826
+        }
+      ],
+      "rmse_giu_ra": {
+        "trung_binh": 4.006645084663382,
+        "do_lech_chuan": 0.6691771529783105
+      }
+    },
+    "nguong_vo": 10,
+    "theo_bac": [
+      {
+        "bac": 1,
+        "so_cot": 27,
+        "hang_nho_nhat": 27,
+        "rmse_hoc_trung_vi": 4.004604388592981,
+        "rmse_hoc_trung_binh": 4.000981134492551,
+        "rmse_giu_ra_trung_vi": 4.094372923249295,
+        "rmse_giu_ra_trung_binh": 4.006645084663382,
+        "r2_hoc_trung_vi": 0.7488584398090803,
+        "r2_giu_ra_trung_vi": 0.7549338567464041,
+        "so_lan_vuot_nguong": 0
+      },
+      {
+        "bac": 2,
+        "so_cot": 33,
+        "hang_nho_nhat": 33,
+        "rmse_hoc_trung_vi": 3.9962267826809996,
+        "rmse_hoc_trung_binh": 3.9908836823983154,
+        "rmse_giu_ra_trung_vi": 4.036290438310662,
+        "rmse_giu_ra_trung_binh": 4.010243353470271,
+        "r2_hoc_trung_vi": 0.7483447356510025,
+        "r2_giu_ra_trung_vi": 0.749488772192884,
+        "so_lan_vuot_nguong": 0
+      },
+      {
+        "bac": 3,
+        "so_cot": 43,
+        "hang_nho_nhat": 43,
+        "rmse_hoc_trung_vi": 4.0569648944544285,
+        "rmse_hoc_trung_binh": 4.0352503295597995,
+        "rmse_giu_ra_trung_vi": 4.285902608564286,
+        "rmse_giu_ra_trung_binh": 4.305794994380022,
+        "r2_hoc_trung_vi": 0.7439465217674928,
+        "r2_giu_ra_trung_vi": 0.727185324307644,
+        "so_lan_vuot_nguong": 0
+      },
+      {
+        "bac": 4,
+        "so_cot": 58,
+        "hang_nho_nhat": 58,
+        "rmse_hoc_trung_vi": 3.9909481482478077,
+        "rmse_hoc_trung_binh": 3.9422908347669794,
+        "rmse_giu_ra_trung_vi": 4.335719232166253,
+        "rmse_giu_ra_trung_binh": 659064495.7696452,
+        "r2_hoc_trung_vi": 0.7549664496501852,
+        "r2_giu_ra_trung_vi": 0.7202788284620971,
+        "so_lan_vuot_nguong": 3
+      },
+      {
+        "bac": 5,
+        "so_cot": 79,
+        "hang_nho_nhat": 79,
+        "rmse_hoc_trung_vi": 3.9455686367802576,
+        "rmse_hoc_trung_binh": 3.9135547504137147,
+        "rmse_giu_ra_trung_vi": 6.399971585423042,
+        "rmse_giu_ra_trung_binh": 100718194653123.58,
+        "r2_hoc_trung_vi": 0.7576315281386702,
+        "r2_giu_ra_trung_vi": 0.4775225172978239,
+        "so_lan_vuot_nguong": 6
+      },
+      {
+        "bac": 6,
+        "so_cot": 107,
+        "hang_nho_nhat": 107,
+        "rmse_hoc_trung_vi": 3.7850373927305165,
+        "rmse_hoc_trung_binh": 3.7566472560024353,
+        "rmse_giu_ra_trung_vi": 13.092087488807183,
+        "rmse_giu_ra_trung_binh": 3.901057017682013e+49,
+        "r2_hoc_trung_vi": 0.7778519523623052,
+        "r2_giu_ra_trung_vi": -1.6601818130450066,
+        "so_lan_vuot_nguong": 9
+      }
+    ],
+    "tin_sai_nhieu_nhat": [
+      {
+        "bac": 1,
+        "land_area_m2": 370.0,
+        "district": "Thành phố Thủ Đức",
+        "house_type": "Nhà mặt phố, mặt tiền",
+        "floors": 2.0,
+        "bedrooms": 4.0,
+        "gia_rao": 95.0,
+        "gia_du_doan": 25.807338018126693
+      },
+      {
+        "bac": 2,
+        "land_area_m2": 370.0,
+        "district": "Thành phố Thủ Đức",
+        "house_type": "Nhà mặt phố, mặt tiền",
+        "floors": 2.0,
+        "bedrooms": 4.0,
+        "gia_rao": 95.0,
+        "gia_du_doan": 24.666728087048497
+      },
+      {
+        "bac": 3,
+        "land_area_m2": 150.0,
+        "district": "Quận Tân Phú",
+        "house_type": "Nhà ngõ, hẻm",
+        "floors": 12.0,
+        "bedrooms": 2.0,
+        "gia_rao": 9.3,
+        "gia_du_doan": 146.29769896720725
+      },
+      {
+        "bac": 4,
+        "land_area_m2": 150.0,
+        "district": "Quận Tân Phú",
+        "house_type": "Nhà ngõ, hẻm",
+        "floors": 12.0,
+        "bedrooms": 2.0,
+        "gia_rao": 9.3,
+        "gia_du_doan": 246070207135.051
+      },
+      {
+        "bac": 5,
+        "land_area_m2": 150.0,
+        "district": "Quận Tân Phú",
+        "house_type": "Nhà ngõ, hẻm",
+        "floors": 12.0,
+        "bedrooms": 2.0,
+        "gia_rao": 9.3,
+        "gia_du_doan": 3.566227922503679e+16
+      },
+      {
+        "bac": 6,
+        "land_area_m2": 179.0,
+        "district": "Quận Bình Thạnh",
+        "house_type": "Nhà mặt phố, mặt tiền",
+        "floors": 12.0,
+        "bedrooms": 11.0,
+        "gia_rao": 92.0,
+        "gia_du_doan": 1.4570330458851123e+52
+      }
+    ],
+    "so_sanh_nam_bien": [
+      {
+        "dang": "Giá · diện tích",
+        "bac": 1,
+        "so_cot": 27,
+        "rmse_hoc": 5.104338623644476,
+        "rmse": 5.1789261144556376,
+        "mae": 2.79069119580233,
+        "r2": 0.5774180044332304,
+        "sai_so_phan_tram": 27.966574409074756,
+        "so_du_doan_am": 18.933333333333334,
+        "ten_bac": "Đa biến, bậc 1",
+        "chenh_rmse": 1.1722810297922555,
+        "sai_so_chuan": 0.19243456262992362
+      },
+      {
+        "dang": "Giá · diện tích",
+        "bac": 2,
+        "so_cot": 33,
+        "rmse_hoc": 4.569509942223622,
+        "rmse": 4.736886728870155,
+        "mae": 2.5867720513054824,
+        "r2": 0.6473282006831022,
+        "sai_so_phan_tram": 25.93600761404185,
+        "so_du_doan_am": 19.933333333333334,
+        "ten_bac": "Đa thức bậc 2",
+        "chenh_rmse": 0.7302416442067722,
+        "sai_so_chuan": 0.15506884679137678
+      },
+      {
+        "dang": "Giá · diện tích",
+        "bac": 3,
+        "so_cot": 43,
+        "rmse_hoc": 4.481372248392254,
+        "rmse": 5.033747596520279,
+        "mae": 2.6423243674071224,
+        "r2": 0.601790405176393,
+        "sai_so_phan_tram": 26.4195911291472,
+        "so_du_doan_am": 18.0,
+        "ten_bac": "Đa thức bậc 3",
+        "chenh_rmse": 1.0271025118568964,
+        "sai_so_chuan": 0.3193078855024526
+      },
+      {
+        "dang": "Log giá · log diện tích",
+        "bac": 1,
+        "so_cot": 27,
+        "rmse_hoc": 4.000981134492551,
+        "rmse": 4.006645084663382,
+        "mae": 2.03461776773551,
+        "r2": 0.7465371866656161,
+        "sai_so_phan_tram": 19.35460535834829,
+        "so_du_doan_am": 0.0,
+        "ten_bac": "Đa biến, bậc 1",
+        "chenh_rmse": 0.0,
+        "sai_so_chuan": 0.0
+      },
+      {
+        "dang": "Log giá · log diện tích",
+        "bac": 2,
+        "so_cot": 33,
+        "rmse_hoc": 3.9908836823983154,
+        "rmse": 4.010243353470271,
+        "mae": 2.0337562564170186,
+        "r2": 0.7464263774169123,
+        "sai_so_phan_tram": 19.660940200200553,
+        "so_du_doan_am": 0.0,
+        "ten_bac": "Đa thức bậc 2",
+        "chenh_rmse": 0.0035982688068882792,
+        "sai_so_chuan": 0.032578561210029826
+      },
+      {
+        "dang": "Log giá · log diện tích",
+        "bac": 3,
+        "so_cot": 43,
+        "rmse_hoc": 4.0352503295597995,
+        "rmse": 4.305794994380022,
+        "mae": 2.069205458269789,
+        "r2": 0.7066653393567447,
+        "sai_so_phan_tram": 19.68572610819293,
+        "so_du_doan_am": 0.0,
+        "ten_bac": "Đa thức bậc 3",
+        "chenh_rmse": 0.2991499097166396,
+        "sai_so_chuan": 0.3815123587406127
+      }
+    ],
+    "so_sanh_mot_bien": [
+      {
+        "dang": "Giá · diện tích",
+        "bac": 1,
+        "so_cot": 1,
+        "rmse_hoc": 6.833197332043909,
+        "rmse": 6.832995447672202,
+        "mae": 3.647777675723311,
+        "r2": 0.25979006643296704,
+        "sai_so_phan_tram": 35.02547598725867,
+        "so_du_doan_am": 0.0
+      },
+      {
+        "dang": "Log giá · log diện tích",
+        "bac": 1,
+        "so_cot": 1,
+        "rmse_hoc": 6.839404458768437,
+        "rmse": 6.797349130968653,
+        "mae": 3.3993311619594504,
+        "r2": 0.2702181920167874,
+        "sai_so_phan_tram": 27.8041183672997,
+        "so_du_doan_am": 0.0
+      }
+    ],
+    "ma_hinh": [
+      "07-hat-giong",
+      "07-tung-phan",
+      "07-bac-rmse",
+      "07-bac-r2",
+      "07-so-sanh"
+    ],
+    "theo_alpha": [
+      {
+        "alpha": 0.001,
+        "rmse_hoc": 4.000999943809477,
+        "rmse_giu_ra": 4.006656666618256
+      },
+      {
+        "alpha": 0.0031622776601683794,
+        "rmse_hoc": 4.001040732910708,
+        "rmse_giu_ra": 4.006681852419156
+      },
+      {
+        "alpha": 0.01,
+        "rmse_hoc": 4.001170775647131,
+        "rmse_giu_ra": 4.006762770401215
+      },
+      {
+        "alpha": 0.03162277660168379,
+        "rmse_hoc": 4.0015923604164385,
+        "rmse_giu_ra": 4.007031146388176
+      },
+      {
+        "alpha": 0.1,
+        "rmse_hoc": 4.0030227792070905,
+        "rmse_giu_ra": 4.007997402229192
+      },
+      {
+        "alpha": 0.31622776601683794,
+        "rmse_hoc": 4.008348521354105,
+        "rmse_giu_ra": 4.012030053108306
+      },
+      {
+        "alpha": 1.0,
+        "rmse_hoc": 4.029737620580532,
+        "rmse_giu_ra": 4.030481182738603
+      },
+      {
+        "alpha": 3.1622776601683795,
+        "rmse_hoc": 4.105157201366708,
+        "rmse_giu_ra": 4.1010524408024445
+      },
+      {
+        "alpha": 10.0,
+        "rmse_hoc": 4.300162288052833,
+        "rmse_giu_ra": 4.289681240999671
+      },
+      {
+        "alpha": 31.622776601683793,
+        "rmse_hoc": 4.673586658113148,
+        "rmse_giu_ra": 4.655458256626778
+      },
+      {
+        "alpha": 100.0,
+        "rmse_hoc": 5.166307578602006,
+        "rmse_giu_ra": 5.1390985418990045
+      },
+      {
+        "alpha": 316.22776601683796,
+        "rmse_hoc": 5.631331847041391,
+        "rmse_giu_ra": 5.594087723866455
+      },
+      {
+        "alpha": 1000.0,
+        "rmse_hoc": 6.1306624468069,
+        "rmse_giu_ra": 6.083916671191907
+      }
+    ],
+    "grid_search": {
+      "luoi": [
+        {
+          "bac": 1,
+          "alpha": 0.001,
+          "rmse": 4.006656666618256
+        },
+        {
+          "bac": 1,
+          "alpha": 0.0031622776601683794,
+          "rmse": 4.006681852419156
+        },
+        {
+          "bac": 1,
+          "alpha": 0.01,
+          "rmse": 4.006762770401215
+        },
+        {
+          "bac": 1,
+          "alpha": 0.03162277660168379,
+          "rmse": 4.007031146388176
+        },
+        {
+          "bac": 1,
+          "alpha": 0.1,
+          "rmse": 4.007997402229192
+        },
+        {
+          "bac": 1,
+          "alpha": 0.31622776601683794,
+          "rmse": 4.012030053108306
+        },
+        {
+          "bac": 1,
+          "alpha": 1.0,
+          "rmse": 4.030481182738603
+        },
+        {
+          "bac": 1,
+          "alpha": 3.1622776601683795,
+          "rmse": 4.1010524408024445
+        },
+        {
+          "bac": 1,
+          "alpha": 10.0,
+          "rmse": 4.289681240999671
+        },
+        {
+          "bac": 1,
+          "alpha": 31.622776601683793,
+          "rmse": 4.655458256626778
+        },
+        {
+          "bac": 1,
+          "alpha": 100.0,
+          "rmse": 5.1390985418990045
+        },
+        {
+          "bac": 1,
+          "alpha": 316.22776601683796,
+          "rmse": 5.594087723866455
+        },
+        {
+          "bac": 1,
+          "alpha": 1000.0,
+          "rmse": 6.083916671191907
+        },
+        {
+          "bac": 2,
+          "alpha": 0.001,
+          "rmse": 4.010280189226246
+        },
+        {
+          "bac": 2,
+          "alpha": 0.0031622776601683794,
+          "rmse": 4.010359909138
+        },
+        {
+          "bac": 2,
+          "alpha": 0.01,
+          "rmse": 4.010612637192207
+        },
+        {
+          "bac": 2,
+          "alpha": 0.03162277660168379,
+          "rmse": 4.01141798501343
+        },
+        {
+          "bac": 2,
+          "alpha": 0.1,
+          "rmse": 4.01402133592969
+        },
+        {
+          "bac": 2,
+          "alpha": 0.31622776601683794,
+          "rmse": 4.0226898401117035
+        },
+        {
+          "bac": 2,
+          "alpha": 1.0,
+          "rmse": 4.051937942888324
+        },
+        {
+          "bac": 2,
+          "alpha": 3.1622776601683795,
+          "rmse": 4.139390243497811
+        },
+        {
+          "bac": 2,
+          "alpha": 10.0,
+          "rmse": 4.342379746482587
+        },
+        {
+          "bac": 2,
+          "alpha": 31.622776601683793,
+          "rmse": 4.7084288045663225
+        },
+        {
+          "bac": 2,
+          "alpha": 100.0,
+          "rmse": 5.179869701112107
+        },
+        {
+          "bac": 2,
+          "alpha": 316.22776601683796,
+          "rmse": 5.638944583984999
+        },
+        {
+          "bac": 2,
+          "alpha": 1000.0,
+          "rmse": 6.126239261961104
+        },
+        {
+          "bac": 3,
+          "alpha": 0.001,
+          "rmse": 4.305952374691486
+        },
+        {
+          "bac": 3,
+          "alpha": 0.0031622776601683794,
+          "rmse": 4.306292629203691
+        },
+        {
+          "bac": 3,
+          "alpha": 0.01,
+          "rmse": 4.307368195486333
+        },
+        {
+          "bac": 3,
+          "alpha": 0.03162277660168379,
+          "rmse": 4.310765180580936
+        },
+        {
+          "bac": 3,
+          "alpha": 0.1,
+          "rmse": 4.321461258877111
+        },
+        {
+          "bac": 3,
+          "alpha": 0.31622776601683794,
+          "rmse": 4.35473925954752
+        },
+        {
+          "bac": 3,
+          "alpha": 1.0,
+          "rmse": 4.453541951565201
+        },
+        {
+          "bac": 3,
+          "alpha": 3.1622776601683795,
+          "rmse": 4.714772701068103
+        },
+        {
+          "bac": 3,
+          "alpha": 10.0,
+          "rmse": 5.373189812546465
+        },
+        {
+          "bac": 3,
+          "alpha": 31.622776601683793,
+          "rmse": 7.322874074394273
+        },
+        {
+          "bac": 3,
+          "alpha": 100.0,
+          "rmse": 12.697635134192975
+        },
+        {
+          "bac": 3,
+          "alpha": 316.22776601683796,
+          "rmse": 22.021697984470613
+        },
+        {
+          "bac": 3,
+          "alpha": 1000.0,
+          "rmse": 33.13398094033705
+        }
+      ],
+      "tot_nhat_theo_bac": [
+        {
+          "bac": 1,
+          "alpha": 0.001,
+          "rmse": 4.006656666618256
+        },
+        {
+          "bac": 2,
+          "alpha": 0.001,
+          "rmse": 4.010280189226246
+        },
+        {
+          "bac": 3,
+          "alpha": 0.001,
+          "rmse": 4.305952374691486
+        }
+      ]
+    },
+    "bang_chon_mo_hinh": [
+      {
+        "mo_hinh": "Hồi quy thường · Giá · diện tích · Bậc 1",
+        "hoi_quy": "Hồi quy thường",
+        "dang": "Giá · diện tích",
+        "bac": 1,
+        "alpha": 0.0,
+        "rmse": 5.1789261144556376,
+        "so_cot": 27,
+        "chenh_rmse": 1.1722810297922555,
+        "sai_so_chuan": 0.19243456262992362,
+        "la_moc": false,
+        "ngang_nhau": false,
+        "duoc_chon": false
+      },
+      {
+        "mo_hinh": "Hồi quy thường · Giá · diện tích · Bậc 2",
+        "hoi_quy": "Hồi quy thường",
+        "dang": "Giá · diện tích",
+        "bac": 2,
+        "alpha": 0.0,
+        "rmse": 4.736886728870155,
+        "so_cot": 33,
+        "chenh_rmse": 0.7302416442067722,
+        "sai_so_chuan": 0.15506884679137678,
+        "la_moc": false,
+        "ngang_nhau": false,
+        "duoc_chon": false
+      },
+      {
+        "mo_hinh": "Hồi quy thường · Giá · diện tích · Bậc 3",
+        "hoi_quy": "Hồi quy thường",
+        "dang": "Giá · diện tích",
+        "bac": 3,
+        "alpha": 0.0,
+        "rmse": 5.033747596520279,
+        "so_cot": 43,
+        "chenh_rmse": 1.0271025118568964,
+        "sai_so_chuan": 0.3193078855024526,
+        "la_moc": false,
+        "ngang_nhau": false,
+        "duoc_chon": false
+      },
+      {
+        "mo_hinh": "Hồi quy thường · Log giá · log diện tích · Bậc 1",
+        "hoi_quy": "Hồi quy thường",
+        "dang": "Log giá · log diện tích",
+        "bac": 1,
+        "alpha": 0.0,
+        "rmse": 4.006645084663382,
+        "so_cot": 27,
+        "chenh_rmse": 0.0,
+        "sai_so_chuan": 0.0,
+        "la_moc": true,
+        "ngang_nhau": true,
+        "duoc_chon": true
+      },
+      {
+        "mo_hinh": "Hồi quy thường · Log giá · log diện tích · Bậc 2",
+        "hoi_quy": "Hồi quy thường",
+        "dang": "Log giá · log diện tích",
+        "bac": 2,
+        "alpha": 0.0,
+        "rmse": 4.010243353470271,
+        "so_cot": 33,
+        "chenh_rmse": 0.0035982688068882792,
+        "sai_so_chuan": 0.032578561210029826,
+        "la_moc": false,
+        "ngang_nhau": true,
+        "duoc_chon": false
+      },
+      {
+        "mo_hinh": "Hồi quy thường · Log giá · log diện tích · Bậc 3",
+        "hoi_quy": "Hồi quy thường",
+        "dang": "Log giá · log diện tích",
+        "bac": 3,
+        "alpha": 0.0,
+        "rmse": 4.305794994380022,
+        "so_cot": 43,
+        "chenh_rmse": 0.2991499097166396,
+        "sai_so_chuan": 0.3815123587406127,
+        "la_moc": false,
+        "ngang_nhau": true,
+        "duoc_chon": false
+      },
+      {
+        "mo_hinh": "Ridge · Log giá · log diện tích · Bậc 1",
+        "hoi_quy": "Ridge",
+        "dang": "Log giá · log diện tích",
+        "bac": 1,
+        "alpha": 0.001,
+        "rmse": 4.006656666618256,
+        "so_cot": 27,
+        "chenh_rmse": 1.1581954873148467e-05,
+        "sai_so_chuan": 1.704339737004684e-05,
+        "la_moc": false,
+        "ngang_nhau": true,
+        "duoc_chon": false
+      },
+      {
+        "mo_hinh": "Ridge · Log giá · log diện tích · Bậc 2",
+        "hoi_quy": "Ridge",
+        "dang": "Log giá · log diện tích",
+        "bac": 2,
+        "alpha": 0.001,
+        "rmse": 4.010280189226246,
+        "so_cot": 33,
+        "chenh_rmse": 0.0036351045628626602,
+        "sai_so_chuan": 0.032588866340701426,
+        "la_moc": false,
+        "ngang_nhau": true,
+        "duoc_chon": false
+      },
+      {
+        "mo_hinh": "Ridge · Log giá · log diện tích · Bậc 3",
+        "hoi_quy": "Ridge",
+        "dang": "Log giá · log diện tích",
+        "bac": 3,
+        "alpha": 0.001,
+        "rmse": 4.305952374691486,
+        "so_cot": 43,
+        "chenh_rmse": 0.29930729002810336,
+        "sai_so_chuan": 0.3817361065723433,
+        "la_moc": false,
+        "ngang_nhau": true,
+        "duoc_chon": false
+      }
+    ],
+    "mo_hinh_duoc_chon": {
+      "ten": "Hồi quy thường · Log giá · log diện tích · Bậc 1",
+      "hoi_quy": "Hồi quy thường",
+      "dang": "Log giá · log diện tích",
+      "bac": 1,
+      "alpha": 0.0
+    },
+    "kiem_tra_mo_hinh_chon": {
+      "mo_hinh": "Hồi quy thường · Log giá · log diện tích · Bậc 1",
+      "so_tin": 1328,
+      "thuoc_do": {
+        "mse": 14.150428437821846,
+        "rmse": 3.7617055224753897,
+        "mae": 1.9046472821714473,
+        "r2": 0.8046580192381427,
+        "sai_so_phan_tram": 18.07261531276091,
+        "so_du_doan_am": 0,
+        "rse": 0.19534198076185733,
+        "rae": 0.4144000794486516,
+        "ti_le_trong_10_pct": 28.84036144578313,
+        "ti_le_trong_20_pct": 54.96987951807228,
+        "ti_le_trong_30_pct": 73.41867469879519
+      },
+      "khoang_tin_cay_95": {
+        "rmse": {
+          "can_duoi": 3.159384905152749,
+          "can_tren": 4.396065551441397
+        },
+        "mae": {
+          "can_duoi": 1.7402649809382476,
+          "can_tren": 2.0815431188962954
+        },
+        "r2": {
+          "can_duoi": 0.7385721231886225,
+          "can_tren": 0.8558091763696103
+        },
+        "sai_so_phan_tram": {
+          "can_duoi": 17.135403725823096,
+          "can_tren": 19.13856467504772
+        }
+      },
+      "bootstrap": {
+        "so_mau": 2000,
+        "hat_giong": 42
+      }
+    },
+    "doi_chieu_kiem_tra_nam_bien": {
+      "Hồi quy thường · Giá · diện tích · Bậc 1": {
+        "xay_dung": {
+          "rmse": 5.120091588721189,
+          "mae": 2.7465840993298825,
+          "r2": 0.5920526186095407
+        },
+        "kiem_tra_cheo": {
+          "rmse": 5.1789261144556376,
+          "mae": 2.79069119580233,
+          "r2": 0.5774180044332304
+        },
+        "kiem_tra": {
+          "rmse": 5.196006460393131,
+          "mae": 2.8096278329752558,
+          "r2": 0.6272948768573823
+        }
+      },
+      "Hồi quy thường · Giá · diện tích · Bậc 2": {
+        "xay_dung": {
+          "rmse": 4.592121553294046,
+          "mae": 2.527122667004076,
+          "r2": 0.6718477088407759
+        },
+        "kiem_tra_cheo": {
+          "rmse": 4.736886728870155,
+          "mae": 2.5867720513054824,
+          "r2": 0.6473282006831022
+        },
+        "kiem_tra": {
+          "rmse": 4.973459717552429,
+          "mae": 2.6025663593129873,
+          "r2": 0.6585373493730415
+        }
+      },
+      "Hồi quy thường · Giá · diện tích · Bậc 3": {
+        "xay_dung": {
+          "rmse": 4.516311185767992,
+          "mae": 2.5082572073969533,
+          "r2": 0.6825930682917084
+        },
+        "kiem_tra_cheo": {
+          "rmse": 5.033747596520279,
+          "mae": 2.6423243674071224,
+          "r2": 0.601790405176393
+        },
+        "kiem_tra": {
+          "rmse": 4.9139420864888965,
+          "mae": 2.600546177408366,
+          "r2": 0.6666610482722498
+        }
+      },
+      "Hồi quy thường · Log giá · log diện tích · Bậc 1": {
+        "xay_dung": {
+          "rmse": 4.010868955510566,
+          "mae": 2.0122010619731583,
+          "r2": 0.7496626585126447
+        },
+        "kiem_tra_cheo": {
+          "rmse": 4.006645084663382,
+          "mae": 2.03461776773551,
+          "r2": 0.7465371866656161
+        },
+        "kiem_tra": {
+          "rmse": 3.7617055224753897,
+          "mae": 1.9046472821714473,
+          "r2": 0.8046580192381427
+        }
+      },
+      "Hồi quy thường · Log giá · log diện tích · Bậc 2": {
+        "xay_dung": {
+          "rmse": 4.001596727776154,
+          "mae": 2.0032395765640003,
+          "r2": 0.7508187679929288
+        },
+        "kiem_tra_cheo": {
+          "rmse": 4.010243353470271,
+          "mae": 2.0337562564170186,
+          "r2": 0.7464263774169123
+        },
+        "kiem_tra": {
+          "rmse": 3.8876483848633976,
+          "mae": 1.9288953535484923,
+          "r2": 0.7913588561460431
+        }
+      },
+      "Hồi quy thường · Log giá · log diện tích · Bậc 3": {
+        "xay_dung": {
+          "rmse": 4.04712322513412,
+          "mae": 2.004712383912177,
+          "r2": 0.7451166034450878
+        },
+        "kiem_tra_cheo": {
+          "rmse": 4.305794994380022,
+          "mae": 2.069205458269789,
+          "r2": 0.7066653393567447
+        },
+        "kiem_tra": {
+          "rmse": 3.8007635898819414,
+          "mae": 1.9074606963619418,
+          "r2": 0.8005804592196678
+        }
+      },
+      "Ridge · Log giá · log diện tích · Bậc 1": {
+        "xay_dung": {
+          "rmse": 4.010884192395251,
+          "mae": 2.0121963998841754,
+          "r2": 0.7496607564966518
+        },
+        "kiem_tra_cheo": {
+          "rmse": 4.006656666618256,
+          "mae": 2.0346100796923277,
+          "r2": 0.7465359428871836
+        },
+        "kiem_tra": {
+          "rmse": 3.7617383743390334,
+          "mae": 1.9046382578861725,
+          "r2": 0.8046546072878453
+        }
+      },
+      "Ridge · Log giá · log diện tích · Bậc 2": {
+        "xay_dung": {
+          "rmse": 4.001630146828991,
+          "mae": 2.0032384330094173,
+          "r2": 0.7508146059365808
+        },
+        "kiem_tra_cheo": {
+          "rmse": 4.010280189226246,
+          "mae": 2.033754065433965,
+          "r2": 0.7464220963448828
+        },
+        "kiem_tra": {
+          "rmse": 3.8877014035399013,
+          "mae": 1.9288888129251462,
+          "r2": 0.7913531653264804
+        }
+      },
+      "Ridge · Log giá · log diện tích · Bậc 3": {
+        "xay_dung": {
+          "rmse": 4.047152625641961,
+          "mae": 2.0047122806447306,
+          "r2": 0.7451129002079483
+        },
+        "kiem_tra_cheo": {
+          "rmse": 4.305952374691486,
+          "mae": 2.069211061380843,
+          "r2": 0.7066409766938585
+        },
+        "kiem_tra": {
+          "rmse": 3.800800637350507,
+          "mae": 1.9074504143263835,
+          "r2": 0.8005765715665684
+        }
+      }
+    },
+    "doi_chieu_kiem_tra_mot_bien": {
+      "Diện tích đất · Log giá · Bậc 1": {
+        "xay_dung": {
+          "rmse": 6.842703472276774,
+          "mae": 3.3972525395133206,
+          "r2": 0.271374895095591
+        },
+        "kiem_tra_cheo": {
+          "rmse": 6.797349130968653,
+          "mae": 3.3993311619594504,
+          "r2": 0.2702181920167874
+        },
+        "kiem_tra": {
+          "rmse": 7.043695283776931,
+          "mae": 3.469077685930214,
+          "r2": 0.3151000771467821
+        }
+      }
+    },
+    "sai_so_theo_nhom_gia": {
+      "moc_gia_ty": [
+        3,
+        5,
+        8,
+        15
+      ],
+      "cac_nhom": [
+        {
+          "nhom_gia": "Dưới 3",
+          "so_tin": 188,
+          "sai_so_phan_tram": 24.826685164390447,
+          "mae": 0.6517133590027347,
+          "ti_so_gia": 1.0327715500863037
+        },
+        {
+          "nhom_gia": "3 đến dưới 5",
+          "so_tin": 306,
+          "sai_so_phan_tram": 17.244266987711605,
+          "mae": 0.9049343362199963,
+          "ti_so_gia": 1.08470598245945
+        },
+        {
+          "nhom_gia": "5 đến dưới 8",
+          "so_tin": 425,
+          "sai_so_phan_tram": 15.807532523552343,
+          "mae": 1.277524846611231,
+          "ti_so_gia": 1.0076809963986748
+        },
+        {
+          "nhom_gia": "8 đến dưới 15",
+          "so_tin": 305,
+          "sai_so_phan_tram": 18.813843436316958,
+          "mae": 2.7395933740188925,
+          "ti_so_gia": 0.9761916605725315
+        },
+        {
+          "nhom_gia": "Từ 15",
+          "so_tin": 104,
+          "sai_so_phan_tram": 22.26535662578442,
+          "mae": 7.225149360214554,
+          "ti_so_gia": 1.009137239022276
+        }
+      ]
+    },
+    "sai_so_theo_quan": [
+      {
+        "district": "Quận Bình Tân",
+        "so_tin": 139,
+        "sai_so_phan_tram": 15.51392499702764,
+        "mae": 1.3475977494975249,
+        "ti_so_gia": 1.0343432743471404
+      },
+      {
+        "district": "Quận 12",
+        "so_tin": 124,
+        "sai_so_phan_tram": 18.418718614617283,
+        "mae": 1.2804328382269077,
+        "ti_so_gia": 1.0784852286227296
+      },
+      {
+        "district": "Thành phố Thủ Đức",
+        "so_tin": 114,
+        "sai_so_phan_tram": 19.398830988404633,
+        "mae": 2.3745902593753145,
+        "ti_so_gia": 1.000436304846401
+      },
+      {
+        "district": "Quận Gò Vấp",
+        "so_tin": 102,
+        "sai_so_phan_tram": 17.121751518072124,
+        "mae": 1.6650291041164502,
+        "ti_so_gia": 0.9884904159371173
+      },
+      {
+        "district": "Quận Tân Phú",
+        "so_tin": 92,
+        "sai_so_phan_tram": 14.927188304792388,
+        "mae": 1.6926330649614927,
+        "ti_so_gia": 1.0279982335082691
+      },
+      {
+        "district": "Quận Bình Thạnh",
+        "so_tin": 85,
+        "sai_so_phan_tram": 12.411391279084505,
+        "mae": 1.7126425695340723,
+        "ti_so_gia": 1.0150333868383052
+      },
+      {
+        "district": "Quận 7",
+        "so_tin": 82,
+        "sai_so_phan_tram": 17.350003295160978,
+        "mae": 2.6667805924054004,
+        "ti_so_gia": 1.0151995241641085
+      },
+      {
+        "district": "Quận 8",
+        "so_tin": 82,
+        "sai_so_phan_tram": 17.972143005527194,
+        "mae": 1.36794023126256,
+        "ti_so_gia": 0.9575483812944097
+      },
+      {
+        "district": "Quận Tân Bình",
+        "so_tin": 74,
+        "sai_so_phan_tram": 14.893617518913523,
+        "mae": 1.802242853486056,
+        "ti_so_gia": 1.0375919197528252
+      },
+      {
+        "district": "Huyện Hóc Môn",
+        "so_tin": 62,
+        "sai_so_phan_tram": 23.36088751709977,
+        "mae": 1.429734133457845,
+        "ti_so_gia": 1.1276237726975373
+      },
+      {
+        "district": "Quận 6",
+        "so_tin": 55,
+        "sai_so_phan_tram": 17.427108508657714,
+        "mae": 1.6962603045928797,
+        "ti_so_gia": 1.0533744853503997
+      },
+      {
+        "district": "Huyện Nhà Bè",
+        "so_tin": 45,
+        "sai_so_phan_tram": 24.333686635664506,
+        "mae": 1.53873240188089,
+        "ti_so_gia": 1.1899795507744633
+      },
+      {
+        "district": "Quận Phú Nhuận",
+        "so_tin": 39,
+        "sai_so_phan_tram": 13.127083725353963,
+        "mae": 1.630257146310137,
+        "ti_so_gia": 0.9399247448598876
+      },
+      {
+        "district": "Quận 11",
+        "so_tin": 33,
+        "sai_so_phan_tram": 19.739671297278225,
+        "mae": 2.196348208095885,
+        "ti_so_gia": 1.0778691868827524
+      },
+      {
+        "district": "Quận 3",
+        "so_tin": 33,
+        "sai_so_phan_tram": 15.847373995582808,
+        "mae": 3.6984937677257834,
+        "ti_so_gia": 0.9632277109850959
+      },
+      {
+        "district": "Huyện Bình Chánh",
+        "so_tin": 32,
+        "sai_so_phan_tram": 23.163963163040528,
+        "mae": 1.9368131039233079,
+        "ti_so_gia": 1.112856462129454
+      },
+      {
+        "district": "Quận 4",
+        "so_tin": 30,
+        "sai_so_phan_tram": 31.81586826995592,
+        "mae": 2.6838527431687758,
+        "ti_so_gia": 0.9738570670593389
+      },
+      {
+        "district": "Huyện Củ Chi",
+        "so_tin": 27,
+        "sai_so_phan_tram": 38.07541076429839,
+        "mae": 1.0605603672721358,
+        "ti_so_gia": 0.7787940822780772
+      },
+      {
+        "district": "Quận 1",
+        "so_tin": 27,
+        "sai_so_phan_tram": 24.077691056638095,
+        "mae": 3.9804207740711326,
+        "ti_so_gia": 0.9991603680499673
+      },
+      {
+        "district": "Quận 10",
+        "so_tin": 25,
+        "sai_so_phan_tram": 18.521705894413188,
+        "mae": 3.026021032628048,
+        "ti_so_gia": 0.9446342645927585
+      },
+      {
+        "district": "Quận 5",
+        "so_tin": 19,
+        "sai_so_phan_tram": 18.331524171417577,
+        "mae": 2.0201821556318444,
+        "ti_so_gia": 0.9797456398310534
+      }
+    ],
+    "tin_sai_nhieu_nhat_kiem_tra": [
+      {
+        "land_area_m2": 135.0,
+        "district": "Quận 3",
+        "house_type": "Nhà mặt phố, mặt tiền",
+        "floors": 5.0,
+        "bedrooms": 5.0,
+        "gia_rao": 80.0,
+        "gia_du_doan": 32.376826191938214
+      },
+      {
+        "land_area_m2": 73.0,
+        "district": "Quận 10",
+        "house_type": "Nhà mặt phố, mặt tiền",
+        "floors": 3.0,
+        "bedrooms": 2.0,
+        "gia_rao": 52.0,
+        "gia_du_doan": 13.963495769973996
+      },
+      {
+        "land_area_m2": 880.0,
+        "district": "Quận Bình Thạnh",
+        "house_type": "Nhà ngõ, hẻm",
+        "floors": null,
+        "bedrooms": 4.0,
+        "gia_rao": 88.0,
+        "gia_du_doan": 56.72233786684884
+      },
+      {
+        "land_area_m2": 828.5999,
+        "district": "Huyện Cần Giờ",
+        "house_type": "Nhà biệt thự",
+        "floors": null,
+        "bedrooms": 4.0,
+        "gia_rao": 13.0,
+        "gia_du_doan": 42.401453588819955
+      },
+      {
+        "land_area_m2": 241.0,
+        "district": "Quận 7",
+        "house_type": "Nhà mặt phố, mặt tiền",
+        "floors": 8.0,
+        "bedrooms": 11.0,
+        "gia_rao": 80.0,
+        "gia_du_doan": 54.83723331352827
+      },
+      {
+        "land_area_m2": 300.0,
+        "district": "Thành phố Thủ Đức",
+        "house_type": "Nhà mặt phố, mặt tiền",
+        "floors": 1.0,
+        "bedrooms": 2.0,
+        "gia_rao": 43.0,
+        "gia_du_doan": 18.498640628141494
+      },
+      {
+        "land_area_m2": 939.0,
+        "district": "Thành phố Thủ Đức",
+        "house_type": "Nhà biệt thự",
+        "floors": 2.0,
+        "bedrooms": 4.0,
+        "gia_rao": 87.075,
+        "gia_du_doan": 62.909433553421586
+      },
+      {
+        "land_area_m2": 166.6,
+        "district": "Quận 7",
+        "house_type": "Nhà mặt phố, mặt tiền",
+        "floors": null,
+        "bedrooms": 8.0,
+        "gia_rao": 43.0,
+        "gia_du_doan": 23.257355582633885
+      },
+      {
+        "land_area_m2": 167.0,
+        "district": "Quận 7",
+        "house_type": "Nhà mặt phố, mặt tiền",
+        "floors": 3.0,
+        "bedrooms": 8.0,
+        "gia_rao": 43.0,
+        "gia_du_doan": 23.29853052011369
+      },
+      {
+        "land_area_m2": 77.0,
+        "district": "Quận 1",
+        "house_type": "Nhà mặt phố, mặt tiền",
+        "floors": 3.0,
+        "bedrooms": 4.0,
+        "gia_rao": 37.0,
+        "gia_du_doan": 19.397599881567903
+      }
+    ],
+    "gia_nha_vi_du": {
+      "nha": {
+        "land_area_m2": 56.0,
+        "district": "Quận Bình Tân",
+        "house_type": "Nhà ngõ, hẻm",
+        "floors": 3.0,
+        "bedrooms": 3.0
+      },
+      "gia_du_doan_ty": {
+        "da-danh-gia.joblib": 4.655074785642558,
+        "toan-bo.joblib": 4.671297217568484
+      }
+    },
+    "ma_hinh_phan_2": [
+      "07-alpha",
+      "07-du-doan-thuc-te",
+      "07-residual-kiem-tra",
+      "07-phan-phoi-kiem-tra",
+      "07-sai-so-theo-gia"
+    ],
+    "thuat_toan_khac": {
+      "luoi": {
+        "KNN": [
+          {
+            "cau_hinh": {
+              "n_neighbors": 5
+            },
+            "rmse": 5.273846240499387
+          },
+          {
+            "cau_hinh": {
+              "n_neighbors": 10
+            },
+            "rmse": 5.389929340691526
+          },
+          {
+            "cau_hinh": {
+              "n_neighbors": 20
+            },
+            "rmse": 5.572913910140091
+          },
+          {
+            "cau_hinh": {
+              "n_neighbors": 40
+            },
+            "rmse": 5.842938196813619
+          }
+        ],
+        "Cây quyết định": [
+          {
+            "cau_hinh": {
+              "max_depth": 5,
+              "min_samples_leaf": 5,
+              "random_state": 0
+            },
+            "rmse": 5.976533232440981
+          },
+          {
+            "cau_hinh": {
+              "max_depth": 5,
+              "min_samples_leaf": 20,
+              "random_state": 0
+            },
+            "rmse": 5.9078074418502045
+          },
+          {
+            "cau_hinh": {
+              "max_depth": 8,
+              "min_samples_leaf": 5,
+              "random_state": 0
+            },
+            "rmse": 5.82991705170067
+          },
+          {
+            "cau_hinh": {
+              "max_depth": 8,
+              "min_samples_leaf": 20,
+              "random_state": 0
+            },
+            "rmse": 5.712222868362358
+          },
+          {
+            "cau_hinh": {
+              "max_depth": 12,
+              "min_samples_leaf": 5,
+              "random_state": 0
+            },
+            "rmse": 5.854458275762425
+          },
+          {
+            "cau_hinh": {
+              "max_depth": 12,
+              "min_samples_leaf": 20,
+              "random_state": 0
+            },
+            "rmse": 5.702831628381691
+          }
+        ],
+        "Random Forest": [
+          {
+            "cau_hinh": {
+              "max_features": 0.5,
+              "min_samples_leaf": 1,
+              "n_estimators": 200,
+              "random_state": 0
+            },
+            "rmse": 4.973079663275343
+          },
+          {
+            "cau_hinh": {
+              "max_features": 0.5,
+              "min_samples_leaf": 3,
+              "n_estimators": 200,
+              "random_state": 0
+            },
+            "rmse": 5.189003647500579
+          },
+          {
+            "cau_hinh": {
+              "max_features": 1.0,
+              "min_samples_leaf": 1,
+              "n_estimators": 200,
+              "random_state": 0
+            },
+            "rmse": 5.015843205030776
+          },
+          {
+            "cau_hinh": {
+              "max_features": 1.0,
+              "min_samples_leaf": 3,
+              "n_estimators": 200,
+              "random_state": 0
+            },
+            "rmse": 5.278149734535038
+          }
+        ],
+        "Gradient Boosting": [
+          {
+            "cau_hinh": {
+              "learning_rate": 0.05,
+              "max_depth": 2,
+              "n_estimators": 100,
+              "random_state": 0,
+              "subsample": 0.7
+            },
+            "rmse": 5.530990622141264
+          },
+          {
+            "cau_hinh": {
+              "learning_rate": 0.05,
+              "max_depth": 2,
+              "n_estimators": 300,
+              "random_state": 0,
+              "subsample": 0.7
+            },
+            "rmse": 4.630911026195326
+          },
+          {
+            "cau_hinh": {
+              "learning_rate": 0.05,
+              "max_depth": 3,
+              "n_estimators": 100,
+              "random_state": 0,
+              "subsample": 0.7
+            },
+            "rmse": 5.135807902007766
+          },
+          {
+            "cau_hinh": {
+              "learning_rate": 0.05,
+              "max_depth": 3,
+              "n_estimators": 300,
+              "random_state": 0,
+              "subsample": 0.7
+            },
+            "rmse": 4.465215553641623
+          },
+          {
+            "cau_hinh": {
+              "learning_rate": 0.1,
+              "max_depth": 2,
+              "n_estimators": 100,
+              "random_state": 0,
+              "subsample": 0.7
+            },
+            "rmse": 4.911429330344748
+          },
+          {
+            "cau_hinh": {
+              "learning_rate": 0.1,
+              "max_depth": 2,
+              "n_estimators": 300,
+              "random_state": 0,
+              "subsample": 0.7
+            },
+            "rmse": 4.451733800813108
+          },
+          {
+            "cau_hinh": {
+              "learning_rate": 0.1,
+              "max_depth": 3,
+              "n_estimators": 100,
+              "random_state": 0,
+              "subsample": 0.7
+            },
+            "rmse": 4.602511939629013
+          },
+          {
+            "cau_hinh": {
+              "learning_rate": 0.1,
+              "max_depth": 3,
+              "n_estimators": 300,
+              "random_state": 0,
+              "subsample": 0.7
+            },
+            "rmse": 4.40817747986789
+          }
+        ]
+      },
+      "bang_chinh": [
+        {
+          "mo_hinh": "Mô hình chính",
+          "cau_hinh": {
+            "hoi_quy": "Hồi quy thường",
+            "dang": "Log giá · log diện tích",
+            "bac": 1,
+            "alpha": 0.0
+          },
+          "rmse_hoc": 4.000981134492551,
+          "rmse": 4.006645084663382,
+          "mae": 2.03461776773551,
+          "r2": 0.7465371866656161,
+          "sai_so_phan_tram": 19.35460535834829,
+          "chenh_rmse": 0.0,
+          "sai_so_chuan": 0.0
+        },
+        {
+          "mo_hinh": "KNN",
+          "cau_hinh": {
+            "n_neighbors": 5
+          },
+          "rmse_hoc": 4.622898862463319,
+          "rmse": 5.273846240499387,
+          "mae": 2.346626911815994,
+          "r2": 0.5644088195397196,
+          "sai_so_phan_tram": 19.372773445073083,
+          "chenh_rmse": 1.2672011558360048,
+          "sai_so_chuan": 0.25172878521409126
+        },
+        {
+          "mo_hinh": "Cây quyết định",
+          "cau_hinh": {
+            "max_depth": 12,
+            "min_samples_leaf": 20,
+            "random_state": 0
+          },
+          "rmse_hoc": 5.372893649603896,
+          "rmse": 5.702831628381691,
+          "mae": 2.7594140688456155,
+          "r2": 0.4881608908840125,
+          "sai_so_phan_tram": 23.564364322709206,
+          "chenh_rmse": 1.6961865437183088,
+          "sai_so_chuan": 0.2003127618848037
+        },
+        {
+          "mo_hinh": "Random Forest",
+          "cau_hinh": {
+            "max_features": 0.5,
+            "min_samples_leaf": 1,
+            "n_estimators": 200,
+            "random_state": 0
+          },
+          "rmse_hoc": 2.366490194555744,
+          "rmse": 4.973079663275343,
+          "mae": 2.2666073976412076,
+          "r2": 0.6125904999723051,
+          "sai_so_phan_tram": 19.622579214860817,
+          "chenh_rmse": 0.9664345786119599,
+          "sai_so_chuan": 0.20858251607709494
+        },
+        {
+          "mo_hinh": "Gradient Boosting",
+          "cau_hinh": {
+            "learning_rate": 0.1,
+            "max_depth": 3,
+            "n_estimators": 300,
+            "random_state": 0,
+            "subsample": 0.7
+          },
+          "rmse_hoc": 2.8015685316828023,
+          "rmse": 4.40817747986789,
+          "mae": 2.062266619824444,
+          "r2": 0.6942867315184597,
+          "sai_so_phan_tram": 18.400126168112294,
+          "chenh_rmse": 0.40153239520450723,
+          "sai_so_chuan": 0.19520733831383247
+        }
+      ],
+      "tap_kiem_tra": [
+        {
+          "mo_hinh": "Mô hình chính",
+          "rmse": 3.7617055224753897,
+          "mae": 1.9046472821714473,
+          "r2": 0.8046580192381427,
+          "sai_so_phan_tram": 18.07261531276091
+        },
+        {
+          "mo_hinh": "KNN",
+          "rmse": 5.635799940837243,
+          "mae": 2.332956392218236,
+          "r2": 0.5615327767359213,
+          "sai_so_phan_tram": 19.46563763470638
+        },
+        {
+          "mo_hinh": "Cây quyết định",
+          "rmse": 6.35991094071654,
+          "mae": 2.837233396349302,
+          "r2": 0.4416222991947608,
+          "sai_so_phan_tram": 23.074853611926365
+        },
+        {
+          "mo_hinh": "Random Forest",
+          "rmse": 4.900299328542907,
+          "mae": 2.196800794744691,
+          "r2": 0.6685094012365461,
+          "sai_so_phan_tram": 19.586947480022758
+        },
+        {
+          "mo_hinh": "Gradient Boosting",
+          "rmse": 3.896416067546802,
+          "mae": 1.9407659799318115,
+          "r2": 0.7904167122372496,
+          "sai_so_phan_tram": 17.75771035490971
+        }
+      ]
+    },
+    "sai_so_theo_dien_tich": {
+      "moc_dien_tich_m2": [
+        50,
+        100,
+        200
+      ],
+      "chia_tap": {
+        "n_splits": 5,
+        "shuffle": true,
+        "random_state": 0
+      },
+      "cac_nhom": [
+        {
+          "nhom_dien_tich": "Dưới 50",
+          "so_tin": 1178,
+          "sai_so_phan_tram": 18.00103537916995,
+          "rmse": 1.4547855763161333,
+          "mo_hinh": "Mô hình chính"
+        },
+        {
+          "nhom_dien_tich": "Dưới 50",
+          "so_tin": 1178,
+          "sai_so_phan_tram": 18.259171843556462,
+          "rmse": 1.5185580139176216,
+          "mo_hinh": "Random Forest"
+        },
+        {
+          "nhom_dien_tich": "Dưới 50",
+          "so_tin": 1178,
+          "sai_so_phan_tram": 17.44444378874764,
+          "rmse": 1.462734909052348,
+          "mo_hinh": "Gradient Boosting"
+        },
+        {
+          "nhom_dien_tich": "50 đến dưới 100",
+          "so_tin": 1439,
+          "sai_so_phan_tram": 19.0356923916577,
+          "rmse": 3.1127264515869584,
+          "mo_hinh": "Mô hình chính"
+        },
+        {
+          "nhom_dien_tich": "50 đến dưới 100",
+          "so_tin": 1439,
+          "sai_so_phan_tram": 18.53816987844512,
+          "rmse": 3.4216389549976896,
+          "mo_hinh": "Random Forest"
+        },
+        {
+          "nhom_dien_tich": "50 đến dưới 100",
+          "so_tin": 1439,
+          "sai_so_phan_tram": 17.372275434289715,
+          "rmse": 3.1145633933249695,
+          "mo_hinh": "Gradient Boosting"
+        },
+        {
+          "nhom_dien_tich": "100 đến dưới 200",
+          "so_tin": 362,
+          "sai_so_phan_tram": 25.615943464533892,
+          "rmse": 6.492543182712711,
+          "mo_hinh": "Mô hình chính"
+        },
+        {
+          "nhom_dien_tich": "100 đến dưới 200",
+          "so_tin": 362,
+          "sai_so_phan_tram": 27.720231336752178,
+          "rmse": 8.382734362112169,
+          "mo_hinh": "Random Forest"
+        },
+        {
+          "nhom_dien_tich": "100 đến dưới 200",
+          "so_tin": 362,
+          "sai_so_phan_tram": 22.57904857251212,
+          "rmse": 6.77873969048288,
+          "mo_hinh": "Gradient Boosting"
+        },
+        {
+          "nhom_dien_tich": "Từ 200",
+          "so_tin": 112,
+          "sai_so_phan_tram": 27.795032065070316,
+          "rmse": 13.026956020194206,
+          "mo_hinh": "Mô hình chính"
+        },
+        {
+          "nhom_dien_tich": "Từ 200",
+          "so_tin": 112,
+          "sai_so_phan_tram": 36.444529748227694,
+          "rmse": 17.2238916050749,
+          "mo_hinh": "Random Forest"
+        },
+        {
+          "nhom_dien_tich": "Từ 200",
+          "so_tin": 112,
+          "sai_so_phan_tram": 29.125056012205327,
+          "rmse": 15.411178750727734,
+          "mo_hinh": "Gradient Boosting"
+        },
+        {
+          "nhom_dien_tich": "Trống diện tích",
+          "so_tin": 6,
+          "sai_so_phan_tram": 20.870954334566257,
+          "rmse": 1.6980045542142215,
+          "mo_hinh": "Mô hình chính"
+        },
+        {
+          "nhom_dien_tich": "Trống diện tích",
+          "so_tin": 6,
+          "sai_so_phan_tram": 9.192538939768282,
+          "rmse": 1.335263825513527,
+          "mo_hinh": "Random Forest"
+        },
+        {
+          "nhom_dien_tich": "Trống diện tích",
+          "so_tin": 6,
+          "sai_so_phan_tram": 13.153120640317763,
+          "rmse": 1.4704347852521613,
+          "mo_hinh": "Gradient Boosting"
+        }
+      ]
+    },
+    "thuat_toan_13_bien": {
+      "bien": [
+        "land_area_m2",
+        "width_m",
+        "length_m",
+        "floors",
+        "bedrooms",
+        "toilets",
+        "n_features",
+        "district",
+        "house_type",
+        "legal_status",
+        "feat_hem_xe_hoi",
+        "feat_nha_chua_hoan_cong",
+        "feat_hien_trang_khac"
+      ],
+      "bang": [
+        {
+          "mo_hinh": "Hồi quy thường",
+          "cau_hinh": {
+            "hoi_quy": "Hồi quy thường",
+            "dang": "Log giá · log diện tích",
+            "bac": 1,
+            "alpha": 0.0
+          },
+          "rmse_hoc": 4.093718696501245,
+          "rmse": 4.120397046703829,
+          "mae": 2.0015348469833554,
+          "r2": 0.7330530058651643,
+          "sai_so_phan_tram": 18.292288661524193
+        },
+        {
+          "mo_hinh": "Random Forest",
+          "cau_hinh": {
+            "max_features": 0.5,
+            "min_samples_leaf": 1,
+            "n_estimators": 200,
+            "random_state": 0
+          },
+          "rmse_hoc": 2.401625546082055,
+          "rmse": 5.005058033455359,
+          "mae": 2.211557790413191,
+          "r2": 0.6082288203275267,
+          "sai_so_phan_tram": 17.94049041052065
+        },
+        {
+          "mo_hinh": "Gradient Boosting",
+          "cau_hinh": {
+            "learning_rate": 0.1,
+            "max_depth": 3,
+            "n_estimators": 300,
+            "random_state": 0,
+            "subsample": 0.7
+          },
+          "rmse_hoc": 2.6203110665706095,
+          "rmse": 4.467668971306708,
+          "mae": 2.008116216119821,
+          "r2": 0.685621678101065,
+          "sai_so_phan_tram": 16.959403410482118
+        }
+      ]
+    },
+    "ma_hinh_phan_3": [
+      "07-thuat-toan"
+    ]
+  },
+  "08-demo": {
+    "file_mo_hinh": "da-danh-gia.joblib",
+    "so_tin": {
+      "xay_dung": 3097,
+      "kiem_tra": 1328,
+      "kiem_tra_du_5_thong_tin": 953,
+      "kiem_tra_nha_hem_du_5_thong_tin": 653
+    },
+    "can_nha_dau_bai": {
+      "nha": {
+        "land_area_m2": 56.0,
+        "district": "Quận Bình Tân",
+        "house_type": "Nhà ngõ, hẻm",
+        "floors": 3.0,
+        "bedrooms": 3.0
+      },
+      "gia_du_doan_ty": 4.655074785642558,
+      "khoang_gia_ty": [
+        3.1169034614801716,
+        6.824484223941526
+      ]
+    },
+    "khoang_gia": {
+      "cach_tinh": "Giá dự đoán nhân phân vị của tỉ số giá rao / giá dự đoán, tỉ số lấy từ cross_val_predict với KFold(5, shuffle=True, random_state=0) trên tập xây dựng",
+      "phan_vi": [
+        0.1,
+        0.9
+      ],
+      "ti_so": [
+        0.6695710821002274,
+        1.466031060336556
+      ],
+      "kiem_tra": {
+        "so_tin_trong_khoang": 1089,
+        "phan_tram": 82.00301204819277
+      }
+    },
+    "doi_mot_thong_tin": [
+      {
+        "buoc": "Căn nhà đầu bài",
+        "gia_du_doan_ty": 4.655074785642558,
+        "gap_buoc_truoc": null
+      },
+      {
+        "buoc": "Đổi sang Quận 10",
+        "gia_du_doan_ty": 8.797940723864643,
+        "gap_buoc_truoc": 1.8899676436992472
+      },
+      {
+        "buoc": "Thêm một tầng",
+        "gia_du_doan_ty": 9.590291574485358,
+        "gap_buoc_truoc": 1.0900609444288982
+      }
+    ],
+    "tin_that": {
+      "quy_tac": "Tin Nhà ngõ, hẻm có đủ 5 thông tin trong tập kiểm tra, lấy sample(3, random_state=0)",
+      "cac_tin": [
+        {
+          "nha": {
+            "land_area_m2": 65.0,
+            "district": "Quận Gò Vấp",
+            "house_type": "Nhà ngõ, hẻm",
+            "floors": 4.0,
+            "bedrooms": 4.0
+          },
+          "gia_rao_ty": 7.9,
+          "gia_du_doan_ty": 7.756448142509371,
+          "lech_ty": -0.14355185749062915,
+          "lech_phan_tram_so_voi_gia_rao": -1.8171121201345453
+        },
+        {
+          "nha": {
+            "land_area_m2": 84.0,
+            "district": "Quận Gò Vấp",
+            "house_type": "Nhà ngõ, hẻm",
+            "floors": 2.0,
+            "bedrooms": 3.0
+          },
+          "gia_rao_ty": 6.95,
+          "gia_du_doan_ty": 7.491603625238122,
+          "lech_ty": 0.541603625238122,
+          "lech_phan_tram_so_voi_gia_rao": 7.792857917095275
+        },
+        {
+          "nha": {
+            "land_area_m2": 60.0,
+            "district": "Quận Bình Thạnh",
+            "house_type": "Nhà ngõ, hẻm",
+            "floors": 2.0,
+            "bedrooms": 2.0
+          },
+          "gia_rao_ty": 6.7,
+          "gia_du_doan_ty": 6.476631121753349,
+          "lech_ty": -0.2233688782466512,
+          "lech_phan_tram_so_voi_gia_rao": -3.3338638544276322
+        }
+      ]
+    },
+    "ca_sai_nhieu": {
+      "quy_tac": "Tin có |giá rao − giá dự đoán| theo tỷ đồng lớn nhất trong các tin có đủ 5 thông tin của tập kiểm tra",
+      "tin": {
+        "nha": {
+          "land_area_m2": 135.0,
+          "district": "Quận 3",
+          "house_type": "Nhà mặt phố, mặt tiền",
+          "floors": 5.0,
+          "bedrooms": 5.0
+        },
+        "gia_rao_ty": 80.0,
+        "gia_du_doan_ty": 32.376826191938214,
+        "lech_ty": -47.623173808061786,
+        "lech_phan_tram_so_voi_gia_rao": -59.52896726007724
+      }
+    },
+    "ma_hinh": [
+      "08-doi-mot-thong-tin"
+    ]
+  }
+}

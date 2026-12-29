@@ -1,0 +1,1716 @@
+{
+  "dau_vao": 6587,
+  "cac_buoc": [
+    {
+      "ma": "01",
+      "ten_buoc": "Giữ các tin tại TP.HCM",
+      "so_tin_truoc": 6587,
+      "so_tin_sau": 4569,
+      "so_tin_bi_bo": 2018,
+      "so_tin_bi_sua": 0
+    },
+    {
+      "ma": "02",
+      "ten_buoc": "Bỏ tin mang cờ giá không hợp lệ",
+      "so_tin_truoc": 4569,
+      "so_tin_sau": 4521,
+      "so_tin_bi_bo": 48,
+      "so_tin_bi_sua": 0
+    },
+    {
+      "ma": "03",
+      "ten_buoc": "Thống nhất cách ghi giá trị phân loại",
+      "so_tin_truoc": 4521,
+      "so_tin_sau": 4521,
+      "so_tin_bi_bo": 0,
+      "so_tin_bi_sua": 1053,
+      "gia_tri_da_gop": {
+        "ward_new": [
+          {
+            "tu": "Phường An Hội Tây",
+            "thanh": "Phường An Hội Tây",
+            "so_tin": 96
+          },
+          {
+            "tu": "Phường Bảy Hiền",
+            "thanh": "Phường Bảy Hiền",
+            "so_tin": 78
+          },
+          {
+            "tu": "Phường Gò Vấp",
+            "thanh": "Phường Gò Vấp",
+            "so_tin": 74
+          },
+          {
+            "tu": "Phường Hạnh Thông",
+            "thanh": "Phường Hạnh Thông",
+            "so_tin": 59
+          },
+          {
+            "tu": "Phường Khánh Hội",
+            "thanh": "Phường Khánh Hội",
+            "so_tin": 38
+          },
+          {
+            "tu": "Phường Tân Bình",
+            "thanh": "Phường Tân Bình",
+            "so_tin": 30
+          },
+          {
+            "tu": "Phường Tân Hòa",
+            "thanh": "Phường Tân Hòa",
+            "so_tin": 49
+          },
+          {
+            "tu": "Phường Tân Mỹ",
+            "thanh": "Phường Tân Mỹ",
+            "so_tin": 47
+          },
+          {
+            "tu": "Phường Tân Sơn Hòa",
+            "thanh": "Phường Tân Sơn Hòa",
+            "so_tin": 18
+          },
+          {
+            "tu": "Phường Tân Sơn Nhất",
+            "thanh": "Phường Tân Sơn Nhất",
+            "so_tin": 23
+          },
+          {
+            "tu": "Phường Tân Thuận",
+            "thanh": "Phường Tân Thuận",
+            "so_tin": 58
+          },
+          {
+            "tu": "Phường Vĩnh Hội",
+            "thanh": "Phường Vĩnh Hội",
+            "so_tin": 39
+          },
+          {
+            "tu": "Phường Xóm Chiếu",
+            "thanh": "Phường Xóm Chiếu",
+            "so_tin": 23
+          }
+        ],
+        "street": [
+          {
+            "tu": "130 đường Lê Văn Thịnh",
+            "thanh": "130 Đường Lê Văn Thịnh",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường 1C",
+            "thanh": "1C",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường 21",
+            "thanh": "21",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường 22",
+            "thanh": "22",
+            "so_tin": 1
+          },
+          {
+            "tu": "254 Đường Số 8 ",
+            "thanh": "254 Đường Số 8",
+            "so_tin": 1
+          },
+          {
+            "tu": "2D nối dài ",
+            "thanh": "2D nối dài",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường 3/2",
+            "thanh": "3/2",
+            "so_tin": 1
+          },
+          {
+            "tu": "41 Tam Bình ",
+            "thanh": "41 Tam Bình",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường 45",
+            "thanh": "45",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường 970",
+            "thanh": "970",
+            "so_tin": 1
+          },
+          {
+            "tu": "Bán nhà đg 5 m Nam hùng vương ,an lạc ,HCM ",
+            "thanh": "Bán nhà đg 5 m Nam hùng vương ,an lạc ,HCM",
+            "so_tin": 1
+          },
+          {
+            "tu": "bùi văn ba",
+            "thanh": "Bùi Văn Ba",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Bùi Văn Ba",
+            "thanh": "Bùi Văn Ba",
+            "so_tin": 3
+          },
+          {
+            "tu": "Đường Bùi Văn Ngữ",
+            "thanh": "Bùi Văn Ngữ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Calmette ",
+            "thanh": "Calmette",
+            "so_tin": 1
+          },
+          {
+            "tu": "Cư Xá Phan Đăng  Lưu",
+            "thanh": "Cư Xá Phan Đăng Lưu",
+            "so_tin": 1
+          },
+          {
+            "tu": "cư xá Phú Lâm b",
+            "thanh": "Cư Xá Phú Lâm B",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Cầu Xéo",
+            "thanh": "Cầu Xéo",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Dương Thị Giang",
+            "thanh": "Dương Thị Giang",
+            "so_tin": 1
+          },
+          {
+            "tu": "Giác Viên ",
+            "thanh": "Giác Viên",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Gò Cát",
+            "thanh": "Gò Cát",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Hiệp Thành 07",
+            "thanh": "Hiệp Thành 07",
+            "so_tin": 1
+          },
+          {
+            "tu": "Huynh Tấn Phát ",
+            "thanh": "Huynh Tấn Phát",
+            "so_tin": 4
+          },
+          {
+            "tu": "Đường Hồ Biểu Chánh",
+            "thanh": "Hồ Biểu Chánh",
+            "so_tin": 1
+          },
+          {
+            "tu": "kDC Tên Lửa ",
+            "thanh": "KDC Tên Lửa",
+            "so_tin": 1
+          },
+          {
+            "tu": "KDC Ấp 5 Phong Phú ",
+            "thanh": "KDC Ấp 5 Phong Phú",
+            "so_tin": 1
+          },
+          {
+            "tu": "Khu dân cư Đại Hải ",
+            "thanh": "Khu dân cư Đại Hải",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Lê Ngã",
+            "thanh": "Lê Ngã",
+            "so_tin": 1
+          },
+          {
+            "tu": "Lê Quang Đinh ",
+            "thanh": "Lê Quang Đinh",
+            "so_tin": 1
+          },
+          {
+            "tu": "Lê van Khương ",
+            "thanh": "Lê van Khương",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Lò Lu",
+            "thanh": "Lò lu",
+            "so_tin": 1
+          },
+          {
+            "tu": "Mễ cốc",
+            "thanh": "Mễ Cốc",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Nguyễn Bỉnh Khiêm",
+            "thanh": "Nguyễn Bỉnh Khiêm",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Duy Dương ",
+            "thanh": "Nguyễn Duy Dương",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Nguyễn Duy Dương",
+            "thanh": "Nguyễn Duy Dương",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Nguyễn Ngọc Nhựt",
+            "thanh": "Nguyễn Ngọc Nhựt",
+            "so_tin": 1
+          },
+          {
+            "tu": "nguyễn suý",
+            "thanh": "Nguyễn Suý",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Thái Học ",
+            "thanh": "Nguyễn Thái Học",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Nguyễn Thị Búp",
+            "thanh": "Nguyễn Thị Búp",
+            "so_tin": 3
+          },
+          {
+            "tu": "Nguyễn Thị Hiệp ",
+            "thanh": "Nguyễn Thị Hiệp",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Thị Tràng ",
+            "thanh": "Nguyễn Thị Tràng",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Nguyễn Văn Linh",
+            "thanh": "Nguyễn Văn Linh",
+            "so_tin": 1
+          },
+          {
+            "tu": "Phạm Thị Lòng  458 Trung An",
+            "thanh": "Phạm Thị Lòng 458 Trung An",
+            "so_tin": 1
+          },
+          {
+            "tu": "Ql13 ",
+            "thanh": "Ql13",
+            "so_tin": 1
+          },
+          {
+            "tu": "sơn kỳ",
+            "thanh": "Sơn kỳ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Sơn Kỳ",
+            "thanh": "Sơn kỳ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Số 5 Kdc Trung Sơn ",
+            "thanh": "Số 5 Kdc Trung Sơn",
+            "so_tin": 1
+          },
+          {
+            "tu": "TL 10 ",
+            "thanh": "TL 10",
+            "so_tin": 1
+          },
+          {
+            "tu": "Thái Thị thêm ",
+            "thanh": "Thái Thị thêm",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Thạnh Lộc 37",
+            "thanh": "Thạnh Lộc 37",
+            "so_tin": 1
+          },
+          {
+            "tu": "Thạnh lộc 39",
+            "thanh": "Thạnh Lộc 39",
+            "so_tin": 2
+          },
+          {
+            "tu": "Đường Thạnh Lộc 39",
+            "thanh": "Thạnh Lộc 39",
+            "so_tin": 2
+          },
+          {
+            "tu": "Đường Thạnh Lộc 41",
+            "thanh": "Thạnh Lộc 41",
+            "so_tin": 1
+          },
+          {
+            "tu": "Trung Lập ",
+            "thanh": "Trung Lập",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Trung Mỹ Tây 13",
+            "thanh": "Trung Mỹ Tây 13",
+            "so_tin": 1
+          },
+          {
+            "tu": "Tân Lập ",
+            "thanh": "Tân Lập",
+            "so_tin": 1
+          },
+          {
+            "tu": "Tân Thới Nhất",
+            "thanh": "Tân THỚI Nhất",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Vành Đai Trong",
+            "thanh": "Vành Đai Trong",
+            "so_tin": 3
+          },
+          {
+            "tu": "Đường Xa lộ Hà Nội",
+            "thanh": "Xa Lộ Hà Nội",
+            "so_tin": 1
+          },
+          {
+            "tu": "Xo viết nghệ tĩnh ",
+            "thanh": "Xo viết nghệ tĩnh",
+            "so_tin": 1
+          },
+          {
+            "tu": "bờ xe lam ",
+            "thanh": "bờ xe lam",
+            "so_tin": 1
+          },
+          {
+            "tu": "Hẻm Xuân Thới Thượng",
+            "thanh": "hẻm Xuân Thới Thượng",
+            "so_tin": 1
+          },
+          {
+            "tu": "khu dân cư Phú Mỹ ",
+            "thanh": "khu dân cư Phú Mỹ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Lương Đắc Bằng",
+            "thanh": "lương đắc bằng",
+            "so_tin": 1
+          },
+          {
+            "tu": "nguyễn thị tám ",
+            "thanh": "nguyễn thị tám",
+            "so_tin": 1
+          },
+          {
+            "tu": "thạnh xuân q12 ",
+            "thanh": "thạnh xuân q12",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Đông Thạnh 3",
+            "thanh": "Đông Thạnh 3",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đông tăng Long ",
+            "thanh": "Đông tăng Long",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Số ",
+            "thanh": "ĐƯờng số",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường số",
+            "thanh": "ĐƯờng số",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Đường 102",
+            "thanh": "Đường 102",
+            "so_tin": 1
+          },
+          {
+            "tu": "đường 38",
+            "thanh": "Đường 38",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường 41",
+            "thanh": "Đường 41",
+            "so_tin": 1
+          },
+          {
+            "tu": "An Dương Vương",
+            "thanh": "Đường An Dương Vương",
+            "so_tin": 1
+          },
+          {
+            "tu": "ba tháng hai",
+            "thanh": "Đường Ba Tháng Hai",
+            "so_tin": 1
+          },
+          {
+            "tu": "Bình Long ",
+            "thanh": "Đường Bình Long",
+            "so_tin": 1
+          },
+          {
+            "tu": "Bình Phú",
+            "thanh": "Đường Bình Phú",
+            "so_tin": 1
+          },
+          {
+            "tu": "Bông sao",
+            "thanh": "Đường Bông Sao",
+            "so_tin": 1
+          },
+          {
+            "tu": "Bùi Hữu Nghĩa",
+            "thanh": "Đường Bùi Hữu Nghĩa",
+            "so_tin": 2
+          },
+          {
+            "tu": "Bùi Minh Trực",
+            "thanh": "Đường Bùi Minh Trực",
+            "so_tin": 1
+          },
+          {
+            "tu": "Bùi Điền ",
+            "thanh": "Đường Bùi Điền",
+            "so_tin": 1
+          },
+          {
+            "tu": "Bạch Đằng",
+            "thanh": "Đường Bạch Đằng",
+            "so_tin": 1
+          },
+          {
+            "tu": "Bờ Bao Tân Thắng",
+            "thanh": "Đường Bờ Bao Tân Thắng",
+            "so_tin": 2
+          },
+          {
+            "tu": "chiến lược",
+            "thanh": "Đường Chiến Lược",
+            "so_tin": 1
+          },
+          {
+            "tu": "Cách Mạng Tháng 8",
+            "thanh": "Đường Cách Mạng Tháng 8",
+            "so_tin": 3
+          },
+          {
+            "tu": "Cách Mạng Tháng Tám",
+            "thanh": "Đường Cách Mạng Tháng Tám",
+            "so_tin": 1
+          },
+          {
+            "tu": "Cách mạng tháng tám ",
+            "thanh": "Đường Cách Mạng Tháng Tám",
+            "so_tin": 1
+          },
+          {
+            "tu": "Cây Cám",
+            "thanh": "Đường Cây Cám",
+            "so_tin": 1
+          },
+          {
+            "tu": "Cống Quỳnh ",
+            "thanh": "Đường Cống Quỳnh",
+            "so_tin": 1
+          },
+          {
+            "tu": "Dã tượng",
+            "thanh": "Đường Dã Tượng",
+            "so_tin": 1
+          },
+          {
+            "tu": "Dương Bá Trạc",
+            "thanh": "Đường Dương Bá Trạc",
+            "so_tin": 1
+          },
+          {
+            "tu": "Dương Quảng Hàm",
+            "thanh": "Đường Dương Quảng Hàm",
+            "so_tin": 1
+          },
+          {
+            "tu": "Dương Văn Dương",
+            "thanh": "Đường Dương Văn Dương",
+            "so_tin": 1
+          },
+          {
+            "tu": "GÒ DẦU ",
+            "thanh": "Đường Gò Dầu",
+            "so_tin": 1
+          },
+          {
+            "tu": "Gò Ô Môi",
+            "thanh": "Đường Gò Ô Môi",
+            "so_tin": 1
+          },
+          {
+            "tu": "Hiệp Thành 13",
+            "thanh": "Đường Hiệp Thành 13",
+            "so_tin": 1
+          },
+          {
+            "tu": "Hoàng Diệu",
+            "thanh": "Đường Hoàng Diệu",
+            "so_tin": 1
+          },
+          {
+            "tu": "Hoàng Hoa Thám",
+            "thanh": "Đường Hoàng Hoa Thám",
+            "so_tin": 3
+          },
+          {
+            "tu": "Hoàng Quốc Việt",
+            "thanh": "Đường Hoàng Quốc Việt",
+            "so_tin": 1
+          },
+          {
+            "tu": "Huỳnh Thị Hai",
+            "thanh": "Đường Huỳnh Thị Hai",
+            "so_tin": 1
+          },
+          {
+            "tu": "Huỳnh Thị Hai ",
+            "thanh": "Đường Huỳnh Thị Hai",
+            "so_tin": 1
+          },
+          {
+            "tu": "đường huỳnh thị hai",
+            "thanh": "Đường Huỳnh Thị Hai",
+            "so_tin": 1
+          },
+          {
+            "tu": "Huỳnh Tấn Phát",
+            "thanh": "Đường Huỳnh Tấn Phát",
+            "so_tin": 9
+          },
+          {
+            "tu": "Huỳnh Tấn Phát ",
+            "thanh": "Đường Huỳnh Tấn Phát",
+            "so_tin": 3
+          },
+          {
+            "tu": "Huỳnh Văn Bánh",
+            "thanh": "Đường Huỳnh Văn Bánh",
+            "so_tin": 2
+          },
+          {
+            "tu": "HUỲNH VĂN NGHỆ",
+            "thanh": "Đường Huỳnh Văn Nghệ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Huỳnh Văn Nghệ",
+            "thanh": "Đường Huỳnh Văn Nghệ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Huỳnh Văn Nghệ ",
+            "thanh": "Đường Huỳnh Văn Nghệ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Hà Huy Giáp",
+            "thanh": "Đường Hà Huy Giáp",
+            "so_tin": 2
+          },
+          {
+            "tu": "Hà Huy giáp",
+            "thanh": "Đường Hà Huy Giáp",
+            "so_tin": 1
+          },
+          {
+            "tu": "Hà huy giáp ",
+            "thanh": "Đường Hà Huy Giáp",
+            "so_tin": 1
+          },
+          {
+            "tu": "Hàn Hải Nguyên",
+            "thanh": "Đường Hàn Hải Nguyên",
+            "so_tin": 1
+          },
+          {
+            "tu": "Hàn hải Nguyên ",
+            "thanh": "Đường Hàn Hải Nguyên",
+            "so_tin": 1
+          },
+          {
+            "tu": "Hòa Hưng",
+            "thanh": "Đường Hòa Hưng",
+            "so_tin": 1
+          },
+          {
+            "tu": "Hưng Phú",
+            "thanh": "Đường Hưng Phú",
+            "so_tin": 1
+          },
+          {
+            "tu": "Hậu Giang",
+            "thanh": "Đường Hậu Giang",
+            "so_tin": 2
+          },
+          {
+            "tu": "Hồng bàng",
+            "thanh": "Đường Hồng Bàng",
+            "so_tin": 1
+          },
+          {
+            "tu": "Kênh Nước Đen",
+            "thanh": "Đường Kênh Nước Đen",
+            "so_tin": 2
+          },
+          {
+            "tu": "Đường Liên Khu 10-11",
+            "thanh": "Đường Liên khu 10-11",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Liên Khu 4-5",
+            "thanh": "Đường Liên khu 4-5",
+            "so_tin": 2
+          },
+          {
+            "tu": "Liên Khu 5-6",
+            "thanh": "Đường Liên khu 5-6",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường liên khu 5-6 ",
+            "thanh": "Đường Liên khu 5-6",
+            "so_tin": 1
+          },
+          {
+            "tu": "Lâm Thị Hố",
+            "thanh": "Đường Lâm Thị Hố",
+            "so_tin": 1
+          },
+          {
+            "tu": "Lâm Thị Hố ",
+            "thanh": "Đường Lâm Thị Hố",
+            "so_tin": 1
+          },
+          {
+            "tu": "Lâm Văn Bền",
+            "thanh": "Đường Lâm Văn Bền",
+            "so_tin": 1
+          },
+          {
+            "tu": "Lê Thị Hà",
+            "thanh": "Đường Lê Thị Hà",
+            "so_tin": 1
+          },
+          {
+            "tu": "Lê Văn Khương ",
+            "thanh": "Đường Lê Văn Khương",
+            "so_tin": 1
+          },
+          {
+            "tu": "Lê Văn Lương",
+            "thanh": "Đường Lê Văn Lương",
+            "so_tin": 1
+          },
+          {
+            "tu": "Lê Văn Quới",
+            "thanh": "Đường Lê Văn Quới",
+            "so_tin": 2
+          },
+          {
+            "tu": "LÊ VĂN SỸ",
+            "thanh": "Đường Lê Văn Sỹ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Lê Văn Sỹ",
+            "thanh": "Đường Lê Văn Sỹ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Lê Văn Thọ",
+            "thanh": "Đường Lê Văn Thọ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Lê Đức Thọ",
+            "thanh": "Đường Lê Đức Thọ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Lê Đức Thọ ",
+            "thanh": "Đường Lê Đức Thọ",
+            "so_tin": 1
+          },
+          {
+            "tu": "lê Đức Thọ ",
+            "thanh": "Đường Lê Đức Thọ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Lý Chính Thắng",
+            "thanh": "Đường Lý Chính Thắng",
+            "so_tin": 1
+          },
+          {
+            "tu": "đường Lý Thường Kiệt",
+            "thanh": "Đường Lý Thường Kiệt",
+            "so_tin": 1
+          },
+          {
+            "tu": "LẠC LONG QUÂN",
+            "thanh": "Đường Lạc Long Quân",
+            "so_tin": 1
+          },
+          {
+            "tu": "Lạc Long Quân",
+            "thanh": "Đường Lạc Long Quân",
+            "so_tin": 3
+          },
+          {
+            "tu": "Lạc long quân",
+            "thanh": "Đường Lạc Long Quân",
+            "so_tin": 1
+          },
+          {
+            "tu": " Minh Phụng",
+            "thanh": "Đường Minh Phụng",
+            "so_tin": 1
+          },
+          {
+            "tu": "Mã Lò",
+            "thanh": "Đường Mã Lò",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Cảnh Chân",
+            "thanh": "Đường Nguyễn Cảnh Chân",
+            "so_tin": 1
+          },
+          {
+            "tu": "nguyễn cảnh chân",
+            "thanh": "Đường Nguyễn Cảnh Chân",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Cửu Vân",
+            "thanh": "Đường Nguyễn Cửu Vân",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Cửu Đàm ",
+            "thanh": "Đường Nguyễn Cửu Đàm",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn cửu đàm",
+            "thanh": "Đường Nguyễn Cửu Đàm",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Duy",
+            "thanh": "Đường Nguyễn Duy",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Duy Trinh",
+            "thanh": "Đường Nguyễn Duy Trinh",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Khoái ",
+            "thanh": "Đường Nguyễn Khoái",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Kiệm",
+            "thanh": "Đường Nguyễn Kiệm",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Lâm",
+            "thanh": "Đường Nguyễn Lâm",
+            "so_tin": 1
+          },
+          {
+            "tu": "ĐƯỜNG NGUYỄN OANH",
+            "thanh": "Đường Nguyễn Oanh",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Thiện Thuật",
+            "thanh": "Đường Nguyễn Thiện Thuật",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Nguyễn Thiệu Luật ",
+            "thanh": "Đường Nguyễn Thiệu Luật",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Thượng Hiền",
+            "thanh": "Đường Nguyễn Thượng Hiền",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Thị Căn",
+            "thanh": "Đường Nguyễn Thị Căn",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Thị Tú",
+            "thanh": "Đường Nguyễn Thị Tú",
+            "so_tin": 1
+          },
+          {
+            "tu": "nguyễn thị tú ",
+            "thanh": "Đường Nguyễn Thị Tú",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Trãi",
+            "thanh": "Đường Nguyễn Trãi",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Trọng Tuyển",
+            "thanh": "Đường Nguyễn Trọng Tuyển",
+            "so_tin": 1
+          },
+          {
+            "tu": "NGUYỄN TƯ GIẢN ",
+            "thanh": "Đường Nguyễn Tư Giản",
+            "so_tin": 1
+          },
+          {
+            "tu": "nguyễn tư giản ",
+            "thanh": "Đường Nguyễn Tư Giản",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Văn Công",
+            "thanh": "Đường Nguyễn Văn Công",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Văn Quá",
+            "thanh": "Đường Nguyễn Văn Quá",
+            "so_tin": 1
+          },
+          {
+            "tu": "NGUYỄN VĂN SĂNG",
+            "thanh": "Đường Nguyễn Văn Săng",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Xiển",
+            "thanh": "Đường Nguyễn Xiển",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Xí",
+            "thanh": "Đường Nguyễn Xí",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Đình Chiểu",
+            "thanh": "Đường Nguyễn Đình Chiểu",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nguyễn Ảnh Thủ",
+            "thanh": "Đường Nguyễn Ảnh Thủ",
+            "so_tin": 4
+          },
+          {
+            "tu": "Nguyễn ảnh Thủ",
+            "thanh": "Đường Nguyễn Ảnh Thủ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Ngô chí quốc",
+            "thanh": "Đường Ngô Chí Quốc",
+            "so_tin": 1
+          },
+          {
+            "tu": "Ngô Gia Tự",
+            "thanh": "Đường Ngô Gia Tự",
+            "so_tin": 1
+          },
+          {
+            "tu": "Ngô Quyền",
+            "thanh": "Đường Ngô Quyền",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nơ Trang Long",
+            "thanh": "Đường Nơ Trang Long",
+            "so_tin": 3
+          },
+          {
+            "tu": "Phan Huy Ích",
+            "thanh": "Đường Phan Huy Ích",
+            "so_tin": 2
+          },
+          {
+            "tu": "Phan Văn Hớn",
+            "thanh": "Đường Phan Văn Hớn",
+            "so_tin": 1
+          },
+          {
+            "tu": "Phan Văn Trị",
+            "thanh": "Đường Phan Văn Trị",
+            "so_tin": 5
+          },
+          {
+            "tu": "Phan Xích Long",
+            "thanh": "Đường Phan Xích Long",
+            "so_tin": 5
+          },
+          {
+            "tu": "Phan Đăng Lưu",
+            "thanh": "Đường Phan Đăng Lưu",
+            "so_tin": 1
+          },
+          {
+            "tu": "đường Phan Đăng Lưu",
+            "thanh": "Đường Phan Đăng Lưu",
+            "so_tin": 1
+          },
+          {
+            "tu": "Phùng Văn Cung",
+            "thanh": "Đường Phùng Văn Cung",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Phú Thuận",
+            "thanh": "Đường Phú Thuận",
+            "so_tin": 1
+          },
+          {
+            "tu": "Phú Thọ Hoà",
+            "thanh": "Đường Phú Thọ Hoà",
+            "so_tin": 1
+          },
+          {
+            "tu": "Phú thọ Hoà",
+            "thanh": "Đường Phú Thọ Hoà",
+            "so_tin": 1
+          },
+          {
+            "tu": "Phạm Hùng",
+            "thanh": "Đường Phạm Hùng",
+            "so_tin": 1
+          },
+          {
+            "tu": "Phạm Hùng ",
+            "thanh": "Đường Phạm Hùng",
+            "so_tin": 3
+          },
+          {
+            "tu": "Phạm Hữu Lầu",
+            "thanh": "Đường Phạm Hữu Lầu",
+            "so_tin": 1
+          },
+          {
+            "tu": "Phạm Phú Thứ",
+            "thanh": "Đường Phạm Phú Thứ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Phạm Thế Hiển ",
+            "thanh": "Đường Phạm Thế Hiển",
+            "so_tin": 1
+          },
+          {
+            "tu": "Phạm Văn Chiêu",
+            "thanh": "Đường Phạm Văn Chiêu",
+            "so_tin": 2
+          },
+          {
+            "tu": "phạm văn chiêu ",
+            "thanh": "Đường Phạm Văn Chiêu",
+            "so_tin": 1
+          },
+          {
+            "tu": "Phạm Văn Chí",
+            "thanh": "Đường Phạm Văn Chí",
+            "so_tin": 1
+          },
+          {
+            "tu": "Phạm Văn Đồng ",
+            "thanh": "Đường Phạm Văn Đồng",
+            "so_tin": 1
+          },
+          {
+            "tu": "Quang Trung",
+            "thanh": "Đường Quang Trung",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Quang Trung ",
+            "thanh": "Đường Quang Trung",
+            "so_tin": 1
+          },
+          {
+            "tu": "Quách Đình Bảo",
+            "thanh": "Đường Quách Đình Bảo",
+            "so_tin": 1
+          },
+          {
+            "tu": "Quốc Lộ 1",
+            "thanh": "Đường Quốc lộ 1",
+            "so_tin": 1
+          },
+          {
+            "tu": "Quốc lộ 13",
+            "thanh": "Đường Quốc lộ 13",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Quốc Lộ 13",
+            "thanh": "Đường Quốc lộ 13",
+            "so_tin": 2
+          },
+          {
+            "tu": "Quốc Lộ 50",
+            "thanh": "Đường Quốc lộ 50",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Song hành Quốc Lộ 22",
+            "thanh": "Đường Song Hành Quốc Lộ 22",
+            "so_tin": 2
+          },
+          {
+            "tu": "Sư Vạn Hạnh",
+            "thanh": "Đường Sư Vạn Hạnh",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường số 10",
+            "thanh": "Đường Số 10",
+            "so_tin": 5
+          },
+          {
+            "tu": "Đường số 15",
+            "thanh": "Đường Số 15",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường số 16",
+            "thanh": "Đường Số 16",
+            "so_tin": 3
+          },
+          {
+            "tu": "đường số 19",
+            "thanh": "Đường Số 19",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường số 2",
+            "thanh": "Đường Số 2",
+            "so_tin": 5
+          },
+          {
+            "tu": "Đường Đường số 2",
+            "thanh": "Đường Số 2",
+            "so_tin": 1
+          },
+          {
+            "tu": "đường số 2",
+            "thanh": "Đường Số 2",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường số 23",
+            "thanh": "Đường Số 23",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường số 24",
+            "thanh": "Đường Số 24",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường số 25",
+            "thanh": "Đường Số 25",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường số 26",
+            "thanh": "Đường Số 26",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường số 27",
+            "thanh": "Đường Số 27",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường số 29",
+            "thanh": "Đường Số 29",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường số 49",
+            "thanh": "Đường Số 49",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường số 5",
+            "thanh": "Đường Số 5",
+            "so_tin": 6
+          },
+          {
+            "tu": "đường số 5",
+            "thanh": "Đường Số 5",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường số 5A",
+            "thanh": "Đường Số 5A",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường số 6",
+            "thanh": "Đường Số 6",
+            "so_tin": 6
+          },
+          {
+            "tu": "Đường số 7",
+            "thanh": "Đường Số 7",
+            "so_tin": 3
+          },
+          {
+            "tu": "đường số 7",
+            "thanh": "Đường Số 7",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường số 8A",
+            "thanh": "Đường Số 8A",
+            "so_tin": 1
+          },
+          {
+            "tu": "tam bình",
+            "thanh": "Đường Tam Bình",
+            "so_tin": 1
+          },
+          {
+            "tu": " Thiên Phước",
+            "thanh": "Đường Thiên Phước",
+            "so_tin": 1
+          },
+          {
+            "tu": "Thành Mỹ ",
+            "thanh": "Đường Thành Mỹ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Thạnh Xuân  25",
+            "thanh": "Đường Thạnh Xuân 25",
+            "so_tin": 1
+          },
+          {
+            "tu": "Thạnh Xuân 25",
+            "thanh": "Đường Thạnh Xuân 25",
+            "so_tin": 1
+          },
+          {
+            "tu": "Thống Nhất",
+            "thanh": "Đường Thống Nhất",
+            "so_tin": 1
+          },
+          {
+            "tu": "Trương Đăng Quế",
+            "thanh": "Đường Trương Đăng Quế",
+            "so_tin": 1
+          },
+          {
+            "tu": "Trường Sa",
+            "thanh": "Đường Trường Sa",
+            "so_tin": 1
+          },
+          {
+            "tu": "Trần Hưng Đạo",
+            "thanh": "Đường Trần Hưng Đạo",
+            "so_tin": 2
+          },
+          {
+            "tu": "đường Trần Hưng Đạo",
+            "thanh": "Đường Trần Hưng Đạo",
+            "so_tin": 1
+          },
+          {
+            "tu": "TRẦN THÁI TÔNG ",
+            "thanh": "Đường Trần Thái Tông",
+            "so_tin": 1
+          },
+          {
+            "tu": "Trần Thị Cờ ",
+            "thanh": "Đường Trần Thị Cờ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Trần Thị Hè",
+            "thanh": "Đường Trần Thị Hè",
+            "so_tin": 2
+          },
+          {
+            "tu": "trần văn quang",
+            "thanh": "Đường Trần Văn Quang",
+            "so_tin": 1
+          },
+          {
+            "tu": "Trần Xuân Soạn",
+            "thanh": "Đường Trần Xuân Soạn",
+            "so_tin": 1
+          },
+          {
+            "tu": "Trịnh Quang Nghị",
+            "thanh": "Đường Trịnh Quang Nghị",
+            "so_tin": 1
+          },
+          {
+            "tu": "Trịnh Đình Trọng",
+            "thanh": "Đường Trịnh Đình Trọng",
+            "so_tin": 1
+          },
+          {
+            "tu": "Trịnh đình Trọng ",
+            "thanh": "Đường Trịnh Đình Trọng",
+            "so_tin": 1
+          },
+          {
+            "tu": "Tám Danh",
+            "thanh": "Đường Tám Danh",
+            "so_tin": 1
+          },
+          {
+            "tu": "Tân Hương",
+            "thanh": "Đường Tân Hương",
+            "so_tin": 3
+          },
+          {
+            "tu": "Tân Sơn nhì",
+            "thanh": "Đường Tân Sơn Nhì",
+            "so_tin": 1
+          },
+          {
+            "tu": "Tân Thới Hiệp 21",
+            "thanh": "Đường Tân Thới Hiệp 21",
+            "so_tin": 1
+          },
+          {
+            "tu": "Tân THỚI Nhất 1",
+            "thanh": "Đường Tân Thới Nhất 1",
+            "so_tin": 1
+          },
+          {
+            "tu": "Tên Lửa",
+            "thanh": "Đường Tên Lửa",
+            "so_tin": 1
+          },
+          {
+            "tu": "Tô Hiến Thành",
+            "thanh": "Đường Tô Hiến Thành",
+            "so_tin": 1
+          },
+          {
+            "tu": "Tô Hiệu",
+            "thanh": "Đường Tô Hiệu",
+            "so_tin": 3
+          },
+          {
+            "tu": " Đường Tô Ký",
+            "thanh": "Đường Tô Ký",
+            "so_tin": 1
+          },
+          {
+            "tu": "Tôn Đản ",
+            "thanh": "Đường Tôn Đản",
+            "so_tin": 1
+          },
+          {
+            "tu": "tỉnh lộ 10",
+            "thanh": "Đường Tỉnh lộ 10",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Tỉnh Lộ 10",
+            "thanh": "Đường Tỉnh lộ 10",
+            "so_tin": 3
+          },
+          {
+            "tu": "VÕ DUY NINH",
+            "thanh": "Đường Võ Duy Ninh",
+            "so_tin": 1
+          },
+          {
+            "tu": "võ văn kiệt ",
+            "thanh": "Đường Võ Văn Kiệt",
+            "so_tin": 1
+          },
+          {
+            "tu": "Vĩnh viễn",
+            "thanh": "Đường Vĩnh Viễn",
+            "so_tin": 1
+          },
+          {
+            "tu": "Vườn Lài",
+            "thanh": "Đường Vườn Lài",
+            "so_tin": 1
+          },
+          {
+            "tu": "Xô Viết Nghệ Tĩnh",
+            "thanh": "Đường Xô Viết Nghệ Tĩnh",
+            "so_tin": 2
+          },
+          {
+            "tu": "Đường chợ lớn ",
+            "thanh": "Đường chợ lớn",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Số 1",
+            "thanh": "Đường số 1",
+            "so_tin": 4
+          },
+          {
+            "tu": "Đường số 10A",
+            "thanh": "Đường số 10A",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Số 11",
+            "thanh": "Đường số 11",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Số 12",
+            "thanh": "Đường số 12",
+            "so_tin": 2
+          },
+          {
+            "tu": "Đường Số 13",
+            "thanh": "Đường số 13",
+            "so_tin": 3
+          },
+          {
+            "tu": "Đường số 14",
+            "thanh": "Đường số 14",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Số 14",
+            "thanh": "Đường số 14",
+            "so_tin": 2
+          },
+          {
+            "tu": "Đường Số 3",
+            "thanh": "Đường số 3",
+            "so_tin": 3
+          },
+          {
+            "tu": "Số 4",
+            "thanh": "Đường số 4",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Số 4",
+            "thanh": "Đường số 4",
+            "so_tin": 2
+          },
+          {
+            "tu": "Đường Số 8",
+            "thanh": "Đường số 8",
+            "so_tin": 3
+          },
+          {
+            "tu": "Đường Số 9",
+            "thanh": "Đường số 9",
+            "so_tin": 3
+          },
+          {
+            "tu": "Âu Cơ",
+            "thanh": "Đường Âu Cơ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Âu Dương Lân",
+            "thanh": "Đường Âu Dương Lân",
+            "so_tin": 1
+          },
+          {
+            "tu": "Điện Biên Phủ ",
+            "thanh": "Đường Điện Biên Phủ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đoàn Văn Bơ",
+            "thanh": "Đường Đoàn Văn Bơ",
+            "so_tin": 2
+          },
+          {
+            "tu": "Đào Tông Nguyên",
+            "thanh": "Đường Đào Tông Nguyên",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đặng Nhữ Lâm",
+            "thanh": "Đường Đặng Nhữ Lâm",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đặng Thúc Vịnh",
+            "thanh": "Đường Đặng Thúc Vịnh",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đỗ Văn Dậy",
+            "thanh": "Đường Đỗ Văn Dậy",
+            "so_tin": 1
+          },
+          {
+            "tu": "Độc Lập ",
+            "thanh": "Đường Độc Lập",
+            "so_tin": 1
+          },
+          {
+            "tu": "Độc lập",
+            "thanh": "Đường Độc Lập",
+            "so_tin": 1
+          },
+          {
+            "tu": "Ấp Chiến Lược",
+            "thanh": "Đường Ấp Chiến lược",
+            "so_tin": 1
+          },
+          {
+            "tu": "Đường Đồng Tâm",
+            "thanh": "Đồng Tâm",
+            "so_tin": 2
+          },
+          {
+            "tu": "đường quốc l50 cầu ông thình ",
+            "thanh": "đường quốc l50 cầu ông thình",
+            "so_tin": 1
+          },
+          {
+            "tu": " đặng thúc vịnh, ấp 100",
+            "thanh": "đặng thúc vịnh, ấp 100",
+            "so_tin": 1
+          }
+        ],
+        "features": [
+          {
+            "tu": "Hiện trạng khác; Hẻm xe hơi",
+            "thanh": "Hẻm xe hơi; Hiện trạng khác",
+            "so_tin": 3
+          },
+          {
+            "tu": "Hẻm xe hơi; Nhà nở hậu; Đất chưa chuyển thổ; Hiện trạng khác",
+            "thanh": "Hẻm xe hơi; Hiện trạng khác; Nhà nở hậu; Đất chưa chuyển thổ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nhà chưa hoàn công; Hẻm xe hơi",
+            "thanh": "Hẻm xe hơi; Nhà chưa hoàn công",
+            "so_tin": 4
+          },
+          {
+            "tu": "Nhà dính quy hoạch / lộ giới; Hẻm xe hơi",
+            "thanh": "Hẻm xe hơi; Nhà dính quy hoạch / lộ giới",
+            "so_tin": 2
+          },
+          {
+            "tu": "Nhà nát; Hẻm xe hơi",
+            "thanh": "Hẻm xe hơi; Nhà nát",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nhà nở hậu; Hẻm xe hơi",
+            "thanh": "Hẻm xe hơi; Nhà nở hậu",
+            "so_tin": 67
+          },
+          {
+            "tu": "Hẻm xe hơi; Hiện trạng khác; Nhà nở hậu",
+            "thanh": "Hẻm xe hơi; Nhà nở hậu; Hiện trạng khác",
+            "so_tin": 1
+          },
+          {
+            "tu": "Hẻm xe hơi; Nhà nở hậu; Nhà dính quy hoạch / lộ giới; Hiện trạng khác",
+            "thanh": "Hẻm xe hơi; Nhà nở hậu; Hiện trạng khác; Nhà dính quy hoạch / lộ giới",
+            "so_tin": 1
+          },
+          {
+            "tu": "Hẻm xe hơi; Nhà chưa hoàn công; Nhà nở hậu",
+            "thanh": "Hẻm xe hơi; Nhà nở hậu; Nhà chưa hoàn công",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nhà nở hậu; Hẻm xe hơi; Nhà dính quy hoạch / lộ giới",
+            "thanh": "Hẻm xe hơi; Nhà nở hậu; Nhà dính quy hoạch / lộ giới",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nhà nở hậu; Nhà dính quy hoạch / lộ giới; Hẻm xe hơi",
+            "thanh": "Hẻm xe hơi; Nhà nở hậu; Nhà dính quy hoạch / lộ giới",
+            "so_tin": 1
+          },
+          {
+            "tu": "Hẻm xe hơi; Nhà nát; Nhà nở hậu",
+            "thanh": "Hẻm xe hơi; Nhà nở hậu; Nhà nát",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nhà nát; Hẻm xe hơi; Nhà nở hậu",
+            "thanh": "Hẻm xe hơi; Nhà nở hậu; Nhà nát",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nhà nở hậu; Hẻm xe hơi; Nhà nát",
+            "thanh": "Hẻm xe hơi; Nhà nở hậu; Nhà nát",
+            "so_tin": 1
+          },
+          {
+            "tu": "Hẻm xe hơi; Nhà tóp hậu; Nhà nở hậu",
+            "thanh": "Hẻm xe hơi; Nhà nở hậu; Nhà tóp hậu",
+            "so_tin": 1
+          },
+          {
+            "tu": "Hẻm xe hơi; Đất chưa chuyển thổ; Nhà nở hậu",
+            "thanh": "Hẻm xe hơi; Nhà nở hậu; Đất chưa chuyển thổ",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nhà tóp hậu; Hẻm xe hơi",
+            "thanh": "Hẻm xe hơi; Nhà tóp hậu",
+            "so_tin": 5
+          },
+          {
+            "tu": "Hiện trạng khác; Nhà nát",
+            "thanh": "Nhà nát; Hiện trạng khác",
+            "so_tin": 1
+          },
+          {
+            "tu": "Hiện trạng khác; Nhà nở hậu",
+            "thanh": "Nhà nở hậu; Hiện trạng khác",
+            "so_tin": 1
+          },
+          {
+            "tu": "Nhà nát; Nhà nở hậu",
+            "thanh": "Nhà nở hậu; Nhà nát",
+            "so_tin": 2
+          },
+          {
+            "tu": "Nhà tóp hậu; Nhà nở hậu",
+            "thanh": "Nhà nở hậu; Nhà tóp hậu",
+            "so_tin": 1
+          }
+        ]
+      }
+    },
+    {
+      "ma": "04",
+      "ten_buoc": "Kiểm tra kích thước",
+      "so_tin_truoc": 4521,
+      "so_tin_sau": 4521,
+      "so_tin_bi_bo": 0,
+      "so_tin_bi_sua": 82,
+      "theo_quy_tac": {
+        "Điền diện tích đất còn trống bằng ngang × dài": 12,
+        "Thay diện tích đất ghi nhầm bằng chiều dài": 20,
+        "Để trống ngang và dài mâu thuẫn với diện tích đất": 29,
+        "Để trống chiều ngang không hợp lý": 1,
+        "Để trống chiều dài không hợp lý": 1,
+        "Để trống số tầng ngoài khoảng": 11,
+        "Để trống diện tích sử dụng không hợp lý": 8
+      }
+    },
+    {
+      "ma": "05",
+      "ten_buoc": "Bỏ tin gần trùng",
+      "so_tin_truoc": 4521,
+      "so_tin_sau": 4458,
+      "so_tin_bi_bo": 63,
+      "so_tin_bi_sua": 0,
+      "thieu_khoa": 76
+    },
+    {
+      "ma": "06",
+      "ten_buoc": "Bỏ tin ngoài phạm vi giá và diện tích đất",
+      "so_tin_truoc": 4458,
+      "so_tin_sau": 4425,
+      "so_tin_bi_bo": 33,
+      "so_tin_bi_sua": 0,
+      "theo_nguong": [
+        {
+          "ten_nguong": "Giá dưới 500,000,000 VND",
+          "cot": "price_vnd",
+          "phep_so_sanh": "lt",
+          "nguong": 500000000,
+          "so_tin_bi_bo": 9
+        },
+        {
+          "ten_nguong": "Giá trên 100,000,000,000 VND",
+          "cot": "price_vnd",
+          "phep_so_sanh": "gt",
+          "nguong": 100000000000,
+          "so_tin_bi_bo": 16
+        },
+        {
+          "ten_nguong": "Diện tích đất dưới 10 m²",
+          "cot": "land_area_m2",
+          "phep_so_sanh": "lt",
+          "nguong": 10,
+          "so_tin_bi_bo": 0
+        },
+        {
+          "ten_nguong": "Diện tích đất trên 1,000 m²",
+          "cot": "land_area_m2",
+          "phep_so_sanh": "gt",
+          "nguong": 1000,
+          "so_tin_bi_bo": 8
+        }
+      ]
+    },
+    {
+      "ma": "07",
+      "ten_buoc": "Để trống tọa độ ngoài khung TP.HCM",
+      "so_tin_truoc": 4425,
+      "so_tin_sau": 4425,
+      "so_tin_bi_bo": 0,
+      "so_tin_bi_sua": 2,
+      "khung_toa_do": [
+        8.5,
+        11.7,
+        106.1,
+        108.0
+      ]
+    }
+  ],
+  "cuoi_cung": 4425
+}

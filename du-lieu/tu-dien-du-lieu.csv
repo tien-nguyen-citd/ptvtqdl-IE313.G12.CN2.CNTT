@@ -1,0 +1,46 @@
+﻿STT,Tên cột,Kiểu,Phạm vi,Giải thích
+1,list_id,Int,83.600.691 – 136.414.103,"Mã tin trên Nhà Tốt, để đối chiếu với tin gốc."
+2,city,Object,HCM,"Thành phố nơi có nhà được rao bán, với HCM là TP.HCM."
+3,district,Object,"22 nhóm (ví dụ “Quận Bình Tân”, “Quận Gò Vấp”, “Quận 12”)","Quận, huyện theo địa giới trước khi sắp xếp."
+4,ward,Object,158 giá trị khác nhau,"Phường, xã theo địa giới trước khi sắp xếp."
+5,ward_new,Object,101 giá trị khác nhau,"Phường, xã theo địa giới sau khi sắp xếp."
+6,street,Object,1.259 giá trị khác nhau,"Tên đường, không có số nhà."
+7,lat,Float,"10,377 – 11,115 độ",Vĩ độ làm tròn đến ba chữ số thập phân.
+8,lon,Float,"106,384 – 106,973 độ",Kinh độ làm tròn đến ba chữ số thập phân.
+9,house_type,Object,"“Nhà biệt thự”, “Nhà mặt phố, mặt tiền”, “Nhà ngõ, hẻm”, “Nhà phố liền kề”",Loại hình nhà ở.
+10,land_area_m2,Float,10 – 1.000 m²,Diện tích đất. Ô trống hoặc ghi nhầm bằng chiều dài thì đã điền bằng chiều ngang nhân chiều dài.
+11,living_area_m2,Float,10 – 1.800 m²,"Diện tích sử dụng do người đăng ghi, có thể là diện tích đất hoặc tổng diện tích sàn."
+12,width_m,Float,2 – 43 m,Chiều ngang (m).
+13,length_m,Float,2 – 72 m,Chiều dài (m).
+14,floors,Int,1 – 12 tầng,Tổng số tầng.
+15,bedrooms,Int,1 – 11 (11: nhiều hơn 10 phòng),"Số phòng ngủ, với mã 11 nghĩa là “Nhiều hơn 10 phòng” theo nhãn trên trang tin."
+16,toilets,Int,1 – 7 (7: nhiều hơn 6 phòng),"Số phòng vệ sinh, với mã 7 nghĩa là “Nhiều hơn 6 phòng” theo nhãn trên trang tin."
+17,legal_status,Object,"“Giấy tờ viết tay”, “Không có sổ”, “Sổ chung / công chứng vi bằng”, “Đang chờ sổ”, “Đã có sổ”",Giấy tờ pháp lý.
+18,furnishing,Object,"“Bàn giao thô”, “Hoàn thiện cơ bản”, “Nội thất cao cấp”, “Nội thất đầy đủ”",Tình trạng nội thất.
+19,direction,Object,"8 nhóm (ví dụ “Hướng Đông Nam”, “Hướng Đông”, “Hướng Đông Bắc”)",Hướng cửa chính.
+20,is_main_street,Int,"0, 1 (có ô trống)","Cờ của trang đăng tin, chưa rõ nghĩa vì trang tin không hiển thị ô thông tin tương ứng."
+21,features,Object,"47 nhóm (ví dụ “Hẻm xe hơi”, “Hẻm xe hơi; Nhà nở hậu”, “Nhà nở hậu”)","Đặc điểm nhà, đất, nhiều giá trị cách nhau bởi dấu chấm phẩy."
+22,project_name,Object,48 giá trị khác nhau,"Tên dự án, khu dân cư, nếu có."
+23,is_broker,Int,"0, 1",Giá trị 1 cho biết tin của môi giới hoặc doanh nghiệp.
+24,n_images,Int,0 – 15 ảnh,Số ảnh của tin.
+25,has_video,Int,"0, 1",Giá trị 1 cho biết tin có video.
+26,posted_at,Datetime,20/07/2026 – 15/12/2026,"Thời điểm đăng lần đầu, giờ Việt Nam."
+27,refreshed_at,Datetime,17/11/2026 – 15/12/2026,"Thời điểm đẩy tin gần nhất, giờ Việt Nam."
+28,price_vnd,Int,"0,5 – 95 tỷ đồng","Giá rao bán tính bằng đồng, dùng làm biến mục tiêu."
+29,original_price_vnd,Int,"2,65 triệu đồng – 125 tỷ đồng","Giá trước lần đổi giá gần nhất, có thể trùng với giá rao hiện tại. Chỉ dùng để thăm dò và loại khỏi mô hình để tránh rò rỉ biến mục tiêu."
+30,price_per_m2_million,Float,"2,358 – 804,167 triệu đồng/m²",Giá trên mỗi mét vuông do trang đăng tin tính. Chỉ dùng để thăm dò và loại khỏi mô hình để tránh rò rỉ biến mục tiêu.
+31,days_listed,Float,"0,3 – 148,5 ngày",Tính số ngày từ khi đăng lần đầu đến khi thu thập để xét giá theo thời gian tin đã đăng.
+32,price_reduced,Int,"0, 1","So sánh giá rao hiện tại với giá trước lần đổi gần nhất để nhận diện tin đã giảm giá. Giá trị là 1 khi có cả hai mức giá và giá hiện tại thấp hơn, các trường hợp còn lại là 0."
+33,dist_center_km,Float,"0,13 – 49,74 km",Tính khoảng cách đường chim bay theo công thức Haversine từ tọa độ nhà đến Chợ Bến Thành để xét giá theo vị trí.
+34,n_features,Int,0 – 5 đặc điểm,"Đếm các đặc điểm nhà, đất được ghi trên tin để so sánh mức độ chi tiết của mô tả."
+35,feat_hem_xe_hoi,Int,"0, 1","Giá trị là 1 nếu tin ghi đặc điểm “Hẻm xe hơi”, ngược lại là 0, kể cả tin không ghi đặc điểm nào. Dùng cờ này để phân nhóm tin theo đặc điểm đó."
+36,feat_nha_no_hau,Int,"0, 1","Giá trị là 1 nếu tin ghi đặc điểm “Nhà nở hậu”, ngược lại là 0, kể cả tin không ghi đặc điểm nào. Dùng cờ này để phân nhóm tin theo đặc điểm đó."
+37,feat_nha_top_hau,Int,"0, 1","Giá trị là 1 nếu tin ghi đặc điểm “Nhà tóp hậu”, ngược lại là 0, kể cả tin không ghi đặc điểm nào. Dùng cờ này để phân nhóm tin theo đặc điểm đó."
+38,feat_nha_dinh_quy_hoach_lo_gioi,Int,"0, 1","Giá trị là 1 nếu tin ghi đặc điểm “Nhà dính quy hoạch / lộ giới”, ngược lại là 0, kể cả tin không ghi đặc điểm nào. Dùng cờ này để phân nhóm tin theo đặc điểm đó."
+39,feat_nha_chua_hoan_cong,Int,"0, 1","Giá trị là 1 nếu tin ghi đặc điểm “Nhà chưa hoàn công”, ngược lại là 0, kể cả tin không ghi đặc điểm nào. Dùng cờ này để phân nhóm tin theo đặc điểm đó."
+40,feat_nha_nat,Int,"0, 1","Giá trị là 1 nếu tin ghi đặc điểm “Nhà nát”, ngược lại là 0, kể cả tin không ghi đặc điểm nào. Dùng cờ này để phân nhóm tin theo đặc điểm đó."
+41,feat_dat_chua_chuyen_tho,Int,"0, 1","Giá trị là 1 nếu tin ghi đặc điểm “Đất chưa chuyển thổ”, ngược lại là 0, kể cả tin không ghi đặc điểm nào. Dùng cờ này để phân nhóm tin theo đặc điểm đó."
+42,feat_hien_trang_khac,Int,"0, 1","Giá trị là 1 nếu tin ghi đặc điểm “Hiện trạng khác”, ngược lại là 0, kể cả tin không ghi đặc điểm nào. Dùng cờ này để phân nhóm tin theo đặc điểm đó."
+43,is_price_not_valid,Int,0,"Cờ báo giá không hợp lệ của trang, với 0 là không gắn cờ và 1 là có gắn cờ."
+44,ad_type,Object,s,"Mã loại tin, trong đó s là tin bán."
+45,crawled_at,Datetime,15/12/2026 – 15/12/2026,"Thời điểm thu thập, giờ Việt Nam."

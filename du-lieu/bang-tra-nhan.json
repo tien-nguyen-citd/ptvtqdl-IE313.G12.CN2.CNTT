@@ -1,0 +1,130 @@
+{
+ "thoi_diem": "2026-12-15T22:11:44+07:00",
+ "ten_truong": {
+  "ward": "Phường, thị xã, thị trấn",
+  "area": "Quận, Huyện",
+  "region": "Tỉnh, thành phố",
+  "address": "Địa chỉ",
+  "house_type": "Loại hình nhà ở",
+  "size": "Diện tích sử dụng",
+  "living_size": "Diện tích sử dụng",
+  "price_m2": "Giá/m²",
+  "property_legal_document": "Giấy tờ pháp lý",
+  "rooms": "Số phòng ngủ",
+  "toilets": "Số phòng vệ sinh",
+  "direction": "Hướng cửa chính",
+  "width": "Chiều ngang",
+  "length": "Chiều dài",
+  "floors": "Tổng số tầng"
+ },
+ "nhan": {
+  "house_type": {
+   "1": "Nhà mặt phố, mặt tiền",
+   "2": "Nhà biệt thự",
+   "3": "Nhà ngõ, hẻm",
+   "4": "Nhà phố liền kề"
+  },
+  "property_legal_document": {
+   "1": "Đã có sổ",
+   "2": "Đang chờ sổ",
+   "4": "Không có sổ",
+   "5": "Sổ chung / công chứng vi bằng",
+   "6": "Giấy tờ viết tay"
+  },
+  "direction": {
+   "1": "Hướng Đông",
+   "2": "Hướng Tây",
+   "3": "Hướng Nam",
+   "4": "Hướng Bắc",
+   "5": "Hướng Đông Bắc",
+   "6": "Hướng Đông Nam",
+   "7": "Hướng Tây Bắc",
+   "8": "Hướng Tây Nam"
+  },
+  "pty_characteristics": {
+   "2": "Hẻm xe hơi",
+   "3": "Nhà nở hậu",
+   "4": "Nhà tóp hậu",
+   "5": "Nhà dính quy hoạch / lộ giới",
+   "6": "Nhà chưa hoàn công",
+   "7": "Nhà nát",
+   "8": "Đất chưa chuyển thổ",
+   "9": "Hiện trạng khác"
+  },
+  "furnishing_sell": {
+   "1": "Nội thất cao cấp",
+   "2": "Nội thất đầy đủ",
+   "3": "Hoàn thiện cơ bản",
+   "4": "Bàn giao thô"
+  }
+ },
+ "so_tin_theo_ma": {
+  "house_type": {
+   "1": 2312,
+   "2": 193,
+   "3": 3930,
+   "4": 256
+  },
+  "property_legal_document": {
+   "1": 4290,
+   "2": 26,
+   "4": 14,
+   "5": 170,
+   "6": 27
+  },
+  "direction": {
+   "1": 183,
+   "2": 136,
+   "3": 170,
+   "4": 119,
+   "5": 177,
+   "6": 236,
+   "7": 134,
+   "8": 149
+  },
+  "pty_characteristics": {
+   "2": 2370,
+   "3": 1121,
+   "4": 41,
+   "5": 54,
+   "6": 59,
+   "7": 78,
+   "8": 30,
+   "9": 177
+  },
+  "furnishing_sell": {
+   "1": 672,
+   "2": 1958,
+   "3": 567,
+   "4": 88
+  }
+ },
+ "thieu": {},
+ "xung_dot": {
+  "direction": {
+   "7": {
+    "Hướng Tây Bắc": 134,
+    "Tây Bắc": 1
+   }
+  }
+ },
+ "_chi_tiet": {
+  "136422350": {
+   "ward": "Phường 14",
+   "area": "Quận 10",
+   "region": "Tp Hồ Chí Minh",
+   "address": "Đường Thành Thái, Phường 14, Quận 10, Tp Hồ Chí Minh",
+   "house_type": "Nhà ngõ, hẻm",
+   "size": "12 m²",
+   "living_size": "40 m²",
+   "price_m2": "191,67 triệu/m²",
+   "property_legal_document": "Đã có sổ",
+   "rooms": "2 phòng",
+   "toilets": "2 phòng",
+   "direction": "Tây Bắc",
+   "width": "3,2 m",
+   "length": "4 m",
+   "floors": "2"
+  }
+ }
+}

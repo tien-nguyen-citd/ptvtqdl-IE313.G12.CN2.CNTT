@@ -1,0 +1,331 @@
+{
+ "thoi_diem": "2026-12-15T21:50:04+07:00",
+ "cities": {
+  "HCM": {
+   "region_v2": 13000,
+   "total_api": 10000,
+   "tong_cac_quan": 17332,
+   "areas": [
+    {
+     "area_v2": 13119,
+     "name": "Thành phố Thủ Đức",
+     "total": 1507,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 13096,
+     "name": "Quận 1",
+     "total": 232,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 13098,
+     "name": "Quận 3",
+     "total": 329,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 13099,
+     "name": "Quận 4",
+     "total": 284,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 13100,
+     "name": "Quận 5",
+     "total": 152,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 13101,
+     "name": "Quận 6",
+     "total": 634,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 13102,
+     "name": "Quận 7",
+     "total": 900,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 13103,
+     "name": "Quận 8",
+     "total": 1379,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 13105,
+     "name": "Quận 10",
+     "total": 409,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 13106,
+     "name": "Quận 11",
+     "total": 351,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 13107,
+     "name": "Quận 12",
+     "total": 1625,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 13108,
+     "name": "Quận Bình Tân",
+     "total": 2062,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 13109,
+     "name": "Quận Bình Thạnh",
+     "total": 1093,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 13110,
+     "name": "Quận Gò Vấp",
+     "total": 1643,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 13111,
+     "name": "Quận Phú Nhuận",
+     "total": 487,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 13112,
+     "name": "Quận Tân Bình",
+     "total": 897,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 13113,
+     "name": "Quận Tân Phú",
+     "total": 1388,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 13115,
+     "name": "Huyện Bình Chánh",
+     "total": 430,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 13120,
+     "name": "Huyện Cần Giờ",
+     "total": 19,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 13116,
+     "name": "Huyện Củ Chi",
+     "total": 232,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 13117,
+     "name": "Huyện Hóc Môn",
+     "total": 692,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 13118,
+     "name": "Huyện Nhà Bè",
+     "total": 587,
+     "nhom": "ngoai-thanh"
+    }
+   ]
+  },
+  "HN": {
+   "region_v2": 12000,
+   "total_api": 2018,
+   "tong_cac_quan": 2018,
+   "areas": [
+    {
+     "area_v2": 12074,
+     "name": "Quận Ba Đình",
+     "total": 100,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 12129,
+     "name": "Quận Bắc Từ Liêm",
+     "total": 54,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 12079,
+     "name": "Quận Cầu Giấy",
+     "total": 169,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 12075,
+     "name": "Quận Đống Đa",
+     "total": 223,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 12086,
+     "name": "Quận Hà Đông",
+     "total": 135,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 12076,
+     "name": "Quận Hai Bà Trưng",
+     "total": 218,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 12073,
+     "name": "Quận Hoàn Kiếm",
+     "total": 24,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 12080,
+     "name": "Quận Hoàng Mai",
+     "total": 183,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 12081,
+     "name": "Quận Long Biên",
+     "total": 287,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 12121,
+     "name": "Quận Nam Từ Liêm",
+     "total": 92,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 12078,
+     "name": "Quận Tây Hồ",
+     "total": 71,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 12077,
+     "name": "Quận Thanh Xuân",
+     "total": 129,
+     "nhom": "noi-thanh"
+    },
+    {
+     "area_v2": 12122,
+     "name": "Huyện Ba Vì",
+     "total": 1,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 12092,
+     "name": "Huyện Chương Mỹ",
+     "total": 10,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 12088,
+     "name": "Huyện Đan Phượng",
+     "total": 3,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 12082,
+     "name": "Huyện Đông Anh",
+     "total": 90,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 12123,
+     "name": "Huyện Gia Lâm",
+     "total": 26,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 12089,
+     "name": "Huyện Hoài Đức",
+     "total": 47,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 12124,
+     "name": "Huyện Mê Linh",
+     "total": 32,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 12125,
+     "name": "Huyện Mỹ Đức",
+     "total": 0,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 12094,
+     "name": "Huyện Phú Xuyên",
+     "total": 0,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 12126,
+     "name": "Huyện Phúc Thọ",
+     "total": 0,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 12090,
+     "name": "Huyện Quốc Oai",
+     "total": 6,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 12083,
+     "name": "Huyện Sóc Sơn",
+     "total": 15,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 12091,
+     "name": "Huyện Thạch Thất",
+     "total": 4,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 12127,
+     "name": "Huyện Thanh Oai",
+     "total": 6,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 12084,
+     "name": "Huyện Thanh Trì",
+     "total": 87,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 12093,
+     "name": "Huyện Thường Tín",
+     "total": 4,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 12128,
+     "name": "Huyện Ứng Hòa",
+     "total": 0,
+     "nhom": "ngoai-thanh"
+    },
+    {
+     "area_v2": 12087,
+     "name": "Thị xã Sơn Tây",
+     "total": 2,
+     "nhom": "ngoai-thanh"
+    }
+   ]
+  }
+ }
+}

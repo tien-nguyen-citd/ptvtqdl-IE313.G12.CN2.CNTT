@@ -1,0 +1,140 @@
+{
+  "bien_dau_vao": [
+    "land_area_m2",
+    "district",
+    "house_type",
+    "floors",
+    "bedrooms"
+  ],
+  "cau_hinh": {
+    "hoi_quy": "Hồi quy thường",
+    "dang": "Log giá · log diện tích",
+    "bac": 1,
+    "alpha": 0.0,
+    "muc_tieu": "log_gia",
+    "cot_lay_log": [
+      "land_area_m2"
+    ],
+    "cach_dien_so": "median",
+    "nguong_nhom_nho": 10,
+    "don_vi_du_doan": "tỷ đồng"
+  },
+  "cac_file": {
+    "da-danh-gia.joblib": {
+      "so_tin_fit": 3097,
+      "nhom_hop_le": {
+        "district": [
+          "Huyện Bình Chánh",
+          "Huyện Cần Giờ",
+          "Huyện Củ Chi",
+          "Huyện Hóc Môn",
+          "Huyện Nhà Bè",
+          "Quận 1",
+          "Quận 10",
+          "Quận 11",
+          "Quận 12",
+          "Quận 3",
+          "Quận 4",
+          "Quận 5",
+          "Quận 6",
+          "Quận 7",
+          "Quận 8",
+          "Quận Bình Thạnh",
+          "Quận Bình Tân",
+          "Quận Gò Vấp",
+          "Quận Phú Nhuận",
+          "Quận Tân Bình",
+          "Quận Tân Phú",
+          "Thành phố Thủ Đức"
+        ],
+        "house_type": [
+          "Nhà biệt thự",
+          "Nhà mặt phố, mặt tiền",
+          "Nhà ngõ, hẻm",
+          "Nhà phố liền kề"
+        ]
+      }
+    },
+    "toan-bo.joblib": {
+      "so_tin_fit": 4425,
+      "nhom_hop_le": {
+        "district": [
+          "Huyện Bình Chánh",
+          "Huyện Cần Giờ",
+          "Huyện Củ Chi",
+          "Huyện Hóc Môn",
+          "Huyện Nhà Bè",
+          "Quận 1",
+          "Quận 10",
+          "Quận 11",
+          "Quận 12",
+          "Quận 3",
+          "Quận 4",
+          "Quận 5",
+          "Quận 6",
+          "Quận 7",
+          "Quận 8",
+          "Quận Bình Thạnh",
+          "Quận Bình Tân",
+          "Quận Gò Vấp",
+          "Quận Phú Nhuận",
+          "Quận Tân Bình",
+          "Quận Tân Phú",
+          "Thành phố Thủ Đức"
+        ],
+        "house_type": [
+          "Nhà biệt thự",
+          "Nhà mặt phố, mặt tiền",
+          "Nhà ngõ, hẻm",
+          "Nhà phố liền kề"
+        ]
+      }
+    }
+  },
+  "kiem_tra": {
+    "file_mo_hinh": "da-danh-gia.joblib",
+    "mo_hinh": "Hồi quy thường · Log giá · log diện tích · Bậc 1",
+    "so_tin": 1328,
+    "thuoc_do": {
+      "mse": 14.150428437821846,
+      "rmse": 3.7617055224753897,
+      "mae": 1.9046472821714473,
+      "r2": 0.8046580192381427,
+      "sai_so_phan_tram": 18.07261531276091,
+      "so_du_doan_am": 0,
+      "rse": 0.19534198076185733,
+      "rae": 0.4144000794486516,
+      "ti_le_trong_10_pct": 28.84036144578313,
+      "ti_le_trong_20_pct": 54.96987951807228,
+      "ti_le_trong_30_pct": 73.41867469879519
+    },
+    "khoang_tin_cay_95": {
+      "rmse": {
+        "can_duoi": 3.159384905152749,
+        "can_tren": 4.396065551441397
+      },
+      "mae": {
+        "can_duoi": 1.7402649809382476,
+        "can_tren": 2.0815431188962954
+      },
+      "r2": {
+        "can_duoi": 0.7385721231886225,
+        "can_tren": 0.8558091763696103
+      },
+      "sai_so_phan_tram": {
+        "can_duoi": 17.135403725823096,
+        "can_tren": 19.13856467504772
+      }
+    },
+    "bootstrap": {
+      "so_mau": 2000,
+      "hat_giong": 42
+    }
+  },
+  "phien_ban": {
+    "python": "3.14.5",
+    "scikit-learn": "1.9.0",
+    "pandas": "3.0.5",
+    "numpy": "2.5.2"
+  }
+}
